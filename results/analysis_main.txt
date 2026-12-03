@@ -1,0 +1,408 @@
+
+== main_qwen3-14b: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.98 KW=0.97 NATURAL=0.98 NONE=0.78 PROSE=0.97
+     KW-NONE: diff +0.186 [+0.158,+0.214] b/c 128/1 p=1.91e-37 holm=1.81e-35
+     PROSE-NONE: diff +0.191 [+0.162,+0.219] b/c 131/2 p=8.18e-37 holm=7.69e-35
+     KW-PROSE: diff -0.004 [-0.012,+0.003] b/c 3/5 p=0.727 holm=1
+     BOTH-KW: diff +0.011 [+0.004,+0.018] b/c 10/1 p=1 holm=1
+     BOTH-PROSE: diff +0.006 [+0.001,+0.012] b/c 7/0 p=1 holm=1
+     BOTH-NATURAL: diff +0.002 [-0.002,+0.007] b/c 2/1 p=1 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.97 KW=0.95 NATURAL=0.97 NONE=0.78 PROSE=0.97
+     KW-NONE: diff +0.177 [+0.140,+0.215] b/c 64/0 p=5.42e-20 holm=4.34e-18
+     PROSE-NONE: diff +0.188 [+0.149,+0.228] b/c 67/1 p=2.34e-19 holm=1.85e-17
+     KW-PROSE: diff -0.011 [-0.024,+0.001] b/c 2/4 p=0.688 holm=1
+     BOTH-KW: diff +0.021 [+0.009,+0.034] b/c 8/0 p=1 holm=1
+     BOTH-PROSE: diff +0.009 [+0.001,+0.019] b/c 6/0 p=1 holm=1
+     BOTH-NATURAL: diff +0.001 [-0.006,+0.008] b/c 1/0 p=1 holm=1
+  format (n=198): BOTH=0.97 KW=0.94 NATURAL=0.96 NONE=0.75 PROSE=0.96
+     KW-NONE: diff +0.194 [+0.145,+0.247] b/c 40/1 p=1.91e-11
+     PROSE-NONE: diff +0.212 [+0.158,+0.269] b/c 43/2 p=2.94e-11
+     KW-PROSE: diff -0.019 [-0.040,+0.003] b/c 2/4 p=0.688
+     BOTH-KW: diff +0.024 [+0.007,+0.044] b/c 5/0 p=1
+     BOTH-PROSE: diff +0.005 [-0.007,+0.019] b/c 3/0 p=1
+     BOTH-NATURAL: diff +0.003 [-0.005,+0.013] b/c 1/0 p=1
+  range (n=78): BOTH=0.96 KW=0.96 NATURAL=0.96 NONE=0.95 PROSE=0.94
+     KW-NONE: diff +0.004 [-0.009,+0.021] b/c 0/0 p=1
+     PROSE-NONE: diff -0.009 [-0.021,+0.000] b/c 0/0 p=1
+     KW-PROSE: diff +0.013 [+0.000,+0.030] b/c 0/0 p=1
+     BOTH-KW: diff +0.004 [-0.009,+0.021] b/c 1/0 p=1
+     BOTH-PROSE: diff +0.017 [+0.000,+0.038] b/c 1/0 p=1
+     BOTH-NATURAL: diff +0.004 [+0.000,+0.013] b/c 0/0 p=1
+  enum (n=400): BOTH=0.98 KW=0.98 NATURAL=0.98 NONE=0.76 PROSE=0.98
+     KW-NONE: diff +0.218 [+0.179,+0.259] b/c 88/0 p=3.23e-27
+     PROSE-NONE: diff +0.219 [+0.180,+0.260] b/c 88/0 p=3.23e-27
+     KW-PROSE: diff -0.001 [-0.007,+0.005] b/c 1/1 p=1
+     BOTH-KW: diff +0.006 [-0.002,+0.013] b/c 4/1 p=0.969
+     BOTH-PROSE: diff +0.005 [+0.000,+0.011] b/c 3/0 p=1
+     BOTH-NATURAL: diff +0.001 [-0.005,+0.007] b/c 1/1 p=1
+  default (n=180): BOTH=0.97 KW=0.96 NATURAL=0.97 NONE=0.90 PROSE=0.97
+     KW-NONE: diff +0.061 [+0.028,+0.096] b/c 11/2 p=0.0112
+     PROSE-NONE: diff +0.067 [+0.035,+0.100] b/c 12/1 p=0.00171
+     KW-PROSE: diff -0.006 [-0.017,+0.004] b/c 0/2 p=0.5
+     BOTH-KW: diff +0.006 [-0.007,+0.019] b/c 2/1 p=0.875
+     BOTH-PROSE: diff +0.000 [-0.011,+0.013] b/c 1/2 p=0.5
+     BOTH-NATURAL: diff +0.000 [-0.015,+0.015] b/c 1/2 p=1
+  required (n=150): BOTH=1.00 KW=0.99 NATURAL=0.99 NONE=0.98 PROSE=0.99
+     KW-NONE: diff +0.011 [-0.009,+0.036] b/c 2/1 p=0.5
+     PROSE-NONE: diff +0.009 [-0.004,+0.027] b/c 1/0 p=0.5
+     KW-PROSE: diff +0.002 [-0.007,+0.013] b/c 1/1 p=1
+     BOTH-KW: diff +0.004 [-0.004,+0.018] b/c 1/0 p=1
+     BOTH-PROSE: diff +0.007 [-0.002,+0.020] b/c 1/0 p=1
+     BOTH-NATURAL: diff +0.004 [-0.004,+0.018] b/c 1/0 p=1
+
+== main_gpt-5-nano: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.87 KW=0.88 NATURAL=0.88 NONE=0.74 PROSE=0.88
+     KW-NONE: diff +0.142 [+0.116,+0.168] b/c 107/10 p=5.91e-22 holm=4.9e-20
+     PROSE-NONE: diff +0.137 [+0.111,+0.164] b/c 103/8 p=1.84e-22 holm=1.55e-20
+     KW-PROSE: diff +0.004 [-0.007,+0.016] b/c 14/12 p=0.845 holm=1
+     BOTH-KW: diff -0.009 [-0.019,+0.002] b/c 10/14 p=0.271 holm=1
+     BOTH-PROSE: diff -0.004 [-0.016,+0.007] b/c 10/12 p=0.416 holm=1
+     BOTH-NATURAL: diff -0.003 [-0.015,+0.008] b/c 15/15 p=1 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.85 KW=0.85 NATURAL=0.85 NONE=0.71 PROSE=0.85
+     KW-NONE: diff +0.144 [+0.110,+0.180] b/c 56/5 p=2.82e-12 holm=1.98e-10
+     PROSE-NONE: diff +0.140 [+0.103,+0.178] b/c 52/6 p=1.58e-10 holm=1.07e-08
+     KW-PROSE: diff +0.004 [-0.013,+0.021] b/c 10/5 p=0.302 holm=1
+     BOTH-KW: diff -0.001 [-0.017,+0.016] b/c 8/8 p=0.598 holm=1
+     BOTH-PROSE: diff +0.003 [-0.014,+0.020] b/c 9/4 p=0.954 holm=1
+     BOTH-NATURAL: diff -0.000 [-0.017,+0.017] b/c 10/8 p=0.815 holm=1
+  format (n=198): BOTH=0.79 KW=0.81 NATURAL=0.80 NONE=0.68 PROSE=0.80
+     KW-NONE: diff +0.123 [+0.081,+0.170] b/c 27/2 p=8.12e-07
+     PROSE-NONE: diff +0.121 [+0.074,+0.172] b/c 27/3 p=4.22e-06
+     KW-PROSE: diff +0.002 [-0.020,+0.024] b/c 3/2 p=1
+     BOTH-KW: diff -0.015 [-0.037,+0.007] b/c 3/6 p=0.254
+     BOTH-PROSE: diff -0.013 [-0.035,+0.008] b/c 2/4 p=0.344
+     BOTH-NATURAL: diff -0.008 [-0.027,+0.008] b/c 3/4 p=1
+  range (n=78): BOTH=0.90 KW=0.90 NATURAL=0.89 NONE=0.90 PROSE=0.88
+     KW-NONE: diff +0.004 [-0.030,+0.038] b/c 1/2 p=0.875
+     PROSE-NONE: diff -0.013 [-0.043,+0.021] b/c 1/2 p=0.875
+     KW-PROSE: diff +0.017 [-0.013,+0.051] b/c 2/2 p=1
+     BOTH-KW: diff -0.004 [-0.034,+0.026] b/c 2/1 p=0.875
+     BOTH-PROSE: diff +0.013 [-0.013,+0.038] b/c 1/0 p=1
+     BOTH-NATURAL: diff +0.009 [-0.021,+0.043] b/c 3/1 p=0.625
+  enum (n=400): BOTH=0.91 KW=0.92 NATURAL=0.91 NONE=0.74 PROSE=0.91
+     KW-NONE: diff +0.177 [+0.142,+0.216] b/c 79/6 p=1.22e-17
+     PROSE-NONE: diff +0.174 [+0.138,+0.211] b/c 75/3 p=2.62e-19
+     KW-PROSE: diff +0.003 [-0.012,+0.018] b/c 9/8 p=1
+     BOTH-KW: diff -0.007 [-0.019,+0.007] b/c 5/7 p=0.387
+     BOTH-PROSE: diff -0.003 [-0.018,+0.013] b/c 7/8 p=0.5
+     BOTH-NATURAL: diff -0.003 [-0.018,+0.012] b/c 9/10 p=1
+  default (n=180): BOTH=0.79 KW=0.76 NATURAL=0.77 NONE=0.73 PROSE=0.78
+     KW-NONE: diff +0.028 [-0.009,+0.065] b/c 12/7 p=0.18
+     PROSE-NONE: diff +0.046 [+0.017,+0.080] b/c 8/5 p=0.291
+     KW-PROSE: diff -0.019 [-0.046,+0.007] b/c 8/6 p=0.791
+     BOTH-KW: diff +0.031 [+0.007,+0.057] b/c 7/3 p=0.945
+     BOTH-PROSE: diff +0.013 [-0.009,+0.037] b/c 9/3 p=0.981
+     BOTH-NATURAL: diff +0.020 [-0.007,+0.048] b/c 8/6 p=0.791
+  required (n=150): BOTH=0.89 KW=0.88 NATURAL=0.89 NONE=0.87 PROSE=0.88
+     KW-NONE: diff +0.016 [-0.007,+0.038] b/c 4/3 p=0.5
+     PROSE-NONE: diff +0.016 [-0.007,+0.040] b/c 3/1 p=0.312
+     KW-PROSE: diff -0.000 [-0.024,+0.024] b/c 3/4 p=1
+     BOTH-KW: diff +0.002 [-0.016,+0.022] b/c 2/2 p=0.688
+     BOTH-PROSE: diff +0.002 [-0.018,+0.022] b/c 2/3 p=0.5
+     BOTH-NATURAL: diff +0.000 [-0.027,+0.027] b/c 5/4 p=1
+
+== main_gpt-5-mini: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.86 KW=0.86 NATURAL=0.87 NONE=0.70 PROSE=0.87
+     KW-NONE: diff +0.163 [+0.137,+0.191] b/c 118/9 p=1.13e-25 holm=9.57e-24
+     PROSE-NONE: diff +0.172 [+0.144,+0.200] b/c 122/9 p=9.36e-27 holm=8.05e-25
+     KW-PROSE: diff -0.008 [-0.022,+0.005] b/c 19/23 p=0.644 holm=1
+     BOTH-KW: diff +0.005 [-0.008,+0.019] b/c 23/18 p=0.826 holm=1
+     BOTH-PROSE: diff -0.003 [-0.014,+0.008] b/c 14/13 p=0.649 holm=1
+     BOTH-NATURAL: diff -0.004 [-0.017,+0.009] b/c 12/17 p=0.458 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.85 KW=0.84 NATURAL=0.85 NONE=0.69 PROSE=0.85
+     KW-NONE: diff +0.150 [+0.115,+0.189] b/c 56/5 p=2.82e-12 holm=1.98e-10
+     PROSE-NONE: diff +0.158 [+0.120,+0.196] b/c 58/4 p=1.3e-13 holm=9.33e-12
+     KW-PROSE: diff -0.008 [-0.027,+0.012] b/c 10/13 p=0.678 holm=1
+     BOTH-KW: diff +0.008 [-0.012,+0.027] b/c 14/9 p=0.895 holm=1
+     BOTH-PROSE: diff +0.000 [-0.016,+0.016] b/c 9/7 p=0.773 holm=1
+     BOTH-NATURAL: diff -0.006 [-0.023,+0.010] b/c 4/9 p=0.267 holm=1
+  format (n=198): BOTH=0.83 KW=0.82 NATURAL=0.83 NONE=0.66 PROSE=0.83
+     KW-NONE: diff +0.157 [+0.108,+0.207] b/c 32/3 p=2.09e-07
+     PROSE-NONE: diff +0.165 [+0.114,+0.219] b/c 34/3 p=6.17e-08
+     KW-PROSE: diff -0.008 [-0.040,+0.022] b/c 7/9 p=0.804
+     BOTH-KW: diff +0.008 [-0.020,+0.039] b/c 8/5 p=0.867
+     BOTH-PROSE: diff +0.000 [-0.019,+0.019] b/c 4/3 p=0.773
+     BOTH-NATURAL: diff -0.003 [-0.024,+0.017] b/c 2/3 p=1
+  range (n=78): BOTH=0.87 KW=0.86 NATURAL=0.87 NONE=0.85 PROSE=0.88
+     KW-NONE: diff +0.009 [-0.017,+0.034] b/c 2/1 p=0.5
+     PROSE-NONE: diff +0.021 [-0.021,+0.064] b/c 4/2 p=0.344
+     KW-PROSE: diff -0.013 [-0.047,+0.021] b/c 2/3 p=1
+     BOTH-KW: diff +0.004 [-0.030,+0.038] b/c 2/2 p=0.688
+     BOTH-PROSE: diff -0.009 [-0.056,+0.038] b/c 3/4 p=0.5
+     BOTH-NATURAL: diff -0.004 [-0.047,+0.043] b/c 3/3 p=1
+  enum (n=400): BOTH=0.88 KW=0.88 NATURAL=0.89 NONE=0.68 PROSE=0.89
+     KW-NONE: diff +0.197 [+0.160,+0.235] b/c 84/5 p=7.12e-20
+     PROSE-NONE: diff +0.204 [+0.167,+0.242] b/c 84/4 p=7.9e-21
+     KW-PROSE: diff -0.007 [-0.023,+0.007] b/c 10/11 p=1
+     BOTH-KW: diff +0.004 [-0.013,+0.022] b/c 13/11 p=0.729
+     BOTH-PROSE: diff -0.003 [-0.018,+0.011] b/c 7/6 p=0.709
+     BOTH-NATURAL: diff -0.004 [-0.022,+0.013] b/c 7/11 p=0.481
+  default (n=180): BOTH=0.80 KW=0.80 NATURAL=0.79 NONE=0.76 PROSE=0.80
+     KW-NONE: diff +0.033 [+0.002,+0.065] b/c 10/4 p=0.0898
+     PROSE-NONE: diff +0.037 [+0.004,+0.070] b/c 11/5 p=0.105
+     KW-PROSE: diff -0.004 [-0.026,+0.017] b/c 3/3 p=1
+     BOTH-KW: diff +0.002 [-0.019,+0.024] b/c 2/3 p=0.5
+     BOTH-PROSE: diff -0.002 [-0.022,+0.019] b/c 1/2 p=0.5
+     BOTH-NATURAL: diff +0.004 [-0.019,+0.026] b/c 3/6 p=0.508
+  required (n=150): BOTH=0.91 KW=0.91 NATURAL=0.90 NONE=0.90 PROSE=0.92
+     KW-NONE: diff +0.016 [-0.016,+0.047] b/c 6/4 p=0.377
+     PROSE-NONE: diff +0.022 [-0.000,+0.047] b/c 5/2 p=0.227
+     KW-PROSE: diff -0.007 [-0.033,+0.020] b/c 3/4 p=1
+     BOTH-KW: diff +0.002 [-0.027,+0.029] b/c 4/4 p=0.637
+     BOTH-PROSE: diff -0.004 [-0.027,+0.018] b/c 3/4 p=0.5
+     BOTH-NATURAL: diff +0.009 [-0.011,+0.029] b/c 2/2 p=1
+
+== main_claude-haiku-5.5: items 1005, complete 1005, errors 15
+  main (format+range+enum) (n=676): BOTH=0.94 KW=0.93 NATURAL=0.93 NONE=0.78 PROSE=0.93
+     KW-NONE: diff +0.151 [+0.125,+0.178] b/c 105/1 p=1.32e-30 holm=1.19e-28
+     PROSE-NONE: diff +0.155 [+0.128,+0.182] b/c 109/3 p=4.51e-29 holm=4.02e-27
+     KW-PROSE: diff -0.004 [-0.013,+0.004] b/c 5/7 p=0.774 holm=1
+     BOTH-KW: diff +0.008 [+0.000,+0.017] b/c 9/3 p=0.981 holm=1
+     BOTH-PROSE: diff +0.004 [-0.005,+0.013] b/c 10/6 p=0.895 holm=1
+     BOTH-NATURAL: diff +0.007 [-0.001,+0.016] b/c 10/3 p=0.0923 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.92 KW=0.91 NATURAL=0.91 NONE=0.75 PROSE=0.92
+     KW-NONE: diff +0.162 [+0.125,+0.202] b/c 60/0 p=8.67e-19 holm=6.77e-17
+     PROSE-NONE: diff +0.171 [+0.133,+0.211] b/c 63/2 p=5.82e-17 holm=4.42e-15
+     KW-PROSE: diff -0.008 [-0.023,+0.005] b/c 4/5 p=1 holm=1
+     BOTH-KW: diff +0.013 [+0.001,+0.026] b/c 6/2 p=0.965 holm=1
+     BOTH-PROSE: diff +0.005 [-0.008,+0.016] b/c 7/4 p=0.887 holm=1
+     BOTH-NATURAL: diff +0.013 [+0.000,+0.027] b/c 8/2 p=0.109 holm=1
+  format (n=198): BOTH=0.88 KW=0.86 NATURAL=0.86 NONE=0.70 PROSE=0.88
+     KW-NONE: diff +0.158 [+0.109,+0.212] b/c 33/0 p=1.16e-10
+     PROSE-NONE: diff +0.173 [+0.121,+0.229] b/c 37/2 p=1.42e-09
+     KW-PROSE: diff -0.015 [-0.039,+0.005] b/c 3/5 p=0.727
+     BOTH-KW: diff +0.019 [-0.000,+0.040] b/c 5/1 p=0.984
+     BOTH-PROSE: diff +0.003 [-0.019,+0.024] b/c 6/4 p=0.828
+     BOTH-NATURAL: diff +0.015 [-0.003,+0.037] b/c 5/1 p=0.219
+  range (n=78): BOTH=0.98 KW=0.97 NATURAL=0.97 NONE=0.97 PROSE=0.97
+     KW-NONE: diff -0.009 [-0.021,+0.000] b/c 0/1 p=1
+     PROSE-NONE: diff -0.009 [-0.034,+0.017] b/c 1/1 p=0.75
+     KW-PROSE: diff -0.000 [-0.026,+0.021] b/c 0/1 p=1
+     BOTH-KW: diff +0.013 [-0.004,+0.038] b/c 2/0 p=1
+     BOTH-PROSE: diff +0.013 [-0.009,+0.038] b/c 1/0 p=1
+     BOTH-NATURAL: diff +0.009 [-0.009,+0.026] b/c 0/0 p=1
+  enum (n=400): BOTH=0.96 KW=0.96 NATURAL=0.96 NONE=0.78 PROSE=0.96
+     KW-NONE: diff +0.178 [+0.142,+0.217] b/c 72/0 p=2.12e-22
+     PROSE-NONE: diff +0.178 [+0.142,+0.217] b/c 71/0 p=4.24e-22
+     KW-PROSE: diff +0.000 [-0.007,+0.007] b/c 2/1 p=1
+     BOTH-KW: diff +0.003 [-0.006,+0.011] b/c 2/2 p=0.688
+     BOTH-PROSE: diff +0.003 [-0.007,+0.013] b/c 3/2 p=0.812
+     BOTH-NATURAL: diff +0.003 [-0.007,+0.013] b/c 5/2 p=0.453
+  default (n=180): BOTH=0.97 KW=0.98 NATURAL=0.97 NONE=0.95 PROSE=0.97
+     KW-NONE: diff +0.024 [-0.002,+0.054] b/c 5/1 p=0.109
+     PROSE-NONE: diff +0.015 [-0.009,+0.041] b/c 4/2 p=0.344
+     KW-PROSE: diff +0.009 [-0.002,+0.024] b/c 2/0 p=0.5
+     BOTH-KW: diff -0.002 [-0.017,+0.011] b/c 1/1 p=0.75
+     BOTH-PROSE: diff +0.007 [+0.002,+0.015] b/c 2/0 p=1
+     BOTH-NATURAL: diff +0.000 [-0.015,+0.013] b/c 2/1 p=1
+  required (n=149): BOTH=0.98 KW=0.98 NATURAL=0.98 NONE=0.97 PROSE=0.98
+     KW-NONE: diff +0.007 [-0.011,+0.029] b/c 2/1 p=0.5
+     PROSE-NONE: diff +0.013 [+0.000,+0.034] b/c 2/0 p=0.25
+     KW-PROSE: diff -0.007 [-0.018,+0.000] b/c 0/1 p=1
+     BOTH-KW: diff -0.002 [-0.011,+0.004] b/c 0/0 p=1
+     BOTH-PROSE: diff -0.009 [-0.025,+0.000] b/c 0/1 p=0.5
+     BOTH-NATURAL: diff -0.002 [-0.007,+0.000] b/c 0/0 p=1
+
+== main_gemini-2.5-flash-lite: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.70 KW=0.67 NATURAL=0.70 NONE=0.58 PROSE=0.70
+     KW-NONE: diff +0.084 [+0.059,+0.110] b/c 89/30 p=2.84e-08 holm=1.91e-06
+     PROSE-NONE: diff +0.119 [+0.093,+0.145] b/c 107/26 p=3.62e-13 holm=2.57e-11
+     KW-PROSE: diff -0.035 [-0.053,-0.017] b/c 25/47 p=0.0128 holm=0.792
+     BOTH-KW: diff +0.034 [+0.016,+0.051] b/c 44/25 p=0.992 holm=1
+     BOTH-PROSE: diff -0.001 [-0.016,+0.014] b/c 26/29 p=0.394 holm=1
+     BOTH-NATURAL: diff +0.005 [-0.010,+0.020] b/c 30/30 p=1 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.67 KW=0.62 NATURAL=0.66 NONE=0.55 PROSE=0.66
+     KW-NONE: diff +0.067 [+0.034,+0.100] b/c 45/18 p=0.000449 holm=0.0287
+     PROSE-NONE: diff +0.112 [+0.075,+0.149] b/c 60/18 p=9.87e-07 holm=6.51e-05
+     KW-PROSE: diff -0.045 [-0.072,-0.020] b/c 15/30 p=0.0357 holm=1
+     BOTH-KW: diff +0.051 [+0.025,+0.076] b/c 28/14 p=0.99 holm=1
+     BOTH-PROSE: diff +0.006 [-0.015,+0.026] b/c 15/16 p=0.5 holm=1
+     BOTH-NATURAL: diff +0.004 [-0.018,+0.026] b/c 18/19 p=1 holm=1
+  format (n=198): BOTH=0.64 KW=0.54 NATURAL=0.63 NONE=0.55 PROSE=0.63
+     KW-NONE: diff -0.017 [-0.044,+0.010] b/c 5/5 p=0.623
+     PROSE-NONE: diff +0.072 [+0.029,+0.118] b/c 22/9 p=0.0147
+     KW-PROSE: diff -0.089 [-0.131,-0.052] b/c 6/19 p=0.0146
+     BOTH-KW: diff +0.099 [+0.062,+0.138] b/c 19/5 p=0.999
+     BOTH-PROSE: diff +0.010 [-0.017,+0.037] b/c 8/7 p=0.696
+     BOTH-NATURAL: diff +0.005 [-0.024,+0.034] b/c 9/12 p=0.664
+  range (n=78): BOTH=0.65 KW=0.67 NATURAL=0.67 NONE=0.68 PROSE=0.71
+     KW-NONE: diff -0.013 [-0.073,+0.043] b/c 3/6 p=0.91
+     PROSE-NONE: diff +0.021 [-0.034,+0.077] b/c 5/3 p=0.363
+     KW-PROSE: diff -0.034 [-0.073,+0.004] b/c 1/6 p=0.125
+     BOTH-KW: diff -0.021 [-0.064,+0.021] b/c 2/3 p=0.5
+     BOTH-PROSE: diff -0.056 [-0.111,-0.009] b/c 2/8 p=0.0547
+     BOTH-NATURAL: diff -0.021 [-0.064,+0.021] b/c 0/3 p=0.25
+  enum (n=400): BOTH=0.74 KW=0.73 NATURAL=0.73 NONE=0.58 PROSE=0.74
+     KW-NONE: diff +0.153 [+0.116,+0.193] b/c 81/19 p=1.35e-10
+     PROSE-NONE: diff +0.161 [+0.125,+0.198] b/c 80/14 p=1.06e-12
+     KW-PROSE: diff -0.007 [-0.028,+0.013] b/c 18/22 p=0.636
+     BOTH-KW: diff +0.012 [-0.008,+0.031] b/c 23/17 p=0.866
+     BOTH-PROSE: diff +0.004 [-0.015,+0.023] b/c 16/14 p=0.708
+     BOTH-NATURAL: diff +0.010 [-0.011,+0.031] b/c 21/15 p=0.405
+  default (n=180): BOTH=0.86 KW=0.84 NATURAL=0.85 NONE=0.83 PROSE=0.87
+     KW-NONE: diff +0.015 [-0.015,+0.044] b/c 10/4 p=0.0898
+     PROSE-NONE: diff +0.039 [+0.011,+0.069] b/c 10/2 p=0.0193
+     KW-PROSE: diff -0.024 [-0.052,+0.004] b/c 4/6 p=0.754
+     BOTH-KW: diff +0.020 [-0.006,+0.046] b/c 6/5 p=0.726
+     BOTH-PROSE: diff -0.004 [-0.026,+0.019] b/c 1/2 p=0.5
+     BOTH-NATURAL: diff +0.013 [-0.009,+0.035] b/c 5/5 p=1
+  required (n=150): BOTH=0.85 KW=0.86 NATURAL=0.85 NONE=0.86 PROSE=0.86
+     KW-NONE: diff +0.000 [-0.027,+0.027] b/c 3/4 p=0.773
+     PROSE-NONE: diff +0.004 [-0.020,+0.029] b/c 2/5 p=0.938
+     KW-PROSE: diff -0.004 [-0.029,+0.020] b/c 5/3 p=0.727
+     BOTH-KW: diff -0.007 [-0.033,+0.018] b/c 3/6 p=0.254
+     BOTH-PROSE: diff -0.011 [-0.036,+0.013] b/c 2/3 p=0.5
+     BOTH-NATURAL: diff +0.004 [-0.022,+0.031] b/c 3/4 p=1
+
+== main_mistral-small-3.2: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.96 KW=0.96 NATURAL=0.96 NONE=0.77 PROSE=0.96
+     KW-NONE: diff +0.190 [+0.161,+0.219] b/c 132/1 p=1.23e-38 holm=1.18e-36
+     PROSE-NONE: diff +0.190 [+0.161,+0.220] b/c 132/3 p=9.42e-36 holm=8.76e-34
+     KW-PROSE: diff +0.000 [-0.005,+0.005] b/c 3/1 p=0.625 holm=1
+     BOTH-KW: diff +0.003 [-0.003,+0.010] b/c 4/3 p=0.773 holm=1
+     BOTH-PROSE: diff +0.003 [-0.003,+0.009] b/c 6/3 p=0.91 holm=1
+     BOTH-NATURAL: diff +0.000 [-0.006,+0.007] b/c 4/3 p=1 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.96 KW=0.95 NATURAL=0.96 NONE=0.78 PROSE=0.95
+     KW-NONE: diff +0.174 [+0.134,+0.214] b/c 63/1 p=3.52e-18 holm=2.71e-16
+     PROSE-NONE: diff +0.175 [+0.135,+0.215] b/c 64/3 p=3.4e-16 holm=2.55e-14
+     KW-PROSE: diff -0.001 [-0.009,+0.008] b/c 2/1 p=1 holm=1
+     BOTH-KW: diff +0.008 [-0.002,+0.019] b/c 3/2 p=0.812 holm=1
+     BOTH-PROSE: diff +0.007 [-0.001,+0.016] b/c 4/2 p=0.891 holm=1
+     BOTH-NATURAL: diff +0.001 [-0.006,+0.008] b/c 1/2 p=1 holm=1
+  format (n=198): BOTH=0.94 KW=0.93 NATURAL=0.94 NONE=0.75 PROSE=0.93
+     KW-NONE: diff +0.185 [+0.135,+0.241] b/c 36/0 p=1.46e-11
+     PROSE-NONE: diff +0.184 [+0.131,+0.241] b/c 37/1 p=1.42e-10
+     KW-PROSE: diff +0.002 [-0.013,+0.015] b/c 1/1 p=1
+     BOTH-KW: diff +0.003 [-0.008,+0.017] b/c 1/1 p=0.75
+     BOTH-PROSE: diff +0.005 [-0.002,+0.015] b/c 1/1 p=0.75
+     BOTH-NATURAL: diff -0.002 [-0.005,+0.000] b/c 0/0 p=1
+  range (n=78): BOTH=0.95 KW=0.96 NATURAL=0.94 NONE=0.95 PROSE=0.95
+     KW-NONE: diff +0.004 [-0.017,+0.030] b/c 1/0 p=0.5
+     PROSE-NONE: diff -0.000 [-0.021,+0.017] b/c 1/1 p=0.75
+     KW-PROSE: diff +0.004 [-0.017,+0.030] b/c 1/0 p=1
+     BOTH-KW: diff -0.004 [-0.013,+0.000] b/c 0/0 p=1
+     BOTH-PROSE: diff +0.000 [-0.017,+0.017] b/c 1/0 p=1
+     BOTH-NATURAL: diff +0.013 [-0.004,+0.038] b/c 1/0 p=1
+  enum (n=400): BOTH=0.97 KW=0.97 NATURAL=0.98 NONE=0.74 PROSE=0.97
+     KW-NONE: diff +0.228 [+0.188,+0.271] b/c 95/1 p=1.22e-27
+     PROSE-NONE: diff +0.230 [+0.189,+0.273] b/c 94/1 p=2.42e-27
+     KW-PROSE: diff -0.002 [-0.006,+0.003] b/c 1/0 p=1
+     BOTH-KW: diff +0.004 [-0.005,+0.014] b/c 3/2 p=0.812
+     BOTH-PROSE: diff +0.003 [-0.007,+0.013] b/c 4/2 p=0.891
+     BOTH-NATURAL: diff -0.001 [-0.010,+0.008] b/c 3/3 p=1
+  default (n=180): BOTH=0.96 KW=0.96 NATURAL=0.96 NONE=0.96 PROSE=0.96
+     KW-NONE: diff +0.004 [-0.015,+0.022] b/c 2/1 p=0.5
+     PROSE-NONE: diff +0.000 [-0.019,+0.019] b/c 2/1 p=0.5
+     KW-PROSE: diff +0.004 [+0.000,+0.009] b/c 0/0 p=1
+     BOTH-KW: diff +0.002 [-0.004,+0.007] b/c 0/0 p=1
+     BOTH-PROSE: diff +0.006 [+0.000,+0.013] b/c 0/0 p=1
+     BOTH-NATURAL: diff +0.002 [+0.000,+0.006] b/c 0/0 p=1
+  required (n=150): BOTH=1.00 KW=1.00 NATURAL=1.00 NONE=0.99 PROSE=1.00
+     KW-NONE: diff +0.009 [+0.000,+0.022] b/c 2/0 p=0.25
+     PROSE-NONE: diff +0.007 [-0.004,+0.022] b/c 2/0 p=0.25
+     KW-PROSE: diff +0.002 [+0.000,+0.007] b/c 0/0 p=1
+     BOTH-KW: diff +0.000 [+0.000,+0.000] b/c 0/0 p=1
+     BOTH-PROSE: diff +0.002 [+0.000,+0.007] b/c 0/0 p=1
+     BOTH-NATURAL: diff +0.002 [+0.000,+0.007] b/c 0/0 p=1
+
+== main_gpt-oss-20b: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.92 KW=0.90 NATURAL=0.91 NONE=0.74 PROSE=0.92
+     KW-NONE: diff +0.166 [+0.139,+0.193] b/c 120/6 p=6.09e-29 holm=5.36e-27
+     PROSE-NONE: diff +0.182 [+0.154,+0.211] b/c 127/4 p=4.44e-33 holm=4.04e-31
+     KW-PROSE: diff -0.016 [-0.029,-0.004] b/c 7/16 p=0.0931 holm=1
+     BOTH-KW: diff +0.015 [+0.003,+0.028] b/c 18/6 p=0.997 holm=1
+     BOTH-PROSE: diff -0.001 [-0.010,+0.008] b/c 7/4 p=0.887 holm=1
+     BOTH-NATURAL: diff +0.003 [-0.006,+0.013] b/c 9/5 p=0.424 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.93 KW=0.90 NATURAL=0.92 NONE=0.74 PROSE=0.93
+     KW-NONE: diff +0.164 [+0.129,+0.202] b/c 62/3 p=1.24e-15 holm=9.19e-14
+     PROSE-NONE: diff +0.193 [+0.154,+0.233] b/c 70/1 p=3.05e-20 holm=2.5e-18
+     KW-PROSE: diff -0.029 [-0.050,-0.009] b/c 2/12 p=0.0129 holm=0.792
+     BOTH-KW: diff +0.026 [+0.007,+0.048] b/c 15/1 p=1 holm=1
+     BOTH-PROSE: diff -0.003 [-0.013,+0.008] b/c 4/0 p=1 holm=1
+     BOTH-NATURAL: diff +0.008 [-0.007,+0.023] b/c 6/0 p=0.0312 holm=1
+  format (n=198): BOTH=0.93 KW=0.89 NATURAL=0.93 NONE=0.73 PROSE=0.93
+     KW-NONE: diff +0.157 [+0.113,+0.205] b/c 32/1 p=3.96e-09
+     PROSE-NONE: diff +0.200 [+0.150,+0.254] b/c 40/0 p=9.09e-13
+     KW-PROSE: diff -0.044 [-0.076,-0.015] b/c 1/10 p=0.0117
+     BOTH-KW: diff +0.035 [+0.005,+0.069] b/c 10/1 p=1
+     BOTH-PROSE: diff -0.008 [-0.019,+0.002] b/c 0/0 p=1
+     BOTH-NATURAL: diff -0.003 [-0.015,+0.008] b/c 0/0 p=1
+  range (n=78): BOTH=0.95 KW=0.93 NATURAL=0.92 NONE=0.92 PROSE=0.92
+     KW-NONE: diff +0.009 [-0.017,+0.034] b/c 3/1 p=0.312
+     PROSE-NONE: diff +0.000 [-0.026,+0.030] b/c 1/1 p=0.75
+     KW-PROSE: diff +0.009 [-0.017,+0.034] b/c 2/0 p=0.5
+     BOTH-KW: diff +0.017 [-0.000,+0.038] b/c 1/0 p=1
+     BOTH-PROSE: diff +0.026 [-0.004,+0.064] b/c 3/0 p=1
+     BOTH-NATURAL: diff +0.026 [-0.004,+0.064] b/c 3/0 p=0.25
+  enum (n=400): BOTH=0.91 KW=0.90 NATURAL=0.90 NONE=0.70 PROSE=0.91
+     KW-NONE: diff +0.201 [+0.161,+0.242] b/c 85/4 p=4.13e-21
+     PROSE-NONE: diff +0.208 [+0.168,+0.249] b/c 86/3 p=1.9e-22
+     KW-PROSE: diff -0.007 [-0.022,+0.007] b/c 4/6 p=0.754
+     BOTH-KW: diff +0.005 [-0.010,+0.020] b/c 7/5 p=0.806
+     BOTH-PROSE: diff -0.003 [-0.015,+0.011] b/c 4/4 p=0.637
+     BOTH-NATURAL: diff +0.003 [-0.012,+0.017] b/c 6/5 p=1
+  default (n=180): BOTH=0.83 KW=0.81 NATURAL=0.82 NONE=0.75 PROSE=0.82
+     KW-NONE: diff +0.061 [+0.030,+0.096] b/c 13/1 p=0.000916
+     PROSE-NONE: diff +0.070 [+0.039,+0.104] b/c 13/0 p=0.000122
+     KW-PROSE: diff -0.009 [-0.028,+0.009] b/c 1/2 p=1
+     BOTH-KW: diff +0.019 [-0.000,+0.039] b/c 2/1 p=0.875
+     BOTH-PROSE: diff +0.009 [-0.009,+0.028] b/c 2/2 p=0.688
+     BOTH-NATURAL: diff +0.009 [-0.007,+0.026] b/c 2/2 p=1
+  required (n=150): BOTH=0.93 KW=0.93 NATURAL=0.93 NONE=0.91 PROSE=0.92
+     KW-NONE: diff +0.018 [+0.000,+0.038] b/c 3/1 p=0.312
+     PROSE-NONE: diff +0.009 [-0.007,+0.027] b/c 1/1 p=0.75
+     KW-PROSE: diff +0.009 [-0.011,+0.031] b/c 3/1 p=0.625
+     BOTH-KW: diff +0.007 [-0.011,+0.029] b/c 3/1 p=0.938
+     BOTH-PROSE: diff +0.016 [-0.009,+0.042] b/c 5/1 p=0.984
+     BOTH-NATURAL: diff +0.004 [-0.018,+0.024] b/c 2/2 p=1
+
+== main_gemma-3-27b: items 1006, complete 1006, errors 0
+  main (format+range+enum) (n=676): BOTH=0.93 KW=0.91 NATURAL=0.93 NONE=0.74 PROSE=0.93
+     KW-NONE: diff +0.172 [+0.143,+0.201] b/c 124/9 p=2.69e-27 holm=2.34e-25
+     PROSE-NONE: diff +0.191 [+0.161,+0.220] b/c 133/5 p=1.16e-33 holm=1.06e-31
+     KW-PROSE: diff -0.019 [-0.031,-0.007] b/c 5/18 p=0.0106 holm=0.669
+     BOTH-KW: diff +0.020 [+0.008,+0.032] b/c 19/2 p=1 holm=1
+     BOTH-PROSE: diff +0.001 [-0.006,+0.008] b/c 7/3 p=0.945 holm=1
+     BOTH-NATURAL: diff -0.001 [-0.008,+0.006] b/c 4/4 p=1 holm=1
+  main (format+range+enum) | conversion (n=355): BOTH=0.92 KW=0.89 NATURAL=0.92 NONE=0.71 PROSE=0.93
+     KW-NONE: diff +0.173 [+0.133,+0.214] b/c 67/7 p=1.06e-13 holm=7.74e-12
+     PROSE-NONE: diff +0.213 [+0.171,+0.256] b/c 78/3 p=3.67e-20 holm=2.97e-18
+     KW-PROSE: diff -0.040 [-0.064,-0.020] b/c 1/16 p=0.000275 holm=0.0179
+     BOTH-KW: diff +0.039 [+0.019,+0.062] b/c 16/1 p=1 holm=1
+     BOTH-PROSE: diff -0.001 [-0.012,+0.010] b/c 3/3 p=0.656 holm=1
+     BOTH-NATURAL: diff +0.002 [-0.009,+0.014] b/c 3/3 p=1 holm=1
+  format (n=198): BOTH=0.93 KW=0.88 NATURAL=0.93 NONE=0.70 PROSE=0.93
+     KW-NONE: diff +0.172 [+0.121,+0.227] b/c 37/2 p=1.42e-09
+     PROSE-NONE: diff +0.226 [+0.168,+0.285] b/c 47/1 p=1.74e-13
+     KW-PROSE: diff -0.054 [-0.091,-0.019] b/c 3/14 p=0.0127
+     BOTH-KW: diff +0.051 [+0.015,+0.088] b/c 14/2 p=1
+     BOTH-PROSE: diff -0.003 [-0.019,+0.012] b/c 2/1 p=0.875
+     BOTH-NATURAL: diff -0.008 [-0.020,+0.002] b/c 0/0 p=1
+  range (n=78): BOTH=0.89 KW=0.87 NATURAL=0.90 NONE=0.88 PROSE=0.89
+     KW-NONE: diff -0.013 [-0.043,+0.013] b/c 1/2 p=0.875
+     PROSE-NONE: diff +0.009 [+0.000,+0.021] b/c 0/0 p=1
+     KW-PROSE: diff -0.021 [-0.051,+0.004] b/c 1/2 p=1
+     BOTH-KW: diff +0.017 [+0.004,+0.034] b/c 0/0 p=1
+     BOTH-PROSE: diff -0.004 [-0.021,+0.009] b/c 1/2 p=0.5
+     BOTH-NATURAL: diff -0.013 [-0.030,+0.000] b/c 0/2 p=0.5
+  enum (n=400): BOTH=0.94 KW=0.94 NATURAL=0.94 NONE=0.73 PROSE=0.94
+     KW-NONE: diff +0.208 [+0.168,+0.249] b/c 86/5 p=1.99e-20
+     PROSE-NONE: diff +0.209 [+0.169,+0.250] b/c 86/4 p=2.16e-21
+     KW-PROSE: diff -0.001 [-0.010,+0.007] b/c 1/2 p=1
+     BOTH-KW: diff +0.005 [-0.004,+0.015] b/c 5/0 p=1
+     BOTH-PROSE: diff +0.004 [-0.005,+0.013] b/c 4/0 p=1
+     BOTH-NATURAL: diff +0.004 [-0.006,+0.016] b/c 4/2 p=0.688
+  default (n=180): BOTH=0.94 KW=0.94 NATURAL=0.94 NONE=0.87 PROSE=0.94
+     KW-NONE: diff +0.076 [+0.043,+0.113] b/c 14/0 p=6.1e-05
+     PROSE-NONE: diff +0.074 [+0.041,+0.111] b/c 15/0 p=3.05e-05
+     KW-PROSE: diff +0.002 [-0.009,+0.013] b/c 0/1 p=1
+     BOTH-KW: diff -0.002 [-0.011,+0.007] b/c 0/0 p=1
+     BOTH-PROSE: diff +0.000 [-0.011,+0.011] b/c 0/1 p=0.5
+     BOTH-NATURAL: diff -0.002 [-0.011,+0.007] b/c 1/0 p=1
+  required (n=150): BOTH=0.94 KW=0.92 NATURAL=0.92 NONE=0.93 PROSE=0.93
+     KW-NONE: diff -0.011 [-0.036,+0.011] b/c 2/3 p=0.812
+     PROSE-NONE: diff -0.004 [-0.020,+0.011] b/c 1/2 p=0.875
+     KW-PROSE: diff -0.007 [-0.029,+0.016] b/c 2/2 p=1
+     BOTH-KW: diff +0.016 [-0.004,+0.038] b/c 3/1 p=0.938
+     BOTH-PROSE: diff +0.009 [-0.016,+0.033] b/c 4/2 p=0.891
+     BOTH-NATURAL: diff +0.016 [-0.002,+0.036] b/c 5/1 p=0.219
