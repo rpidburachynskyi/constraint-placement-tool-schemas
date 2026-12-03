@@ -1,0 +1,17 @@
+main_mistral-small-3.2 {"jobs": 10855, "errors": 0, "cost": 0.3597016799999979}
+main_claude-haiku-5.5 {"jobs": 11803, "errors": 15, "cost": 2.3124563000000147}
+main_gemma-3-27b {"jobs": 12477, "errors": 0, "cost": 1.1420980800000078}
+main_gpt-5-nano {"jobs": 13491, "errors": 0, "cost": 1.3639899899999974}
+main_gpt-5-mini {"jobs": 13754, "errors": 0, "cost": 5.341218599999997}
+main_gemini-2.5-flash-lite {"jobs": 13882, "errors": 15, "cost": 2.272620529999999}
+main_qwen3-14b {"jobs": 14099, "errors": 1, "cost": 2.5687230000000083}
+repair_mistral-small-3.2 {"jobs": 2478, "errors": 0, "cost": 0.09857292000000023}
+repair_claude-haiku-5.5 {"jobs": 2478, "errors": 0, "cost": 0.5100999999999997}
+strictnat_gpt-5-nano {"jobs": 2478, "errors": 198, "cost": 0.23299784000000057}
+repair_gpt-5-nano {"jobs": 2478, "errors": 0, "cost": 0.2446670499999999}
+strict_gpt-5-nano {"jobs": 4056, "errors": 228, "cost": 0.39982145000000013}
+strictTplain_gpt-5-nano {"jobs": 4056, "errors": 0, "cost": 0.42565358000000025}
+repair_qwen3-14b {"jobs": 2478, "errors": 0, "cost": 0.47457683999999906}
+strictTplain_gpt-5-mini {"jobs": 4056, "errors": 0, "cost": 1.7341148999999982}
+strict_gpt-5-mini {"jobs": 4056, "errors": 228, "cost": 1.6092444499999996}
+ALL DONE
