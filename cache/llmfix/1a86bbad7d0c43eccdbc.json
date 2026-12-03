@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "departure_date": {
+    "type": "string",
+    "description": "The date of departure in the format 'YYYY-MM-DD' (e.g., '2023-06-15').",
+    "format": "date"
+   }
+  },
+  "required": [
+   "departure_date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00046525
+}

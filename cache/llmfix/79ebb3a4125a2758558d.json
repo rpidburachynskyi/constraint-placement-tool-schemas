@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "topic": {
+    "type": "string",
+    "description": "The subject for the news topic."
+   },
+   "quantity": {
+    "type": "integer",
+    "description": "Number of articles to fetch."
+   },
+   "region": {
+    "type": "string",
+    "description": "The geographical region for the news. Default is 'US'.",
+    "default": "US"
+   }
+  },
+  "required": [
+   "topic",
+   "quantity"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0005615
+}

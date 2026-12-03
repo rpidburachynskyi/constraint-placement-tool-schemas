@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "investment_amount": {
+    "type": "integer",
+    "description": "The amount of money to invest."
+   },
+   "annual_growth_rate": {
+    "type": "number",
+    "description": "The expected annual growth rate of the stock."
+   },
+   "holding_period": {
+    "type": "integer",
+    "description": "The number of years you intend to hold the stock."
+   },
+   "dividends": {
+    "type": "boolean",
+    "description": "Optional. True if the calculation should take into account potential dividends. Default is false.",
+    "default": false
+   }
+  },
+  "required": [
+   "investment_amount",
+   "annual_growth_rate",
+   "holding_period"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00070625
+}

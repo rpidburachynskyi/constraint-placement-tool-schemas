@@ -1,0 +1,45 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "_from",
+   "to",
+   "date_of_journey"
+  ],
+  "properties": {
+   "_from": {
+    "type": "string",
+    "description": "The city where the train journey will start. Eg: 'Berkeley, CA'. State names must be abbreviated.",
+    "pattern": "^[^,]+,\\s*[A-Z]{2}$"
+   },
+   "to": {
+    "type": "string",
+    "description": "The destination city for the train journey. Eg: 'Berkeley, CA'. State names must be abbreviated.",
+    "pattern": "^[^,]+,\\s*[A-Z]{2}$"
+   },
+   "date_of_journey": {
+    "type": "string",
+    "description": "The date of the train journey, in the format of 'YYYY-MM-DD'.",
+    "format": "date"
+   },
+   "_class": {
+    "type": "string",
+    "description": "The fare class for the train reservation.",
+    "enum": [
+     "Value",
+     "Flexible",
+     "Business"
+    ],
+    "default": "Value"
+   },
+   "number_of_adults": {
+    "type": "integer",
+    "description": "The number of adults to reserve train tickets for.",
+    "default": 1
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001154
+}

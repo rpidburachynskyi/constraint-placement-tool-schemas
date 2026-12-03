@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "type": {
+    "type": "string",
+    "enum": [
+     "datetime",
+     "fixed",
+     "optional",
+     "label",
+     "tag",
+     "project_label",
+     "system_label",
+     "attribution",
+     "attribution_group",
+     "allocation",
+     "allocation_rule",
+     "gke",
+     "gke_label"
+    ],
+    "description": "Dimension type. Accepted values: datetime, fixed, optional, label, tag, project_label, system_label, attribution, attribution_group, allocation, allocation_rule, gke, gke_label."
+   }
+  },
+  "required": [
+   "type"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00060125
+}

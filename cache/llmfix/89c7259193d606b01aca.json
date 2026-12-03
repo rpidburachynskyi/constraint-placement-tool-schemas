@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "url": {
+    "type": "string",
+    "description": "The URL endpoint to send the GET request to. This should include the path to the recommendations resource and be in the format 'https://{hostname}/path'.",
+    "pattern": "^https://[^/]+/.+"
+   }
+  },
+  "required": [
+   "url"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00060675
+}

@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "a": {
+    "type": "integer",
+    "description": "The first and larger positive integer for which to calculate the GCD.",
+    "minimum": 1
+   }
+  },
+  "required": [
+   "a"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0005
+}

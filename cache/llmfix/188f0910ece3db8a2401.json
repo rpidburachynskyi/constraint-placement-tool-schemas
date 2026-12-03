@@ -1,0 +1,29 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "query"
+  ],
+  "properties": {
+   "query": {
+    "type": "string",
+    "description": "The search query for the song, such as the song's title or artist's name."
+   },
+   "volume": {
+    "type": "integer",
+    "description": "The volume level to play the song at, ranging from 0 (mute) to 100 (maximum volume).",
+    "default": 70,
+    "minimum": 0,
+    "maximum": 100
+   },
+   "shuffle": {
+    "type": "boolean",
+    "description": "Whether to shuffle the playback when multiple songs match the query.",
+    "default": false
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00068475
+}

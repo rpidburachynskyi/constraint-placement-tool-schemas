@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "function": {
+    "type": "string",
+    "description": "The mathematical function as a string."
+   },
+   "interval": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "description": "An array that defines the interval to calculate the area under the curve from the start to the end point.",
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "method": {
+    "type": "string",
+    "description": "The numerical method to approximate the area under the curve. The default value is 'trapezoidal'.",
+    "default": "trapezoidal"
+   }
+  },
+  "required": [
+   "function",
+   "interval"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000781
+}

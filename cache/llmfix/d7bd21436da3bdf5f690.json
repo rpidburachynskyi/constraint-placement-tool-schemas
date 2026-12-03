@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "initialBranch": {
+    "type": "string",
+    "description": "Name of the initial branch (default: main).",
+    "default": "main"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00034925
+}

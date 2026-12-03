@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "sign1": {
+    "type": "string",
+    "description": "The first Zodiac sign."
+   },
+   "sign2": {
+    "type": "string",
+    "description": "The second Zodiac sign."
+   },
+   "scale": {
+    "type": "string",
+    "enum": [
+     "percentage",
+     "0-10 scale"
+    ],
+    "description": "The scale on which compatibility should be shown. Default is 'percentage'.",
+    "default": "percentage"
+   }
+  },
+  "required": [
+   "sign1",
+   "sign2"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00060675
+}

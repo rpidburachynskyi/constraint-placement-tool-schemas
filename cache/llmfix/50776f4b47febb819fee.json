@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "radius": {
+    "type": "number",
+    "description": "The length of radius of the circle."
+   },
+   "get_area": {
+    "type": "boolean",
+    "description": "A flag to determine whether to calculate the area of circle. Default is true.",
+    "default": true
+   },
+   "get_circumference": {
+    "type": "boolean",
+    "description": "A flag to determine whether to calculate the circumference of circle. Default is true.",
+    "default": true
+   }
+  },
+  "required": [
+   "radius"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00061525
+}

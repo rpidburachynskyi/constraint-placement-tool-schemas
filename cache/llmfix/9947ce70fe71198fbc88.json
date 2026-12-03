@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "pickup_location": {
+    "type": "string",
+    "description": "The location where the car will be picked up, in the format of 'City, State', such as 'Los Angeles, CA' or 'New York, NY'.",
+    "pattern": "^[A-Za-z]+(?:[\\-\\'\\., ]*[A-Za-z]+)*, [A-Za-z]{2}$"
+   }
+  },
+  "required": [
+   "pickup_location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00053375
+}

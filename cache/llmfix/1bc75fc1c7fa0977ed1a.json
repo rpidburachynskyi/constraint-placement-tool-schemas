@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "table": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "description": "A 2x2 contingency table presented in array form.",
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "alpha": {
+    "type": "number",
+    "description": "Significance level for the Chi-Squared test. Default is 0.05.",
+    "default": 0.05
+   }
+  },
+  "required": [
+   "table"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0007695
+}

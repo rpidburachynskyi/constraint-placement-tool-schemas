@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "location": {
+    "type": "string",
+    "description": "The city that you want to get the air quality data for."
+   },
+   "detail": {
+    "type": "boolean",
+    "description": "If true, additional data like PM2.5, PM10, ozone levels, and pollution sources will be retrieved. the value is set to false to default.",
+    "default": false
+   },
+   "historical": {
+    "type": "string",
+    "description": "Optional date (in 'YYYY-MM-DD' format) to retrieve historical data.",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+    "default": "today"
+   }
+  },
+  "required": [
+   "location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0010815
+}

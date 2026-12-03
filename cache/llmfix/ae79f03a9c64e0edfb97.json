@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "initial_investment": {
+    "type": "integer",
+    "description": "The initial investment amount."
+   },
+   "rate_of_return": {
+    "type": "number",
+    "description": "The annual rate of return."
+   },
+   "years": {
+    "type": "integer",
+    "description": "The time frame of the investment in years."
+   },
+   "contribution": {
+    "type": "integer",
+    "description": "Optional: Additional regular contributions. Default is 0.",
+    "default": 0
+   }
+  },
+  "required": [
+   "initial_investment",
+   "rate_of_return",
+   "years"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00063525
+}

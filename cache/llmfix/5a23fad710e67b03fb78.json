@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "initial_velocity": {
+    "type": "integer",
+    "description": "The initial velocity of the object in m/s."
+   },
+   "time": {
+    "type": "integer",
+    "description": "The time in seconds the object has been moving."
+   },
+   "acceleration": {
+    "type": "number",
+    "description": "The acceleration of the object in m/s^2. Default value is -9.81 (Earth's gravity)",
+    "default": -9.81
+   }
+  },
+  "required": [
+   "initial_velocity",
+   "time"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0006145
+}

@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "name": {
+    "type": "string",
+    "description": "The full name of the interviewer, formatted as 'First Last'.",
+    "pattern": "^[^\\s]+ [^\\s]+$"
+   }
+  },
+  "required": [
+   "name"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00067
+}

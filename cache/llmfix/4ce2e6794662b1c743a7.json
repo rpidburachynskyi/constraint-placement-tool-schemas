@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "output": {
+    "type": "string",
+    "enum": [
+     "sass",
+     "css"
+    ],
+    "description": "Output format: \"sass\" generates Sass code using igniteui-theming library functions. \"css\" generates CSS custom properties (variables) directly - useful for vanilla CSS projects or when you don't want Sass compilation. Defaults to tool-specific output (\"sass\" for theme generators, \"css\" for layout setters)."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00066
+}

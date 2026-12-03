@@ -1,0 +1,51 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "service_id"
+  ],
+  "properties": {
+   "service_id": {
+    "type": "integer",
+    "description": "Unique identifier for the service type. For example, 1 represents cleaning service, 2 for ironing service, and 3 for a comprehensive cleaning service."
+   },
+   "province_id": {
+    "type": [
+     "integer",
+     "null"
+    ],
+    "description": "Unique identifier for the province. For example, 1 corresponds to Bangkok, 2 to Chiang Mai, and 3 to Chonburi.",
+    "default": null
+   },
+   "district_name": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The name of the district where the service is required, such as 'Downtown'.",
+    "default": null
+   },
+   "sub_district_name": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The name of the sub-district within the district, like 'Old Town'.",
+    "default": null
+   },
+   "rating": {
+    "type": [
+     "number",
+     "null"
+    ],
+    "description": "The minimum average rating to filter service providers, on a scale from 1.0 to 5.0 with decimals representing fractional ratings.",
+    "minimum": 1.0,
+    "maximum": 5.0,
+    "default": null
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00121425
+}

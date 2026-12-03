@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "new_alarm_time"
+  ],
+  "properties": {
+   "new_alarm_time": {
+    "type": "string",
+    "description": "The time to set for the new alarm, in 24-hour format (HH:MM).",
+    "pattern": "^([01]\\d|2[0-3]):([0-5]\\d)$"
+   },
+   "new_alarm_name": {
+    "type": "string",
+    "description": "The label to assign to the new alarm.",
+    "default": "New alarm"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000666
+}

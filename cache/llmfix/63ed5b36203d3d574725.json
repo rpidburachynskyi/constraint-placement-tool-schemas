@@ -1,0 +1,45 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "text"
+  ],
+  "properties": {
+   "text": {
+    "type": "string",
+    "description": "The text content to be converted into speech."
+   },
+   "language": {
+    "type": "string",
+    "description": "The language in which the text is written, use default if nothing specified",
+    "enum": [
+     "en-US",
+     "es-ES",
+     "de-DE",
+     "fr-FR",
+     "it-IT"
+    ],
+    "default": "en-US"
+   },
+   "gender": {
+    "type": "string",
+    "description": "The gender of the voice used for the text-to-speech conversion, use default if nothing specified",
+    "enum": [
+     "male",
+     "female"
+    ],
+    "default": "female"
+   },
+   "speed": {
+    "type": "number",
+    "description": "The speed at which the speech is narrated, ranging from 0.5 (slow) to 2.0 (fast), use default if nothing specified",
+    "default": 1.0,
+    "minimum": 0.5,
+    "maximum": 2.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00086825
+}

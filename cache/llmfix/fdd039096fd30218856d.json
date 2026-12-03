@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "start_location": {
+    "type": "string",
+    "description": "The starting point of the journey."
+   },
+   "end_location": {
+    "type": "string",
+    "description": "The destination point of the journey."
+   },
+   "route_type": {
+    "type": "string",
+    "description": "Type of route to use (e.g., 'fastest', 'scenic'). Default is 'fastest'.",
+    "enum": [
+     "fastest",
+     "scenic"
+    ],
+    "default": "fastest"
+   }
+  },
+  "required": [
+   "start_location",
+   "end_location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000616
+}

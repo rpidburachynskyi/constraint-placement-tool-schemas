@@ -1,0 +1,20 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "report_format": {
+    "type": "string",
+    "enum": [
+     "summary",
+     "full",
+     "custom"
+    ],
+    "default": "summary",
+    "description": "Specifies the format of the project detail report."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0004175
+}

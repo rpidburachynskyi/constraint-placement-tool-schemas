@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "currency": {
+    "type": "string",
+    "description": "The currency in which the net worth will be returned. Default is 'USD'.",
+    "default": "USD"
+   }
+  },
+  "required": [
+   "currency"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00038875
+}

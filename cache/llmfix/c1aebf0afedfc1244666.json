@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "limit_alerts": {
+    "type": "integer",
+    "description": "Limit alert instances per rule. For list: 0 omits alerts. For get: <=0 defaults to 200. Max 200.",
+    "maximum": 200
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000572
+}

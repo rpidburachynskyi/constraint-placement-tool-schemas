@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "tableId": {
+    "type": "string",
+    "description": "Lead list (workflow table) ID to cancel. Required; callers have this from campaign context."
+   }
+  },
+  "required": [
+   "tableId"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00034975
+}

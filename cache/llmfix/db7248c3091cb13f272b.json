@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "perPage": {
+    "type": "integer",
+    "default": 10,
+    "minimum": 3,
+    "maximum": 100,
+    "description": "Number of entries per page, within the range of 3 to 100."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00039825
+}

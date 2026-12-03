@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "capabilityStatus": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "Condition of the capability assignment. The possible values are Enabled, Warning, Suspended, Deleted, LockedOut. See a detailed description of each value.",
+    "enum": [
+     "Enabled",
+     "Warning",
+     "Suspended",
+     "Deleted",
+     "LockedOut",
+     null
+    ]
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00052025
+}

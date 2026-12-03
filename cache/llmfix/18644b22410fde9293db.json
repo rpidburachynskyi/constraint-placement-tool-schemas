@@ -1,0 +1,36 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "degrees"
+  ],
+  "properties": {
+   "degrees": {
+    "type": "integer",
+    "description": "The degree of clockwise rotation to be applied to the image. Value must be between 0 and 360 degrees.",
+    "minimum": 0,
+    "maximum": 360
+   },
+   "image_format": {
+    "type": "string",
+    "description": "The format of the image to be rotated. For example, 'JPEG', 'PNG', 'BMP', etc.",
+    "enum": [
+     "JPEG",
+     "PNG",
+     "BMP",
+     "GIF",
+     "TIFF"
+    ],
+    "default": "JPEG"
+   },
+   "keep_original": {
+    "type": "boolean",
+    "description": "Indicates whether the original image should be kept unchanged. If set to false, the original image will be overwritten.",
+    "default": true
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000746
+}

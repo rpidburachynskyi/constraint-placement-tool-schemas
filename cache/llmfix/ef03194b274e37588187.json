@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "linkedin_url": {
+    "type": "string",
+    "description": "LinkedIn profile URL (e.g. \"https://www.linkedin.com/in/tim-zheng-677ba010\"). Pass this OR apollo_id."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00046875
+}

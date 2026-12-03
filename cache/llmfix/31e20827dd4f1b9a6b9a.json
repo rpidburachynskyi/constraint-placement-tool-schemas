@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "mode": {
+    "type": "string",
+    "description": "Mode of analysis, e.g. 'static' or 'dynamic'. Default is 'static'.",
+    "default": "static"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00056525
+}

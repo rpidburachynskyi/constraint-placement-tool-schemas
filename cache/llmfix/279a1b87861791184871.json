@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "database": {
+    "type": "string",
+    "description": "The default database to use on the server."
+   }
+  },
+  "required": [
+   "database"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00036275
+}

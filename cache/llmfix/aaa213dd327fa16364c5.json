@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "event_identifier",
+   "new_datetime"
+  ],
+  "properties": {
+   "event_identifier": {
+    "type": "string",
+    "description": "The unique identifier of the event to be rescheduled."
+   },
+   "new_datetime": {
+    "type": "string",
+    "description": "The new date and time for the event in ISO-8601 format, such as '2023-04-15T13:45:00Z'.",
+    "format": "date-time"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00057025
+}

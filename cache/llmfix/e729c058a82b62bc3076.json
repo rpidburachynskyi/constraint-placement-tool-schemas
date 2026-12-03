@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "unit": {
+    "type": "string",
+    "description": "The unit of distance. Defaults to miles if not specified.",
+    "default": "miles"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0010115
+}

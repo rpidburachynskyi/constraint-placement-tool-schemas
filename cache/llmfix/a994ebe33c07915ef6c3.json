@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "origin",
+   "destination",
+   "date",
+   "passengers"
+  ],
+  "properties": {
+   "origin": {
+    "type": "string",
+    "description": "The three-letter IATA code of the origin airport, such as 'SFO' for San Francisco International Airport.",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "destination": {
+    "type": "string",
+    "description": "The three-letter IATA code of the destination airport, similar to the origin format.",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "date": {
+    "type": "string",
+    "description": "The departure date of the flight in the format YYYY-MM-DD, such as '2023-04-15'.",
+    "format": "date"
+   },
+   "passengers": {
+    "type": "integer",
+    "description": "The total number of passengers traveling."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001116
+}

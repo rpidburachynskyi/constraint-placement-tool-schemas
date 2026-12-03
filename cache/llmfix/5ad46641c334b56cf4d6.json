@@ -1,0 +1,33 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "event_type",
+   "city"
+  ],
+  "properties": {
+   "event_type": {
+    "type": "string",
+    "description": "The type of cultural event to find. Events include concerts and plays.",
+    "enum": [
+     "Music",
+     "Theater"
+    ]
+   },
+   "city": {
+    "type": "string",
+    "description": "The city where the event is taking place, in the format 'City, State' or 'City, Country' (e.g., 'New York, NY' or 'London, UK'). State names must be abbreviated with two letters.",
+    "pattern": "^[^,]+, ([A-Za-z]{2}|[A-Za-z ]+)$"
+   },
+   "date": {
+    "type": "string",
+    "description": "The date of the event. Use the format 'YYYY-MM-DD'. If not specified, the current date is used.",
+    "format": "date",
+    "default": null
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0011965
+}

@@ -1,0 +1,41 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "substance": {
+    "type": "string",
+    "description": "The substance to be heated."
+   },
+   "mass": {
+    "type": "number",
+    "description": "The mass of the substance in grams."
+   },
+   "initial_temperature": {
+    "type": "number",
+    "description": "The initial temperature of the substance in degrees Celsius."
+   },
+   "final_temperature": {
+    "type": "number",
+    "description": "The final temperature of the substance in degrees Celsius."
+   },
+   "unit": {
+    "type": "string",
+    "description": "The unit to report the energy in. Options are 'joules' and 'calories'. Defaults to 'joules'.",
+    "enum": [
+     "joules",
+     "calories"
+    ],
+    "default": "joules"
+   }
+  },
+  "required": [
+   "substance",
+   "mass",
+   "initial_temperature",
+   "final_temperature"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000819
+}

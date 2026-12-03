@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "info": {
+    "type": "string",
+    "description": "The information sought. E.g., 'championships_won'."
+   }
+  },
+  "required": [
+   "info"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00038025
+}

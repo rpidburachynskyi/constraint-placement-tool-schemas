@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "player_name": {
+    "type": "string",
+    "description": "Name of the cricket player."
+   },
+   "matches": {
+    "type": "integer",
+    "description": "Number of past matches to consider for average calculation."
+   },
+   "match_format": {
+    "type": "string",
+    "description": "Format of the cricket matches considered (e.g., 'T20', 'ODI', 'Test'). Default is 'T20'.",
+    "default": "T20"
+   }
+  },
+  "required": [
+   "player_name",
+   "matches"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00064475
+}

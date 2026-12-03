@@ -1,0 +1,958 @@
+{
+ "packet_precision_v1final.jsonl": {
+  "items": 200,
+  "complete": 200,
+  "majority_correct": 197,
+  "precision_majority": 0.985,
+  "wilson95": [
+   0.9568342712073097,
+   0.9948857622067417
+  ],
+  "unanimous_items": 199,
+  "fleiss_kappa": 0.8983050847457638,
+  "disagreements": {
+   "F043": {
+    "A": [
+     true,
+     "The date is stated to be in ISO 8601 format, which for a date is full-date; 'e.g.' only illustrates the template. This one is borderline."
+    ],
+    "B": [
+     true,
+     "ISO 8601 format is stated as a rule for a date, so format date. The 'e.g.' applies only to the sample template. This is borderline because ISO 8601 is broader than RFC 3339 full-date."
+    ],
+    "C": [
+     false,
+     "'YYYY-MM-DD' comes after \"e.g.\", so it is only an example. \"ISO 8601 format\" alone does not fix it to a date rather than a date-time."
+    ]
+   }
+  },
+  "majority_incorrect": {
+   "F106": [
+    "Allowed values also include 'json', so ['srt','webvtt'] is incomplete; the subset is conditional on the subtitle use.",
+    "'json' is also an allowed value, so [srt, webvtt] is not the full list. The list is also split by condition (subtitles vs full transcript).",
+    "The description also allows 'json' for a full transcript, so an enum of only srt and webvtt leaves out a valid value."
+   ],
+   "F116": [
+    "The stated default is 600 000 ms, not 600, and the parameter applies only when wait_for_completion=true.",
+    "The stated default is 600 000 ms, not 600. The parameter is also conditional ('Only relevant when wait_for_completion=true').",
+    "The stated default is 600 000 ms; 600 is the wrong value."
+   ],
+   "F162": [
+    "'ISO 8601 end date (defaults to now)' does not pin full-date vs date-time ('now' suggests a timestamp), so format=date is not stated exactly.",
+    "'ISO 8601' does not fix date vs date-time, and 'defaults to now' points to a timestamp, so format=date is not stated exactly.",
+    "ISO 8601 does not fix date versus date-time, and 'defaults to now' points to a timestamp, so format 'date' is not stated exactly."
+   ]
+  },
+  "author_vs_majority_cohen_kappa": 0.7975708502024295,
+  "author_vs_majority_agree": 199,
+  "author_vs_majority_diff": {
+   "F162": {
+    "author": true,
+    "majority": false
+   }
+  }
+ },
+ "packet_precision_v2.jsonl": {
+  "items": 200,
+  "complete": 200,
+  "majority_correct": 177,
+  "precision_majority": 0.885,
+  "wilson95": [
+   0.8333528310151243,
+   0.9221362676743804
+  ],
+  "unanimous_items": 195,
+  "fleiss_kappa": 0.9191374663072774,
+  "disagreements": {
+   "P013": {
+    "A": [
+     true,
+     "The value is stated to be 'the email address', so format email applies; borderline, because no explicit format wording is given."
+    ],
+    "B": [
+     false,
+     "The text only says what the value is ('The email address of the user'); it states no format constraint."
+    ],
+    "C": [
+     false,
+     "The description only names the value ('the email address of the user'); it states no format constraint."
+    ]
+   },
+   "P109": {
+    "A": [
+     false,
+     "The default 'Node' applies only to the create action ('Base class for create'), which makes it conditional, like 'Used by: set'."
+    ],
+    "B": [
+     true,
+     "'(default: Node)' literal; param only applies to create, default holds whenever omitted."
+    ],
+    "C": [
+     true,
+     "'(default: Node)' gives a literal value; 'for create' says what the parameter is for, not a condition on the default."
+    ]
+   },
+   "P123": {
+    "A": [
+     false,
+     "The whole description is scoped to 'On poll calls', so the default 20 is conditional."
+    ],
+    "B": [
+     false,
+     "Default 20 applies 'On poll calls' only — conditional."
+    ],
+    "C": [
+     true,
+     "'Default 20.' stated literally; 'On poll calls' says where the parameter applies, not a condition on the default."
+    ]
+   },
+   "P128": {
+    "A": [
+     false,
+     "The default 1 is qualified 'PNG/JPG only', so it does not hold for every call and is conditional."
+    ],
+    "B": [
+     true,
+     "'(default: 1, ...)' literal; 'PNG/JPG only' limits applicability of param, not the default value."
+    ],
+    "C": [
+     true,
+     "'(default: 1 ...)' stated literally; 'PNG/JPG only' limits where scale applies, not the default value."
+    ]
+   },
+   "P160": {
+    "A": [
+     true,
+     "'(1-20)' bounds the value itself; 'when lite=false' says when the field is used and does not condition the bound"
+    ],
+    "B": [
+     false,
+     "The 1-20 range is given in a clause scoped to 'when lite=false', so it is conditional."
+    ],
+    "C": [
+     true,
+     "'(1-20, default 3)' gives bounds on the value; lite=false only says when it is used, the bounds don't change; default already in schema"
+    ]
+   }
+  },
+  "majority_incorrect": {
+   "P013": [
+    "The text only says what the value is ('The email address of the user'); it states no format constraint.",
+    "The description only names the value ('the email address of the user'); it states no format constraint."
+   ],
+   "P077": [
+    "The format is only 'typically' a timestamp, which is soft advice rather than a constraint.",
+    "'typically a timestamp in the format ... such as' is soft/example, not unconditional.",
+    "Format is hedged with 'typically' and 'such as' -> soft, not unconditional."
+   ],
+   "P101": [
+    "The schema node already encodes format date-time and the pattern, so it must not be listed again.",
+    "Schema already encodes format date-time (and pattern); redundant keyword is not to be listed again.",
+    "Schema anyOf branch already encodes format date-time, so it must not be listed again."
+   ],
+   "P102": [
+    "The schema node already encodes format date-time, so it must not be listed again.",
+    "Schema already encodes format date-time; redundant.",
+    "Schema anyOf branch already encodes format date-time, so it must not be listed again."
+   ],
+   "P110": [
+    "The parameter is an alternative ('Use this OR the individual fields'), and its own example has no offset, so format=date-time (RFC 3339) would reject the documented value.",
+    "Says ISO 8601 datetime but its own example lacks offset ('1987-07-15T14:00:00'), which JSON Schema date-time (RFC 3339) rejects; wrong value.",
+    "The example '1987-07-15T14:00:00' has no offset, which RFC 3339 date-time rejects, so format date-time does not match what the description states."
+   ],
+   "P118": [
+    "The schema node already encodes format date-time, so it must not be listed again.",
+    "Schema already encodes format date-time; redundant.",
+    "Schema anyOf branch already encodes format date-time, so it must not be listed again."
+   ],
+   "P119": [
+    "The schema node already encodes format date-time, so it must not be listed again.",
+    "Schema already encodes format date-time; redundant.",
+    "Schema anyOf branch already encodes format date-time, so it must not be listed again."
+   ],
+   "P123": [
+    "The whole description is scoped to 'On poll calls', so the default 20 is conditional.",
+    "Default 20 applies 'On poll calls' only — conditional."
+   ],
+   "P127": [
+    "The default depends on the action: true for set_static_mesh_spawner_meshes and false for import_graph, so it is conditional.",
+    "Default depends on action (true for one, false for import_graph) — conditional.",
+    "Default is conditional: true for set_static_mesh_spawner_meshes, false for import_graph."
+   ],
+   "P134": [
+    "'defaults to root' is a descriptive default (like 'workspace root'), not a quoted literal value",
+    "'defaults to root' names the root folder in words, like 'workspace root'; no literal value is given.",
+    "'defaults to root' is descriptive (unquoted), like 'Default: workspace root', not a literal value"
+   ],
+   "P135": [
+    "Default is a template with a {filename} placeholder that changes per call, so it is not one specific value",
+    "The default is a template that depends on {filename}, so there is no single specific value.",
+    "Default is a template depending on {filename}, not one specific value"
+   ],
+   "P139": [
+    "The 'import_texture_batch:' prefix limits the default to one action, so it is conditional",
+    "The default is scoped to the import_texture_batch action (prefix label), so it is conditional.",
+    "Prefixed 'import_texture_batch:' so the default applies only to that action (conditional)"
+   ],
+   "P144": [
+    "'defaults to cwd' is descriptive and gives no literal value",
+    "'defaults to cwd' is a descriptive default with no literal value.",
+    "'defaults to cwd' is descriptive, not a literal value"
+   ],
+   "P153": [
+    "The schema already encodes format date-time (and a pattern), so it is redundant",
+    "The schema's string branch already has format date-time, so the keyword is redundant.",
+    "Schema node already encodes format date-time (and pattern) in the anyOf string branch"
+   ],
+   "P156": [
+    "The schema already encodes format date-time",
+    "The schema already has format date-time, so the keyword is redundant.",
+    "Schema already encodes format date-time in anyOf branch"
+   ],
+   "P158": [
+    "The schema already encodes format date-time",
+    "The schema already has format date-time, so the keyword is redundant.",
+    "Schema already encodes format date-time in anyOf branch"
+   ],
+   "P162": [
+    "The default depends on the action (children 10, file_tree 5), so it is conditional",
+    "The default depends on the action ('Used by: children (default: 10), file_tree (default: 5)'), so it is conditional.",
+    "'Used by: children (default: 10), file_tree (default: 5)' is a per-action conditional default"
+   ],
+   "P170": [
+    "The schema already encodes format date-time",
+    "The schema already has format date-time, so the keyword is redundant.",
+    "Schema already encodes format date-time in anyOf branch"
+   ],
+   "P175": [
+    "The '[log]' prefix limits the field and its default to the log action, so it is conditional",
+    "The '[log]' prefix scopes the default to the log action, so it is conditional.",
+    "'[log]' prefix makes it action-specific (conditional)"
+   ],
+   "P179": [
+    "It falls back to 'the configured default sender', which is descriptive; the value 'sender' is never stated",
+    "The fallback is 'the configured default sender', which has no literal value; 'sender' is not stated anywhere.",
+    "Falls back to the configured default sender, a descriptive default with no literal value"
+   ],
+   "P183": [
+    "'Default: DATABASE_URL' points to an environment setting, not a literal identifier value; descriptive",
+    "'Default: DATABASE_URL' points to the database named by an environment variable, not to the literal string.",
+    "'Default: DATABASE_URL' points to an environment variable's value, not a literal identifier"
+   ],
+   "P195": [
+    "'default left-join' describes the join behaviour, not a default value for the path; the field is also required",
+    "'default left-join' describes the join mode, not a default value for this path parameter.",
+    "'default left-join' is the join mode, not a default value for this path parameter"
+   ],
+   "P196": [
+    "'Used by: details. Default: 1' ties the default to one action, so it is conditional",
+    "'Used by: details. Default: 1.' scopes the default to the details action, so it is conditional.",
+    "'Used by: details. Default: 1' applies only to one action (conditional)"
+   ]
+  },
+  "bfcl": {
+   "k": 98,
+   "n": 100,
+   "wilson95": [
+    0.929988209271456,
+    0.9944980324498376
+   ]
+  },
+  "automatelab": {
+   "k": 79,
+   "n": 100,
+   "wilson95": [
+    0.7002003116591013,
+    0.858343459380847
+   ]
+  }
+ },
+ "packet_recall_v2.jsonl": {
+  "items": 240,
+  "fleiss_kappa_any_constraint": 0.9463487332339788,
+  "recall_estimate": {
+   "bfcl": {
+    "S2_missed": 13,
+    "S2_n": 60,
+    "S3_missed": 5,
+    "S3_n": 60,
+    "tp_est": 989.8,
+    "fn_est": 664.0999999999999,
+    "recall_est": 0.5984642360481287,
+    "missed_types": {
+     "range": 5,
+     "default": 8,
+     "format": 5
+    }
+   },
+   "automatelab": {
+    "S2_missed": 17,
+    "S2_n": 60,
+    "S3_missed": 2,
+    "S3_n": 60,
+    "tp_est": 2778.43,
+    "fn_est": 1814.3333333333333,
+    "recall_est": 0.6049582350204561,
+    "missed_types": {
+     "default": 8,
+     "format": 5,
+     "range": 5,
+     "required": 1,
+     "enum": 2
+    }
+   }
+  },
+  "missed_items": {
+   "R004": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 2
+    },
+    "description": "Minimum average customer rating out of 5",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 5
+     }
+    ]
+   },
+   "R007": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Optionally retrieve additional details, by default this is set to false.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   "R013": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "The year for which to retrieve host count. Value should be in a four-digit format, such as 2023.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1000
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 9999
+     }
+    ]
+   },
+   "R015": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Extra features in the restaurant. default is ['Delivery'].",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "Delivery"
+      ]
+     }
+    ]
+   },
+   "R023": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The time for which the temperature is being requested, in the format of 'YYYY-MM-DD HH:MM:SS'. If null, the current time is used.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}$"
+     }
+    ]
+   },
+   "R029": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The time of departure in 24-hour format, e.g., '14:00'.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R030": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Age group of the visitor. Default is: ['adult']",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "adult"
+      ]
+     }
+    ]
+   },
+   "R042": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The unit in which the speed should be calculated, default is m/s.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "m/s"
+     }
+    ]
+   },
+   "R043": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The amount to be converted. If omitted, default to xchange rate of 1 unit source currency.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   "R047": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Title of the book. Default ''",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   "R048": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The unit of density. Default is kg/m³",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "kg/m³"
+     }
+    ]
+   },
+   "R050": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The face value of the bond, default is $1000.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1000
+     }
+    ]
+   },
+   "R057": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "The number of adults to reserve train tickets for. Must be between 1 to 5 adults.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 5
+     }
+    ]
+   },
+   "R076": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "The timespan for which the information will be fetched in seconds. Do not specify if t0 and t1 are provided. Must be less than or equal to 31,536,000 seconds (365 days).",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 31536000
+     }
+    ]
+   },
+   "R107": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "A list of email addresses that will receive the alert.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "items.format",
+      "value": "email"
+     }
+    ]
+   },
+   "R113": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 2,
+     "format": 1
+    },
+    "description": "The ISO country code (2-letter) for the city's country, such as 'US' for the United States.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minLength",
+      "value": 2
+     },
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 2
+     }
+    ]
+   },
+   "R114": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The full URL of the WordPress site to be scanned, including the protocol (e.g., 'http://example.com').",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ]
+   },
+   "R117": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The customer's updated email.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ]
+   },
+   "R121": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Delay between chunked RPC calls. Default 50ms (safe for Alchemy free tier).",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 50
+     }
+    ]
+   },
+   "R126": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "offset in the results array of returned keywords\n        optional field\n        default value: 0\n        if you specify the 10 value, the first ten keywords in the results array will be omitted and the data will be provided for the successive keywords",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R128": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Glob patterns (default: [\"**/*.md\"])",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "**/*.md"
+      ]
+     }
+    ]
+   },
+   "R129": {
+    "gold_types": [
+     "format",
+     "range"
+    ],
+    "votes": {
+     "range": 3,
+     "format": 3
+    },
+    "description": "Optional: the Hermes session ID this finding came from. Must match `/^[a-zA-Z0-9_-]{1,100}$/` — alnum + underscore + hyphen, 1-100 chars (Hermes's real format is `YYYYMMDD_HHMMSS_hex`, which fits). Malformed values return 400 `invalid_source_session_id`.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^[a-zA-Z0-9_-]{1,100}$"
+     },
+     {
+      "type": "range",
+      "keyword": "minLength",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 100
+     }
+    ]
+   },
+   "R133": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Aspect angle in degrees to apply to each natal longitude. 0 = conjunction/return (default), 180 = opposition, 90 = square, 120 = trine. The effective search target becomes (natal_longitude + aspect_angle) mod 360.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R135": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Optionally, the end time of the query in RFC3339 format (defaults to now)",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R145": {
+    "gold_types": [
+     "required"
+    ],
+    "votes": {
+     "required": 3
+    },
+    "description": "full name of the location\nrequired field\nonly in format \"Country\" (not \"City\" or \"Region\")\nexample:\n'United Kingdom', 'United States', 'Canada'",
+    "constraints_A": [
+     {
+      "type": "required",
+      "keyword": "required",
+      "value": true
+     }
+    ]
+   },
+   "R146": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 2
+    },
+    "description": "Cycle start date in format DD-MM-YYYY or MM-DD-YYYY (depends on QMetry instance date format configuration)",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}-\\d{2}-\\d{4}$"
+     }
+    ]
+   },
+   "R147": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "The employee identifier assigned to the user by the organization. The maximum length is 16 characters. Requires $select to retrieve. Supports $filter (eq, ne, not , ge, le, in, startsWith, and eq on null values).",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 16
+     }
+    ]
+   },
+   "R152": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Lowest severity to exclude. Default: high (excludes critical+high).",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "high"
+     }
+    ]
+   },
+   "R155": {
+    "gold_types": [
+     "default",
+     "enum"
+    ],
+    "votes": {
+     "default": 3,
+     "enum": 3
+    },
+    "description": "Kubectl version for Kubernetes apply. Options: 1.25.16, 1.26.12, 1.27.9. Default: 1.27.9",
+    "constraints_A": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "1.25.16",
+       "1.26.12",
+       "1.27.9"
+      ]
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "1.27.9"
+     }
+    ]
+   },
+   "R157": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Optional. The maximum number of results to return from this request.\n          Default is 50. If the value is negative, the request is rejected.\n          The presence of next_page_token in the response indicates that more results might be available.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     }
+    ]
+   },
+   "R158": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 2
+    },
+    "description": "Minimum overall rating (1-5).",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 5
+     }
+    ]
+   },
+   "R161": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Response scope: 'minimal' (name, compiler, proxy status only), 'metadata' (all except SourceCode), 'full' (default, complete).",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "full"
+     }
+    ]
+   },
+   "R165": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Start time (ISO 8601 format)",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R170": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Position on canvas (default: 0, 0)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": {
+       "x": 0,
+       "y": 0
+      }
+     }
+    ]
+   },
+   "R176": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Optional existing conversation UUID. If not provided, a new conversation ID will be generated for this conversation. This conversationId should be passed to all subsequent tool calls within the same chat session.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   "R204": {
+    "gold_types": [
+     "enum"
+    ],
+    "votes": {
+     "enum": 3
+    },
+    "description": "File status: added, modified, deleted, renamed",
+    "constraints_A": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "added",
+       "modified",
+       "deleted",
+       "renamed"
+      ]
+     }
+    ]
+   },
+   "R236": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Start column number (1-indexed)",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   }
+  }
+ }
+}

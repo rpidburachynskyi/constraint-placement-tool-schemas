@@ -1,0 +1,33 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "website": {
+    "type": "string",
+    "description": "The food website that has the recipe."
+   },
+   "recipe": {
+    "type": "string",
+    "description": "Name of the recipe."
+   },
+   "optional_meal_time": {
+    "type": "string",
+    "description": "Specific meal time of the day for the recipe (optional, could be 'Breakfast', 'Lunch', 'Dinner') Default is ''",
+    "enum": [
+     "",
+     "Breakfast",
+     "Lunch",
+     "Dinner"
+    ],
+    "default": ""
+   }
+  },
+  "required": [
+   "website",
+   "recipe"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00078775
+}

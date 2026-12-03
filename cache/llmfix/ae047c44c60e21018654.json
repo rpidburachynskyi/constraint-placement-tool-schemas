@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "genotype": {
+    "type": "string",
+    "enum": [
+     "AA",
+     "Aa",
+     "aa"
+    ],
+    "description": "The genotype which frequency is needed."
+   }
+  },
+  "required": [
+   "genotype"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0004255
+}

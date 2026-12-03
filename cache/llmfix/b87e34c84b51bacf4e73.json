@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "charge": {
+    "type": "number",
+    "description": "The charge in Coulombs."
+   },
+   "distance": {
+    "type": "integer",
+    "description": "The distance from the charge in meters."
+   },
+   "medium": {
+    "type": "string",
+    "description": "The medium in which the charge and the point of calculation is located. Default is 'vacuum'.",
+    "default": "vacuum"
+   }
+  },
+  "required": [
+   "charge",
+   "distance"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00064975
+}

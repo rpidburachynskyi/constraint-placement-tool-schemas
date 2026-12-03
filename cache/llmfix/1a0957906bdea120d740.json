@@ -1,0 +1,39 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "location": {
+    "type": "string",
+    "description": "The city where you want to check hotel availability."
+   },
+   "check_in_date": {
+    "type": "string",
+    "description": "The check-in date in the format YYYY-MM-DD.",
+    "format": "date"
+   },
+   "check_out_date": {
+    "type": "string",
+    "description": "The check-out date in the format YYYY-MM-DD.",
+    "format": "date"
+   },
+   "no_of_adults": {
+    "type": "integer",
+    "description": "The number of adults for the hotel booking."
+   },
+   "hotel_chain": {
+    "type": "string",
+    "description": "The hotel chain where you want to book the hotel.",
+    "default": "Hilton"
+   }
+  },
+  "required": [
+   "location",
+   "check_in_date",
+   "check_out_date",
+   "no_of_adults"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00100925
+}

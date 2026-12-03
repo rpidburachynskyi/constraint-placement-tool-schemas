@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "music_genre": {
+    "type": "string",
+    "description": "Music genre of the concerts."
+   }
+  },
+  "required": [
+   "music_genre"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000407
+}

@@ -1,0 +1,36 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "where_to",
+   "number_of_adults",
+   "check_in_date",
+   "check_out_date"
+  ],
+  "properties": {
+   "where_to": {
+    "type": "string",
+    "description": "The location of the house to book, in the format of 'City, State', such as 'San Francisco, CA'.",
+    "pattern": "^[A-Za-z .'-]+, [A-Za-z .'-]+$"
+   },
+   "number_of_adults": {
+    "type": "integer",
+    "description": "The number of adults to include in the reservation.",
+    "minimum": 1
+   },
+   "check_in_date": {
+    "type": "string",
+    "description": "The check-in date for the reservation in the format 'MM/DD/YYYY'.",
+    "pattern": "^(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])/[0-9]{4}$"
+   },
+   "check_out_date": {
+    "type": "string",
+    "description": "The check-out date for the reservation in the format 'MM/DD/YYYY'.",
+    "pattern": "^(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])/[0-9]{4}$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00135475
+}

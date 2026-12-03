@@ -1,0 +1,45 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "hotel_name",
+   "location",
+   "check_in",
+   "check_out",
+   "adults",
+   "children"
+  ],
+  "properties": {
+   "hotel_name": {
+    "type": "string",
+    "description": "The name of the hotel to book."
+   },
+   "location": {
+    "type": "string",
+    "description": "The location of the hotel, in the format of 'City, State', such as 'San Francisco, CA' or 'New York, NY'.",
+    "pattern": "^[^,]+,\\s*[A-Za-z]{2}$"
+   },
+   "check_in": {
+    "type": "string",
+    "description": "The check-in date for the booking, in the format 'YYYY-MM-DD'.",
+    "format": "date"
+   },
+   "check_out": {
+    "type": "string",
+    "description": "The check-out date for the booking, in the format 'YYYY-MM-DD'.",
+    "format": "date"
+   },
+   "adults": {
+    "type": "integer",
+    "description": "The number of adults included in the booking."
+   },
+   "children": {
+    "type": "integer",
+    "description": "The number of children included in the booking."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00119
+}

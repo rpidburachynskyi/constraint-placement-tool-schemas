@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "length": {
+    "type": "integer",
+    "description": "The length of the wire in meters."
+   },
+   "area": {
+    "type": "number",
+    "description": "The cross-sectional area of the wire in square meters."
+   },
+   "resistivity": {
+    "type": "string",
+    "description": "Resistivity of the material (Default: 'copper'). Allowed values: 'copper', 'aluminum'",
+    "enum": [
+     "copper",
+     "aluminum"
+    ],
+    "default": "copper"
+   }
+  },
+  "required": [
+   "length",
+   "area"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00062025
+}

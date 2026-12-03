@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "weight": {
+    "type": "number",
+    "description": "The weight of the input, denoting its influence on the neuron's state. Default is 1.0.",
+    "default": 1.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00041
+}

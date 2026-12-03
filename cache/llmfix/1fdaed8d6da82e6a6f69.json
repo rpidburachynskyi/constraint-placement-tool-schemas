@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "datetime": {
+    "type": "string",
+    "format": "date-time",
+    "description": "Alternative to year/month/day: ISO 8601 datetime (e.g. '1987-07-15T14:00:00'). year/month/day/hour are extracted automatically. Use this OR the individual fields."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00053525
+}

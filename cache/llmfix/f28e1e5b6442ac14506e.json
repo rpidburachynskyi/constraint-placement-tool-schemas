@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "userCredentials": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "gitlabUrl": {
+        "type": "string",
+        "format": "uri"
+       },
+       "accessToken": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "additionalProperties": false
+     },
+     {
+      "type": "null"
+     }
+    ],
+    "description": "Your GitLab credentials (optional — falls back to the configured env token if not provided)"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0008965
+}

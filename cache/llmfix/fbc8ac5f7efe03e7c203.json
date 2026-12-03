@@ -1,0 +1,52 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "from_city",
+   "to_city",
+   "departure_date"
+  ],
+  "properties": {
+   "from_city": {
+    "type": "string",
+    "description": "The city of departure, formatted as 'City, State' (e.g., 'New York, NY').",
+    "pattern": "^[A-Za-z .'\\-]+, [A-Z]{2}$"
+   },
+   "to_city": {
+    "type": "string",
+    "description": "The destination city, formatted as 'City, State' (e.g., 'Los Angeles, CA').",
+    "pattern": "^[A-Za-z .'\\-]+, [A-Z]{2}$"
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The date of departure in the format 'YYYY-MM-DD' (e.g., '2023-06-15').",
+    "format": "date",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   },
+   "num_passengers": {
+    "type": "integer",
+    "description": "The number of passengers for the trip.",
+    "enum": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "default": 1
+   },
+   "category": {
+    "type": "string",
+    "description": "The type of bus route based on the number of stops.",
+    "enum": [
+     "direct",
+     "one-stop"
+    ],
+    "default": "direct"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00133825
+}

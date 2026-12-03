@@ -1,0 +1,47 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "city",
+   "start_date",
+   "end_date",
+   "pickup_time"
+  ],
+  "properties": {
+   "city": {
+    "type": "string",
+    "description": "The city where the rental car will be picked up, in the format of 'City, State', such as 'Los Angeles, CA' or 'New York, NY'.",
+    "pattern": "^[A-Za-z .'\\-]+, [A-Za-z]{2}$"
+   },
+   "start_date": {
+    "type": "string",
+    "description": "The start date for the car rental in the format YYYY-MM-DD.",
+    "format": "date"
+   },
+   "end_date": {
+    "type": "string",
+    "description": "The end date for the car rental in the format YYYY-MM-DD.",
+    "format": "date"
+   },
+   "pickup_time": {
+    "type": "string",
+    "description": "The pick-up time for the rental car in 24-hour format HH:MM.",
+    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "car_type": {
+    "type": "string",
+    "description": "The desired type of rental car.",
+    "enum": [
+     "Hatchback",
+     "Sedan",
+     "SUV",
+     "dontcare"
+    ],
+    "default": "dontcare"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001309
+}

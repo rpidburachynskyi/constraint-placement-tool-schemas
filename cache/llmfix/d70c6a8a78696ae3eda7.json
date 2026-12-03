@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "key": {
+    "type": "string",
+    "description": "The key for the chord progression."
+   },
+   "chords": {
+    "type": "integer",
+    "description": "Number of chords in the progression."
+   },
+   "progression_type": {
+    "type": "string",
+    "description": "The type of the chord progression. Optional parameter. Default is 'major'.",
+    "default": "major"
+   }
+  },
+  "required": [
+   "key",
+   "chords"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0006555
+}

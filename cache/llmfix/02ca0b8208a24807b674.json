@@ -1,0 +1,21 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "period": {
+    "type": "string",
+    "enum": [
+     "Daily",
+     "Weekly",
+     "Monthly",
+     "Yearly"
+    ],
+    "default": "Yearly",
+    "description": "The period over which to check the price trend. Default 'Yearly'"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000448
+}

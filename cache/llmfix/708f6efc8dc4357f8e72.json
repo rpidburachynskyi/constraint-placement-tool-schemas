@@ -1,0 +1,33 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "departure_location",
+   "departure_time"
+  ],
+  "properties": {
+   "departure_location": {
+    "type": "string",
+    "description": "The departure location in the format of 'City (abbr), State', such as 'Los Angeles, CA' or 'New York, NY'.",
+    "pattern": "^[A-Za-zÀ-ÖØ-öø-ÿ0-9 .'\\-]+,\\s*[A-Z]{2}$"
+   },
+   "departure_time": {
+    "type": "string",
+    "description": "The departure time in the format of 'dd/mm/yyyy HH:MM', representing the local time of the departure location.",
+    "pattern": "^(0[1-9]|[12][0-9]|3[01])\\/(0[1-9]|1[0-2])\\/\\d{4}\\s([01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "return_time": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The return time in the format of 'dd/mm/yyyy HH:MM', representing the local time of the departure location. If not specified, a one-way ticket is booked.",
+    "default": null,
+    "pattern": "^(0[1-9]|[12][0-9]|3[01])\\/(0[1-9]|1[0-2])\\/\\d{4}\\s([01]\\d|2[0-3]):[0-5]\\d$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001486
+}

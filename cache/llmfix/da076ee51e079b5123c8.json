@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "site_id": {
+    "type": "string",
+    "description": "Optional. Override the active site for this single call without changing the global current site. Use this when running multiple Cowork chats against different WordPress sites in parallel so each chat can pin its own target site per tool call."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00045575
+}

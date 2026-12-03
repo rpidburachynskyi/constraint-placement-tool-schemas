@@ -1,0 +1,42 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "database_name": {
+    "type": "string",
+    "description": "The name of the database."
+   },
+   "table_name": {
+    "type": "string",
+    "description": "The name of the table from which records need to be fetched."
+   },
+   "conditions": {
+    "type": "object",
+    "properties": {
+     "department": {
+      "type": "string",
+      "description": "The name of the department of students."
+     },
+     "school": {
+      "type": "string",
+      "description": "The name of the school students are enrolled in."
+     }
+    },
+    "description": "The conditions based on which records are to be fetched."
+   },
+   "fetch_limit": {
+    "type": "integer",
+    "description": "Limits the number of records to be fetched. Default is 0, which means no limit.",
+    "default": 0
+   }
+  },
+  "required": [
+   "database_name",
+   "table_name",
+   "conditions"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0009
+}

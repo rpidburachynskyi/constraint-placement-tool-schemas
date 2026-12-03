@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "book_name": {
+    "type": "string",
+    "description": "The name of the book to search for."
+   },
+   "city": {
+    "type": "string",
+    "description": "The city to search within."
+   },
+   "availability": {
+    "type": "boolean",
+    "description": "If true, search for available copies. If false or omitted, search for any copy regardless of availability. Default is false",
+    "default": false
+   },
+   "genre": {
+    "type": "string",
+    "description": "The genre of the book to filter search (optional). Default is ''",
+    "default": ""
+   }
+  },
+  "required": [
+   "book_name",
+   "city"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00072
+}

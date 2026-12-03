@@ -1,0 +1,55 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "resourceTypes": {
+    "type": "array",
+    "items": {
+     "type": "string",
+     "enum": [
+      "api-management",
+      "app-service",
+      "application-gateway",
+      "application-insights",
+      "azure-blob-storage",
+      "azure-databricks",
+      "azure-disk-storage",
+      "azure-express-route",
+      "azure-files",
+      "azure-firewall",
+      "azure-iot-hub",
+      "azure-kubernetes-service",
+      "azure-log-analytics",
+      "azure-machine-learning",
+      "azure-netapp-files",
+      "azure-service-fabric",
+      "azure-sql-managed-instance",
+      "azure-traffic-manager",
+      "container-apps",
+      "cosmos-db",
+      "event-grid",
+      "event-hubs",
+      "front-door",
+      "function-apps",
+      "key-vault",
+      "load-balancer",
+      "mysql-database",
+      "postgresql",
+      "service-bus",
+      "sql-database",
+      "storage-accounts",
+      "virtual-machines",
+      "virtual-networks"
+     ]
+    },
+    "description": "The types of Azure resources to get WAF rules for."
+   }
+  },
+  "required": [
+   "resourceTypes"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00100275
+}

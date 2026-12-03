@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "current": {
+    "type": "integer",
+    "description": "The current flowing through the wire in Amperes."
+   },
+   "distance": {
+    "type": "integer",
+    "description": "The perpendicular distance from the wire to the point where the magnetic field is being calculated."
+   },
+   "permeability": {
+    "type": "number",
+    "description": "The permeability of the medium. Default is 12.57e-7 (Vacuum Permeability).",
+    "default": 1.257e-06
+   }
+  },
+  "required": [
+   "current",
+   "distance"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00068025
+}

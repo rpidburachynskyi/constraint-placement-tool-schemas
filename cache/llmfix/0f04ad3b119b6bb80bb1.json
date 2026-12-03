@@ -1,0 +1,39 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "q"
+  ],
+  "properties": {
+   "q": {
+    "type": "string",
+    "description": "The prompt for the LLM, provided in a supported language other than English. The format should be plain text."
+   },
+   "language": {
+    "type": "string",
+    "description": "The language of the input prompt.",
+    "enum": [
+     "Hindi",
+     "Arabic",
+     "Marathi"
+    ],
+    "default": "Hindi"
+   },
+   "max_length": {
+    "type": "integer",
+    "description": "The maximum length of the response in number of tokens (words or punctuation).",
+    "default": 150
+   },
+   "temperature": {
+    "type": "number",
+    "description": "The creativity level of the response, ranging from 0.0 (deterministic) to 1.0 (more creative).",
+    "default": 0.5,
+    "minimum": 0.0,
+    "maximum": 1.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00101625
+}

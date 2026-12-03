@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "teams": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "minItems": 2,
+    "maxItems": 2,
+    "description": "List of two teams who played the game."
+   },
+   "date": {
+    "type": "string",
+    "description": "The date of the game, formatted as YYYY-MM-DD.",
+    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+    "format": "date"
+   },
+   "venue": {
+    "type": "string",
+    "optional": true,
+    "description": "Optional: The venue of the game. Default is 'home'.",
+    "default": "home"
+   }
+  },
+  "required": [
+   "teams",
+   "date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00101075
+}

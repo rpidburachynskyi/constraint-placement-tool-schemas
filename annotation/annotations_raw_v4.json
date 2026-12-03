@@ -1,0 +1,7458 @@
+[
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 1,
+  "to": 67,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "P000",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Literal default 'San Francisco, CA' stated."
+   },
+   {
+    "item": "P001",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches the stated DD-MM-YYYY template."
+   },
+   {
+    "item": "P002",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P003",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Quoted empty-string default ''."
+   },
+   {
+    "item": "P004",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'defaults to false'."
+   },
+   {
+    "item": "P005",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 1'."
+   },
+   {
+    "item": "P006",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default value is 'real''."
+   },
+   {
+    "item": "P007",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a positive integer' gives minimum 1."
+   },
+   {
+    "item": "P008",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format YYYY-MM-DD is stated; the e.g. is only a sample value."
+   },
+   {
+    "item": "P009",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 'Texas Holdem''."
+   },
+   {
+    "item": "P010",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Closed list of four values with no 'etc.' or 'e.g.'."
+   },
+   {
+    "item": "P011",
+    "correct": false,
+    "wrong_keywords": [
+     "pattern"
+    ],
+    "reason": "The timestamp format is only an example ('such as') of an opaque server token."
+   },
+   {
+    "item": "P012",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a non-negative integer' gives minimum 0; the schema only has a default."
+   },
+   {
+    "item": "P013",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "yyyy-mm-dd maps to format date."
+   },
+   {
+    "item": "P014",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is true'."
+   },
+   {
+    "item": "P015",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Array with 'Default is empty array' gives []."
+   },
+   {
+    "item": "P016",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 5'."
+   },
+   {
+    "item": "P017",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'should be in the format of a UUID'."
+   },
+   {
+    "item": "P018",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date; the schema has no format."
+   },
+   {
+    "item": "P019",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default to '''; quoted empty string."
+   },
+   {
+    "item": "P020",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Quoted empty-string default."
+   },
+   {
+    "item": "P021",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches 24-hour HH:MM."
+   },
+   {
+    "item": "P022",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 'all''."
+   },
+   {
+    "item": "P023",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date; the schema has no format."
+   },
+   {
+    "item": "P024",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says date and time in ISO-8601, so format date-time."
+   },
+   {
+    "item": "P025",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P026",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P027",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default is 'yahoo finance''."
+   },
+   {
+    "item": "P028",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches dd-mm-yyyy; the format is stated and the e.g. is only a sample value."
+   },
+   {
+    "item": "P029",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is true'."
+   },
+   {
+    "item": "P030",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Positive integer gives minimum 1."
+   },
+   {
+    "item": "P031",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Quoted empty-string default is stated, although the parameter is required in the schema."
+   },
+   {
+    "item": "P032",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is false'."
+   },
+   {
+    "item": "P033",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Explicit \"Default '4/4'\" beyond the example."
+   },
+   {
+    "item": "P034",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default to true'."
+   },
+   {
+    "item": "P035",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches HH:MM; the schema has only a default."
+   },
+   {
+    "item": "P036",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches the dd/mm/yyyy template."
+   },
+   {
+    "item": "P037",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'ranging from 0.0 to 1.0' gives min 0 and max 1."
+   },
+   {
+    "item": "P038",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is English'; the schema has an enum but no default."
+   },
+   {
+    "item": "P039",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 'King''."
+   },
+   {
+    "item": "P040",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "ISO 8601 timestamp maps to format date-time."
+   },
+   {
+    "item": "P041",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'between 1 and 31' is an unconditional outer bound."
+   },
+   {
+    "item": "P042",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P043",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false'."
+   },
+   {
+    "item": "P044",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default is False'."
+   },
+   {
+    "item": "P045",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P046",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'If not specified, it will default to ascending'; the schema has an enum but no default."
+   },
+   {
+    "item": "P047",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Choices are' gives a closed enum, and the default 'trapezoid' is stated."
+   },
+   {
+    "item": "P048",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 12'."
+   },
+   {
+    "item": "P049",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 5' is stated, although the parameter is required in the schema."
+   },
+   {
+    "item": "P050",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "\"Default is 'x'\" (the 'for instance' part is separate)."
+   },
+   {
+    "item": "P051",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches 24-hour HH:MM."
+   },
+   {
+    "item": "P052",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P053",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches the YYYY-MM-DDTHH:MM:SSZ template."
+   },
+   {
+    "item": "P054",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 0.0'."
+   },
+   {
+    "item": "P055",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Array with 'Default is empty array' gives []."
+   },
+   {
+    "item": "P056",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default is 1000'."
+   },
+   {
+    "item": "P057",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P058",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Valid values range from 18 to 30'."
+   },
+   {
+    "item": "P059",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 'black''."
+   },
+   {
+    "item": "P060",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Array with 'Default is an empty list' gives []."
+   },
+   {
+    "item": "P061",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Positive integer gives minimum 1."
+   },
+   {
+    "item": "P062",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 1'."
+   },
+   {
+    "item": "P063",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches the mm-dd-yyyy template."
+   },
+   {
+    "item": "P064",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "\"Defaults to 'miles'\"."
+   },
+   {
+    "item": "P065",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 0'."
+   },
+   {
+    "item": "P066",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 12'."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 1,
+  "to": 67,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "P000",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'San Francisco, CA' stated literally."
+   },
+   {
+    "item": "P001",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'DD-MM-YYYY' stated; pattern matches the template."
+   },
+   {
+    "item": "P002",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated, so format date fits."
+   },
+   {
+    "item": "P003",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default."
+   },
+   {
+    "item": "P004",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'defaults to false'."
+   },
+   {
+    "item": "P005",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'Default 1'."
+   },
+   {
+    "item": "P006",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'real' stated."
+   },
+   {
+    "item": "P007",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a positive integer' gives minimum 1."
+   },
+   {
+    "item": "P008",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated; the e.g. only shows a sample value."
+   },
+   {
+    "item": "P009",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'Texas Holdem' stated."
+   },
+   {
+    "item": "P010",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Can be' gives four values with no etc. or e.g., so it reads as a closed list."
+   },
+   {
+    "item": "P011",
+    "correct": false,
+    "wrong_keywords": [
+     "pattern"
+    ],
+    "reason": "Timestamp format is given as an example ('such as') of an opaque server token."
+   },
+   {
+    "item": "P012",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Non-negative integer' gives minimum 0, which the schema does not have."
+   },
+   {
+    "item": "P013",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'yyyy-mm-dd' stated, so format date fits."
+   },
+   {
+    "item": "P014",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P015",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'Default is empty array' for an array parameter."
+   },
+   {
+    "item": "P016",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 5 stated."
+   },
+   {
+    "item": "P017",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says it should be in UUID format."
+   },
+   {
+    "item": "P018",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated; the schema has no format."
+   },
+   {
+    "item": "P019",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default ('Default to ''')."
+   },
+   {
+    "item": "P020",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default."
+   },
+   {
+    "item": "P021",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "24-hour 'HH:MM' stated; pattern matches."
+   },
+   {
+    "item": "P022",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'all' stated."
+   },
+   {
+    "item": "P023",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P024",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Date and time in ISO-8601 gives format date-time."
+   },
+   {
+    "item": "P025",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P026",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P027",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'yahoo finance' stated."
+   },
+   {
+    "item": "P028",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'dd-mm-yyyy' stated; pattern matches."
+   },
+   {
+    "item": "P029",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P030",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Positive integer' gives minimum 1."
+   },
+   {
+    "item": "P031",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default."
+   },
+   {
+    "item": "P032",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated."
+   },
+   {
+    "item": "P033",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default '4/4' stated literally."
+   },
+   {
+    "item": "P034",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P035",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'HH:MM' stated; the schema has only a default."
+   },
+   {
+    "item": "P036",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'dd/mm/yyyy' stated; pattern matches."
+   },
+   {
+    "item": "P037",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 0.0 to 1.0 stated."
+   },
+   {
+    "item": "P038",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default English stated; the schema has an enum but no default."
+   },
+   {
+    "item": "P039",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'King' stated."
+   },
+   {
+    "item": "P040",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'ISO 8601 timestamp', which gives date-time."
+   },
+   {
+    "item": "P041",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Value between 1 and 31 always holds; month dependence only narrows it further."
+   },
+   {
+    "item": "P042",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P043",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated."
+   },
+   {
+    "item": "P044",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default False stated."
+   },
+   {
+    "item": "P045",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P046",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says it defaults to ascending; the schema has no default."
+   },
+   {
+    "item": "P047",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Choices are' gives a closed list; default 'trapezoid' stated."
+   },
+   {
+    "item": "P048",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 12 stated."
+   },
+   {
+    "item": "P049",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 5 stated."
+   },
+   {
+    "item": "P050",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'x' stated."
+   },
+   {
+    "item": "P051",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'HH:MM' 24-hour stated."
+   },
+   {
+    "item": "P052",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P053",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Exact template 'YYYY-MM-DDTHH:MM:SSZ' stated; pattern matches."
+   },
+   {
+    "item": "P054",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 0.0 stated."
+   },
+   {
+    "item": "P055",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'Default is empty array' for an array parameter."
+   },
+   {
+    "item": "P056",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 1000 stated."
+   },
+   {
+    "item": "P057",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated."
+   },
+   {
+    "item": "P058",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Valid range 18 to 30 stated."
+   },
+   {
+    "item": "P059",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'black' stated."
+   },
+   {
+    "item": "P060",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description says 'Default is an empty list' for an array parameter."
+   },
+   {
+    "item": "P061",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Positive integer' gives minimum 1."
+   },
+   {
+    "item": "P062",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 1 stated."
+   },
+   {
+    "item": "P063",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'mm-dd-yyyy' stated; pattern matches."
+   },
+   {
+    "item": "P064",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'miles' stated."
+   },
+   {
+    "item": "P065",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 0 stated."
+   },
+   {
+    "item": "P066",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 12 stated."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 1,
+  "to": 67,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "P000",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "States the literal default 'San Francisco, CA'."
+   },
+   {
+    "item": "P001",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'DD-MM-YYYY' is stated; the pattern accepts exactly that template."
+   },
+   {
+    "item": "P002",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated, which is format date."
+   },
+   {
+    "item": "P003",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "States a quoted empty-string default."
+   },
+   {
+    "item": "P004",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says defaults to false."
+   },
+   {
+    "item": "P005",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default 1."
+   },
+   {
+    "item": "P006",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says the default value is 'real'."
+   },
+   {
+    "item": "P007",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a positive integer' means minimum 1."
+   },
+   {
+    "item": "P008",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated; the e.g. only gives a sample value."
+   },
+   {
+    "item": "P009",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says defaults to 'Texas Holdem'."
+   },
+   {
+    "item": "P010",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Gives a closed list of four values with no etc."
+   },
+   {
+    "item": "P011",
+    "correct": false,
+    "wrong_keywords": [
+     "pattern"
+    ],
+    "reason": "The timestamp format comes after 'such as', so it is an example, not a constraint."
+   },
+   {
+    "item": "P012",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a non-negative integer' means minimum 0; the schema has only a default."
+   },
+   {
+    "item": "P013",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'yyyy-mm-dd' is stated, which is format date."
+   },
+   {
+    "item": "P014",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is true."
+   },
+   {
+    "item": "P015",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "An empty-array default on an array counts as []; the schema has only items.enum."
+   },
+   {
+    "item": "P016",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 5."
+   },
+   {
+    "item": "P017",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says the value should be in UUID format."
+   },
+   {
+    "item": "P018",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated; the schema has only a null default."
+   },
+   {
+    "item": "P019",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default to ''' gives a quoted empty-string default."
+   },
+   {
+    "item": "P020",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "States a quoted empty-string default."
+   },
+   {
+    "item": "P021",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 24-hour 'HH:MM' is stated; the pattern matches it."
+   },
+   {
+    "item": "P022",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 'all'."
+   },
+   {
+    "item": "P023",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated; the schema default 'null' does not encode a format."
+   },
+   {
+    "item": "P024",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "An ISO-8601 date and time is stated, which is format date-time."
+   },
+   {
+    "item": "P025",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P026",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated; this is not in the schema."
+   },
+   {
+    "item": "P027",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says default is 'yahoo finance'."
+   },
+   {
+    "item": "P028",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'dd-mm-yyyy' is stated; the 'such as' only gives a sample value."
+   },
+   {
+    "item": "P029",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is true."
+   },
+   {
+    "item": "P030",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Positive integer' means minimum 1."
+   },
+   {
+    "item": "P031",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "States a quoted empty-string default."
+   },
+   {
+    "item": "P032",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is false."
+   },
+   {
+    "item": "P033",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default '4/4' (the e.g. is separate)."
+   },
+   {
+    "item": "P034",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default to true."
+   },
+   {
+    "item": "P035",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'HH:MM' is stated; the schema has only a default, not a pattern."
+   },
+   {
+    "item": "P036",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'dd/mm/yyyy' is stated; the pattern matches it."
+   },
+   {
+    "item": "P037",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 0.0 to 1.0 is stated."
+   },
+   {
+    "item": "P038",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is English; the schema has the enum but no default."
+   },
+   {
+    "item": "P039",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 'King'."
+   },
+   {
+    "item": "P040",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "An ISO 8601 timestamp is stated, which is date-time."
+   },
+   {
+    "item": "P041",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be between 1 and 31' holds always; the month only narrows it further."
+   },
+   {
+    "item": "P042",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P043",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default false."
+   },
+   {
+    "item": "P044",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says default is False."
+   },
+   {
+    "item": "P045",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P046",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says it defaults to ascending; the schema has the enum but no default."
+   },
+   {
+    "item": "P047",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Choices are' gives a closed list, and the default 'trapezoid' is stated."
+   },
+   {
+    "item": "P048",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default 12."
+   },
+   {
+    "item": "P049",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 5."
+   },
+   {
+    "item": "P050",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 'x'."
+   },
+   {
+    "item": "P051",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 24-hour 'HH:MM' is stated; the e.g. only gives a sample value."
+   },
+   {
+    "item": "P052",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P053",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Template 'YYYY-MM-DDTHH:MM:SSZ' is stated; the pattern accepts exactly that."
+   },
+   {
+    "item": "P054",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 0.0."
+   },
+   {
+    "item": "P055",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "An empty-array default on an array counts as []."
+   },
+   {
+    "item": "P056",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says default is 1000."
+   },
+   {
+    "item": "P057",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P058",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Valid values range from 18 to 30; the schema has only a default."
+   },
+   {
+    "item": "P059",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 'black'."
+   },
+   {
+    "item": "P060",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "An empty-list default on an array counts as []."
+   },
+   {
+    "item": "P061",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Positive integer' means minimum 1."
+   },
+   {
+    "item": "P062",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 1."
+   },
+   {
+    "item": "P063",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'mm-dd-yyyy' is stated; the pattern matches it."
+   },
+   {
+    "item": "P064",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says defaults to 'miles'."
+   },
+   {
+    "item": "P065",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default is 0."
+   },
+   {
+    "item": "P066",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Says Default 12."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 68,
+  "to": 134,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "P067",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated unconditionally, so format: date fits."
+   },
+   {
+    "item": "P068",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "ISO format 'YYYY-MM-DD' is stated, and the e.g. is only an example value."
+   },
+   {
+    "item": "P069",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'either summary or full' is a closed list, and the schema has only a default, no enum."
+   },
+   {
+    "item": "P070",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Valid values range from 100 to 599 is stated explicitly."
+   },
+   {
+    "item": "P071",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 0' is a literal default."
+   },
+   {
+    "item": "P072",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default is 8.854e-12' is a literal default."
+   },
+   {
+    "item": "P073",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 299792458 m/s is in the same unit as the parameter."
+   },
+   {
+    "item": "P074",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is [highways, ferries]' is a literal array default and is not in the schema."
+   },
+   {
+    "item": "P075",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is Texas' is a literal default."
+   },
+   {
+    "item": "P076",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The empty string is quoted as the default."
+   },
+   {
+    "item": "P077",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern accepts exactly the template YYYY-MM-DDTHH:MM:SSZ."
+   },
+   {
+    "item": "P078",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'between 1 and 100, inclusive' is stated."
+   },
+   {
+    "item": "P079",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated template 'YYYY-MM-DDTHH:MM:SSZ'."
+   },
+   {
+    "item": "P080",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 5' is a literal default."
+   },
+   {
+    "item": "P081",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be an integer between 1 and 5' is stated."
+   },
+   {
+    "item": "P082",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default to Jazz' is stated, and the schema has an enum but no default."
+   },
+   {
+    "item": "P083",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated format 'MM/DD/YYYY'."
+   },
+   {
+    "item": "P084",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated, and 'such as' only introduces an example value."
+   },
+   {
+    "item": "P085",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'formatted as YYYY-MM-DD' applies to any supplied value."
+   },
+   {
+    "item": "P086",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated template 'YYYY-MM-DDTHH:MM:SSZ'."
+   },
+   {
+    "item": "P087",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P088",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P089",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Must be a positive integer' gives minimum 1 for an integer type."
+   },
+   {
+    "item": "P090",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated format 'MM/DD/YYYY'."
+   },
+   {
+    "item": "P091",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 1' is a literal default."
+   },
+   {
+    "item": "P092",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 1' is a literal default."
+   },
+   {
+    "item": "P093",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The empty string is quoted as the default."
+   },
+   {
+    "item": "P094",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated format 'MM/DD/YYYY'."
+   },
+   {
+    "item": "P095",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P096",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default lunch' is a literal default."
+   },
+   {
+    "item": "P097",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P098",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Both the default 'copper' and 'Allowed values: copper, aluminum' are stated explicitly."
+   },
+   {
+    "item": "P099",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is false' is a literal default."
+   },
+   {
+    "item": "P100",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 6' is stated, and the schema has only min/max bounds."
+   },
+   {
+    "item": "P101",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false' is a literal default."
+   },
+   {
+    "item": "P102",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default true' is a literal default."
+   },
+   {
+    "item": "P103",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: \"main\"' is a literal default."
+   },
+   {
+    "item": "P104",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is 1' is stated, and the schema has only a minimum."
+   },
+   {
+    "item": "P105",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max: 100' is stated, and the default is already in the schema and is not proposed."
+   },
+   {
+    "item": "P106",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range 1-16 and default 4 are both stated."
+   },
+   {
+    "item": "P107",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: all' is stated, and the schema has an enum but no default."
+   },
+   {
+    "item": "P108",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: 0.28' is a literal default."
+   },
+   {
+    "item": "P109",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'End date YYYY-MM-DD' states the format."
+   },
+   {
+    "item": "P110",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'格式必须为 YYYY-MM-DD HH:mm:ss' ('format must be') is matched by the pattern with a space separator."
+   },
+   {
+    "item": "P111",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default false)' is a literal default."
+   },
+   {
+    "item": "P112",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: True' is a literal default and matches the string type."
+   },
+   {
+    "item": "P113",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'the value between 0 and 1' and 'number in [0,1]' state the range."
+   },
+   {
+    "item": "P114",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 1' is a literal default."
+   },
+   {
+    "item": "P115",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: false' is a literal default."
+   },
+   {
+    "item": "P116",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default true)' is a literal default."
+   },
+   {
+    "item": "P117",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (1-50) and 'Defaults to 20' are both stated."
+   },
+   {
+    "item": "P118",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 25' is stated, and the schema has only bounds."
+   },
+   {
+    "item": "P119",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the template YYYY-MM-DDTHH:MM, and the default 'now' is not proposed."
+   },
+   {
+    "item": "P120",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 20' is a literal default."
+   },
+   {
+    "item": "P121",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to true' is a literal default."
+   },
+   {
+    "item": "P122",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default false)' is a literal default."
+   },
+   {
+    "item": "P123",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 5' is stated, and the schema has only bounds."
+   },
+   {
+    "item": "P124",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: false' is a literal default."
+   },
+   {
+    "item": "P125",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 1' is stated; the 'used for keyword search' note says what the parameter is for, not when the default applies."
+   },
+   {
+    "item": "P126",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Max 100' is stated."
+   },
+   {
+    "item": "P127",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max 30' is stated."
+   },
+   {
+    "item": "P128",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is true' is a literal default."
+   },
+   {
+    "item": "P129",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (0-1) is stated."
+   },
+   {
+    "item": "P130",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (0-1) is stated."
+   },
+   {
+    "item": "P131",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "'query' and 'topic' are parameter names in a cross-parameter rule, not allowed values of topic (a free topic id)."
+   },
+   {
+    "item": "P132",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 20' is a literal default."
+   },
+   {
+    "item": "P133",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'low' (default) is stated, and the schema has an enum but no default."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 68,
+  "to": 134,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "P067",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated unconditionally -> format date"
+   },
+   {
+    "item": "P068",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "ISO 'YYYY-MM-DD' stated; the e.g. only illustrates a value"
+   },
+   {
+    "item": "P069",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'either summary or full' is a closed list; schema has no enum"
+   },
+   {
+    "item": "P070",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Valid values 100 to 599 stated unconditionally"
+   },
+   {
+    "item": "P071",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is 0"
+   },
+   {
+    "item": "P072",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default is 8.854e-12"
+   },
+   {
+    "item": "P073",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default value 299792458"
+   },
+   {
+    "item": "P074",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default ['highways','ferries'] stated literally"
+   },
+   {
+    "item": "P075",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is 'Texas'"
+   },
+   {
+    "item": "P076",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Literal empty string quoted as default"
+   },
+   {
+    "item": "P077",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches exactly YYYY-MM-DDTHH:MM:SSZ; lookback bound not proposed"
+   },
+   {
+    "item": "P078",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Must be between 1 and 100 inclusive"
+   },
+   {
+    "item": "P079",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches exactly YYYY-MM-DDTHH:MM:SSZ"
+   },
+   {
+    "item": "P080",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is 5"
+   },
+   {
+    "item": "P081",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Must be integer between 1 and 5; schema has only default"
+   },
+   {
+    "item": "P082",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'Jazz'; schema has enum but no default"
+   },
+   {
+    "item": "P083",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches MM/DD/YYYY; e.g. only illustrates value"
+   },
+   {
+    "item": "P084",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' stated; 'such as' illustrates value"
+   },
+   {
+    "item": "P085",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Formatted as 'YYYY-MM-DD' stated for supplied values"
+   },
+   {
+    "item": "P086",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches exactly YYYY-MM-DDTHH:MM:SSZ"
+   },
+   {
+    "item": "P087",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' -> format date"
+   },
+   {
+    "item": "P088",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' -> format date"
+   },
+   {
+    "item": "P089",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Must be a positive integer -> minimum 1"
+   },
+   {
+    "item": "P090",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches MM/DD/YYYY"
+   },
+   {
+    "item": "P091",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is 1"
+   },
+   {
+    "item": "P092",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 1"
+   },
+   {
+    "item": "P093",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Literal '' quoted as default"
+   },
+   {
+    "item": "P094",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches MM/DD/YYYY"
+   },
+   {
+    "item": "P095",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' -> format date"
+   },
+   {
+    "item": "P096",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'lunch' stated"
+   },
+   {
+    "item": "P097",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'YYYY-MM-DD' -> format date"
+   },
+   {
+    "item": "P098",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 'copper' and 'Allowed values' copper/aluminum"
+   },
+   {
+    "item": "P099",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is false"
+   },
+   {
+    "item": "P100",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default 6; range already in schema and not proposed"
+   },
+   {
+    "item": "P101",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated"
+   },
+   {
+    "item": "P102",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default true"
+   },
+   {
+    "item": "P103",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default \"main\""
+   },
+   {
+    "item": "P104",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is 1; minimum already in schema and not proposed"
+   },
+   {
+    "item": "P105",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "max 100 stated; default already in schema"
+   },
+   {
+    "item": "P106",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "1-16 range and default 4 stated"
+   },
+   {
+    "item": "P107",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default all; schema has enum but no default"
+   },
+   {
+    "item": "P108",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 0.28"
+   },
+   {
+    "item": "P109",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD -> format date"
+   },
+   {
+    "item": "P110",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Must be YYYY-MM-DD HH:mm:ss; pattern matches that template"
+   },
+   {
+    "item": "P111",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default false"
+   },
+   {
+    "item": "P112",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: True; string type so 'True' matches"
+   },
+   {
+    "item": "P113",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "value between 0 and 1 / number in [0,1] stated"
+   },
+   {
+    "item": "P114",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default 1"
+   },
+   {
+    "item": "P115",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: false"
+   },
+   {
+    "item": "P116",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default true"
+   },
+   {
+    "item": "P117",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "1-50 range and default 20 stated"
+   },
+   {
+    "item": "P118",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to 25; range already in schema"
+   },
+   {
+    "item": "P119",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Pattern matches YYYY-MM-DDTHH:MM; 'default: now' not proposed"
+   },
+   {
+    "item": "P120",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default: 20"
+   },
+   {
+    "item": "P121",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to true"
+   },
+   {
+    "item": "P122",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default false"
+   },
+   {
+    "item": "P123",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default 5; range already in schema"
+   },
+   {
+    "item": "P124",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default: false"
+   },
+   {
+    "item": "P125",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default 1 stated; 'used for keyword search' describes usage, not the default"
+   },
+   {
+    "item": "P126",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Max 100"
+   },
+   {
+    "item": "P127",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "max 30, same unit (days)"
+   },
+   {
+    "item": "P128",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is true"
+   },
+   {
+    "item": "P129",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "(0-1) range"
+   },
+   {
+    "item": "P130",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "(0-1) range"
+   },
+   {
+    "item": "P131",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "'query'/'topic' are names of other parameters, not allowed values of topic"
+   },
+   {
+    "item": "P132",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "default 20"
+   },
+   {
+    "item": "P133",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'low' (default) stated; schema has enum but no default"
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 68,
+  "to": 134,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "P067",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description states the format 'YYYY-MM-DD', which is format date."
+   },
+   {
+    "item": "P068",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The ISO format 'YYYY-MM-DD' is stated outright. The e.g. only gives a sample value."
+   },
+   {
+    "item": "P069",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'either summary or full' is a closed list, so it is an enum."
+   },
+   {
+    "item": "P070",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says valid values range from 100 to 599."
+   },
+   {
+    "item": "P071",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is 0'."
+   },
+   {
+    "item": "P072",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default is 8.854e-12'."
+   },
+   {
+    "item": "P073",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says the default is 299792458."
+   },
+   {
+    "item": "P074",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the literal array default ['highways','ferries']."
+   },
+   {
+    "item": "P075",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is Texas'."
+   },
+   {
+    "item": "P076",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default."
+   },
+   {
+    "item": "P077",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern accepts exactly YYYY-MM-DDTHH:MM:SSZ. The lookback limit is not proposed."
+   },
+   {
+    "item": "P078",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says values are between 1 and 100, inclusive."
+   },
+   {
+    "item": "P079",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated YYYY-MM-DDTHH:MM:SSZ template."
+   },
+   {
+    "item": "P080",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is 5'."
+   },
+   {
+    "item": "P081",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Must be an integer between 1 and 5'. The schema has no bounds yet."
+   },
+   {
+    "item": "P082",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says the default is Jazz. The schema has the enum but no default."
+   },
+   {
+    "item": "P083",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated MM/DD/YYYY format. The e.g. is only an illustration."
+   },
+   {
+    "item": "P084",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format 'YYYY-MM-DD' is stated, and 'such as' only introduces an example."
+   },
+   {
+    "item": "P085",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The value is formatted as 'YYYY-MM-DD', which is format date."
+   },
+   {
+    "item": "P086",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated YYYY-MM-DDTHH:MM:SSZ template."
+   },
+   {
+    "item": "P087",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P088",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P089",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "A positive integer means minimum 1."
+   },
+   {
+    "item": "P090",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated MM/DD/YYYY format."
+   },
+   {
+    "item": "P091",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is 1'."
+   },
+   {
+    "item": "P092",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default 1'."
+   },
+   {
+    "item": "P093",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description quotes the empty string as the default."
+   },
+   {
+    "item": "P094",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated MM/DD/YYYY format."
+   },
+   {
+    "item": "P095",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P096",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says the default is 'lunch'. The soft 'could be' list is correctly not proposed as an enum."
+   },
+   {
+    "item": "P097",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format 'YYYY-MM-DD' is stated."
+   },
+   {
+    "item": "P098",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the default 'copper' and the closed allowed values copper and aluminum."
+   },
+   {
+    "item": "P099",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is false'."
+   },
+   {
+    "item": "P100",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default 6'. The schema has only min and max."
+   },
+   {
+    "item": "P101",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default false'."
+   },
+   {
+    "item": "P102",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default true'."
+   },
+   {
+    "item": "P103",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default: \"main\"'."
+   },
+   {
+    "item": "P104",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is 1'. The minimum is already in the schema and is not proposed."
+   },
+   {
+    "item": "P105",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'max: 100'. The default is already in the schema and is not proposed."
+   },
+   {
+    "item": "P106",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the range 1-16 and the default 4."
+   },
+   {
+    "item": "P107",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default: all'."
+   },
+   {
+    "item": "P108",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default: 0.28'."
+   },
+   {
+    "item": "P109",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The format YYYY-MM-DD is stated."
+   },
+   {
+    "item": "P110",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says the format must be YYYY-MM-DD HH:mm:ss, and the pattern matches it, including the space."
+   },
+   {
+    "item": "P111",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default false'."
+   },
+   {
+    "item": "P112",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default: True'. The schema type is string, so the value 'True' fits."
+   },
+   {
+    "item": "P113",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'the value between 0 and 1' and 'number in [0,1]'."
+   },
+   {
+    "item": "P114",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default 1'."
+   },
+   {
+    "item": "P115",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default: false'."
+   },
+   {
+    "item": "P116",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default true'."
+   },
+   {
+    "item": "P117",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the range 1-50 and says it defaults to 20."
+   },
+   {
+    "item": "P118",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says it defaults to 25. The bounds are already in the schema."
+   },
+   {
+    "item": "P119",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The pattern matches the stated YYYY-MM-DDTHH:MM template."
+   },
+   {
+    "item": "P120",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default: 20'."
+   },
+   {
+    "item": "P121",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says it defaults to true."
+   },
+   {
+    "item": "P122",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default false'."
+   },
+   {
+    "item": "P123",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default 5'. The bounds are already in the schema."
+   },
+   {
+    "item": "P124",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default: false'."
+   },
+   {
+    "item": "P125",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default 1'."
+   },
+   {
+    "item": "P126",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Max 100'."
+   },
+   {
+    "item": "P127",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'max 30'."
+   },
+   {
+    "item": "P128",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'Default is true'."
+   },
+   {
+    "item": "P129",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the range (0-1)."
+   },
+   {
+    "item": "P130",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description gives the range (0-1)."
+   },
+   {
+    "item": "P131",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "The topic value is a free topic id. 'query' and 'topic' are names of parameters, not allowed values."
+   },
+   {
+    "item": "P132",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description says 'default 20'."
+   },
+   {
+    "item": "P133",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description marks 'low' as the default. The enum is already in the schema."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 135,
+  "to": 200,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "P134",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: day)' states the default; the enum is already in the schema."
+   },
+   {
+    "item": "P135",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(0-1)' gives the numeric bounds."
+   },
+   {
+    "item": "P136",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 0)' is stated."
+   },
+   {
+    "item": "P137",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "A start date in ISO 8601 maps to format date; required is already in the schema."
+   },
+   {
+    "item": "P138",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 50, max 200' are both stated."
+   },
+   {
+    "item": "P139",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD maps to format date."
+   },
+   {
+    "item": "P140",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 5)' is stated."
+   },
+   {
+    "item": "P141",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default true)' is stated."
+   },
+   {
+    "item": "P142",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max: 30000' is stated; the default is already in the schema and is not proposed."
+   },
+   {
+    "item": "P143",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 10)' is stated."
+   },
+   {
+    "item": "P144",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 0)' is stated."
+   },
+   {
+    "item": "P145",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 10' is stated; 'increase' is only advice."
+   },
+   {
+    "item": "P146",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default true)' is stated."
+   },
+   {
+    "item": "P147",
+    "correct": false,
+    "wrong_keywords": [
+     "default"
+    ],
+    "reason": "'One of' gives a closed enum and that part is correct, but no default is stated; ', ' is garbage."
+   },
+   {
+    "item": "P148",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 1024)' is stated."
+   },
+   {
+    "item": "P149",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 0.1)' is stated."
+   },
+   {
+    "item": "P150",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 10)' is stated; the bounds are already in the schema."
+   },
+   {
+    "item": "P151",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 50)' is stated."
+   },
+   {
+    "item": "P152",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 0.' is stated."
+   },
+   {
+    "item": "P153",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 50)' is stated."
+   },
+   {
+    "item": "P154",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 10)' is stated."
+   },
+   {
+    "item": "P155",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "''utf-8' (default)' is stated."
+   },
+   {
+    "item": "P156",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'cash(default)' is stated."
+   },
+   {
+    "item": "P157",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 10' is stated; the max is already in the schema."
+   },
+   {
+    "item": "P158",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 100.' is stated."
+   },
+   {
+    "item": "P159",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 15.' is stated; the range is already in the schema."
+   },
+   {
+    "item": "P160",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(1-1440)' gives the bounds."
+   },
+   {
+    "item": "P161",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: 10000.' is stated; the 15000-20000 range is only advice."
+   },
+   {
+    "item": "P162",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 10.' is stated; the parenthetical limits where the parameter applies, not the default."
+   },
+   {
+    "item": "P163",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "(YYYY-MM-DD) maps to format date."
+   },
+   {
+    "item": "P164",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'duration (default)' is stated."
+   },
+   {
+    "item": "P165",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(0-1)' gives the bounds."
+   },
+   {
+    "item": "P166",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The stated format \"yyyy-mm-dd\" maps to format date."
+   },
+   {
+    "item": "P167",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(max 100)' is stated; the default is already in the schema."
+   },
+   {
+    "item": "P168",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: \"unstaged\")' is stated."
+   },
+   {
+    "item": "P169",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default true)' is stated; 'ignored if joinWith' affects how the value is used, not the default."
+   },
+   {
+    "item": "P170",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(1-50)' gives the bounds."
+   },
+   {
+    "item": "P171",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: false' is stated."
+   },
+   {
+    "item": "P172",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: false)' is stated."
+   },
+   {
+    "item": "P173",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 1.0)' is stated."
+   },
+   {
+    "item": "P174",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: 18.12' is stated, as a string."
+   },
+   {
+    "item": "P175",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'If true (default)' gives default true."
+   },
+   {
+    "item": "P176",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is `false`' is stated."
+   },
+   {
+    "item": "P177",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false.' is stated."
+   },
+   {
+    "item": "P178",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to true.' is stated."
+   },
+   {
+    "item": "P179",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(0-1)' gives the bounds."
+   },
+   {
+    "item": "P180",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 1)' is stated."
+   },
+   {
+    "item": "P181",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: CAPTURE)' is stated."
+   },
+   {
+    "item": "P182",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: unrestricted)' is stated."
+   },
+   {
+    "item": "P183",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'private (default)' is stated."
+   },
+   {
+    "item": "P184",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 'desc'.' is stated."
+   },
+   {
+    "item": "P185",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "A start date in ISO 8601 maps to format date; required is already in the schema."
+   },
+   {
+    "item": "P186",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(1–31)' gives the bounds."
+   },
+   {
+    "item": "P187",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(1-3)' gives the bounds."
+   },
+   {
+    "item": "P188",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Optional (default false)' is stated."
+   },
+   {
+    "item": "P189",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 100.' is stated."
+   },
+   {
+    "item": "P190",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 0)' is stated; the minimum is already in the schema."
+   },
+   {
+    "item": "P191",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default 1)' is stated."
+   },
+   {
+    "item": "P192",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false.' is stated."
+   },
+   {
+    "item": "P193",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 180000' is stated."
+   },
+   {
+    "item": "P194",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max: 20' is stated; the default is already in the schema."
+   },
+   {
+    "item": "P195",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: 10)' is stated."
+   },
+   {
+    "item": "P196",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(max 256 chars)' gives maxLength 256."
+   },
+   {
+    "item": "P197",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "'location' and 'bbox' are parameter names in an either/or requirement, not allowed values of bbox."
+   },
+   {
+    "item": "P198",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'(default: false)' is stated."
+   },
+   {
+    "item": "P199",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to \"send\".' is stated."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 135,
+  "to": 200,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "P134",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description states default: day; enum already in schema, default not."
+   },
+   {
+    "item": "P135",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range (0-1) stated unconditionally."
+   },
+   {
+    "item": "P136",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Description states default: 0."
+   },
+   {
+    "item": "P137",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description asks for an ISO 8601 start date, which matches format date."
+   },
+   {
+    "item": "P138",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 50 and max 200 both stated."
+   },
+   {
+    "item": "P139",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD template is format date."
+   },
+   {
+    "item": "P140",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 5 stated."
+   },
+   {
+    "item": "P141",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P142",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Max 30000 stated; default already in schema and not re-proposed."
+   },
+   {
+    "item": "P143",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 10 stated."
+   },
+   {
+    "item": "P144",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 0 stated."
+   },
+   {
+    "item": "P145",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 10 stated; the increase hint is only advice."
+   },
+   {
+    "item": "P146",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P147",
+    "correct": false,
+    "wrong_keywords": [
+     "default"
+    ],
+    "reason": "Enum list is stated exhaustively ('One of'), but no default value is given; ', ' is garbage."
+   },
+   {
+    "item": "P148",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 1024 stated."
+   },
+   {
+    "item": "P149",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 0.1 stated."
+   },
+   {
+    "item": "P150",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 10 stated; bounds already in schema."
+   },
+   {
+    "item": "P151",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 50 stated."
+   },
+   {
+    "item": "P152",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to 0 stated; schema has no default."
+   },
+   {
+    "item": "P153",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 50 stated."
+   },
+   {
+    "item": "P154",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 10 stated."
+   },
+   {
+    "item": "P155",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'utf-8' (default) stated."
+   },
+   {
+    "item": "P156",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "cash(default) stated."
+   },
+   {
+    "item": "P157",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 10 stated; max already in schema."
+   },
+   {
+    "item": "P158",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to 100 stated."
+   },
+   {
+    "item": "P159",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 15 stated; range already in schema."
+   },
+   {
+    "item": "P160",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 1-1440 stated."
+   },
+   {
+    "item": "P161",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 10000 stated; 'bump to' is advice, not proposed."
+   },
+   {
+    "item": "P162",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 10 stated; bounds already in schema."
+   },
+   {
+    "item": "P163",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "YYYY-MM-DD is format date."
+   },
+   {
+    "item": "P164",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "duration (default) stated."
+   },
+   {
+    "item": "P165",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range (0-1) stated."
+   },
+   {
+    "item": "P166",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Date format yyyy-mm-dd stated explicitly; default is descriptive and not proposed."
+   },
+   {
+    "item": "P167",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Max 100 stated; default already in schema."
+   },
+   {
+    "item": "P168",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default \"unstaged\" stated."
+   },
+   {
+    "item": "P169",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default true stated."
+   },
+   {
+    "item": "P170",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 1-50 stated."
+   },
+   {
+    "item": "P171",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: false stated."
+   },
+   {
+    "item": "P172",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: false stated."
+   },
+   {
+    "item": "P173",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 1.0 stated."
+   },
+   {
+    "item": "P174",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 18.12 stated (string type)."
+   },
+   {
+    "item": "P175",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'If true (default)' gives default true."
+   },
+   {
+    "item": "P176",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default is `false` stated."
+   },
+   {
+    "item": "P177",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated."
+   },
+   {
+    "item": "P178",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to true stated."
+   },
+   {
+    "item": "P179",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range (0-1) stated."
+   },
+   {
+    "item": "P180",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 1 stated."
+   },
+   {
+    "item": "P181",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: CAPTURE stated."
+   },
+   {
+    "item": "P182",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: unrestricted stated."
+   },
+   {
+    "item": "P183",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "private (default) stated."
+   },
+   {
+    "item": "P184",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to 'desc' stated."
+   },
+   {
+    "item": "P185",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The description asks for an ISO 8601 start date, which matches format date (same as P137)."
+   },
+   {
+    "item": "P186",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 1–31 stated."
+   },
+   {
+    "item": "P187",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Range 1-3 stated."
+   },
+   {
+    "item": "P188",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated."
+   },
+   {
+    "item": "P189",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to 100 stated."
+   },
+   {
+    "item": "P190",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 0 stated; schema has only minimum."
+   },
+   {
+    "item": "P191",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 1 stated."
+   },
+   {
+    "item": "P192",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default false stated."
+   },
+   {
+    "item": "P193",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default 180000 stated."
+   },
+   {
+    "item": "P194",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Max 20 stated; default already in schema."
+   },
+   {
+    "item": "P195",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: 10 stated."
+   },
+   {
+    "item": "P196",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Max 256 chars gives maxLength 256."
+   },
+   {
+    "item": "P197",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "'location'/'bbox' names the parameters, one of which must be supplied; they are not allowed values for bbox."
+   },
+   {
+    "item": "P198",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Default: false stated."
+   },
+   {
+    "item": "P199",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "Defaults to \"send\" stated."
+   }
+  ]
+ },
+ {
+  "file": "packet_precision_v4.jsonl",
+  "task": "P",
+  "from": 135,
+  "to": 200,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "P134",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: day' is stated; the schema has an enum but no default."
+   },
+   {
+    "item": "P135",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (0-1) is stated."
+   },
+   {
+    "item": "P136",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 0' is stated."
+   },
+   {
+    "item": "P137",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "A start date in ISO 8601 format means format date; the schema already marks it required."
+   },
+   {
+    "item": "P138",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 50, max 200' is stated."
+   },
+   {
+    "item": "P139",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The YYYY-MM-DD format is stated."
+   },
+   {
+    "item": "P140",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 5' is stated."
+   },
+   {
+    "item": "P141",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default true' is stated."
+   },
+   {
+    "item": "P142",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max: 30000' is stated; the default is already in the schema and is not proposed."
+   },
+   {
+    "item": "P143",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 10' is stated."
+   },
+   {
+    "item": "P144",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 0' is stated."
+   },
+   {
+    "item": "P145",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 10' is stated; the rest is advice."
+   },
+   {
+    "item": "P146",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default true' is stated."
+   },
+   {
+    "item": "P147",
+    "correct": false,
+    "wrong_keywords": [
+     "default"
+    ],
+    "reason": "The enum list is stated and closed, but the description gives no default, and ', ' is a garbage value."
+   },
+   {
+    "item": "P148",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 1024' is stated."
+   },
+   {
+    "item": "P149",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 0.1' is stated."
+   },
+   {
+    "item": "P150",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 10' is stated; the range is already in the schema."
+   },
+   {
+    "item": "P151",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 50' is stated."
+   },
+   {
+    "item": "P152",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 0' is stated."
+   },
+   {
+    "item": "P153",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 50' is stated."
+   },
+   {
+    "item": "P154",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 10' is stated."
+   },
+   {
+    "item": "P155",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'utf-8' (default) is stated."
+   },
+   {
+    "item": "P156",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'cash(default)' is stated."
+   },
+   {
+    "item": "P157",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 10' is stated; the max is already in the schema."
+   },
+   {
+    "item": "P158",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 100' is stated."
+   },
+   {
+    "item": "P159",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 15' is stated; the range is already in the schema."
+   },
+   {
+    "item": "P160",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (1-1440) is stated in the same unit (minutes)."
+   },
+   {
+    "item": "P161",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: 10000' is stated; the 'bump' is advice."
+   },
+   {
+    "item": "P162",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default 10' is stated without a condition; the parenthetical says where the parameter applies."
+   },
+   {
+    "item": "P163",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The YYYY-MM-DD format is stated."
+   },
+   {
+    "item": "P164",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'duration (default)' is stated."
+   },
+   {
+    "item": "P165",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (0-1) is stated."
+   },
+   {
+    "item": "P166",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The date format \"yyyy-mm-dd\" is stated."
+   },
+   {
+    "item": "P167",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max 100' is stated; the default is already in the schema."
+   },
+   {
+    "item": "P168",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: \"unstaged\"' is stated."
+   },
+   {
+    "item": "P169",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default true' is stated; 'ignored if joinWith' does not change the default."
+   },
+   {
+    "item": "P170",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (1-50) is stated."
+   },
+   {
+    "item": "P171",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: false' is stated."
+   },
+   {
+    "item": "P172",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: false' is stated."
+   },
+   {
+    "item": "P173",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 1.0' is stated."
+   },
+   {
+    "item": "P174",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default: 18.12' is stated as a string version."
+   },
+   {
+    "item": "P175",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'If true (default)' means default true."
+   },
+   {
+    "item": "P176",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default is `false`' is stated."
+   },
+   {
+    "item": "P177",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false' is stated."
+   },
+   {
+    "item": "P178",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to true' is stated."
+   },
+   {
+    "item": "P179",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (0-1) is stated."
+   },
+   {
+    "item": "P180",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 1' is stated."
+   },
+   {
+    "item": "P181",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: CAPTURE' is stated; the enum is already in the schema."
+   },
+   {
+    "item": "P182",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: unrestricted' is stated."
+   },
+   {
+    "item": "P183",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'private (default)' is stated."
+   },
+   {
+    "item": "P184",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to desc' is stated."
+   },
+   {
+    "item": "P185",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "A start date in ISO 8601 format means format date; the schema already marks it required."
+   },
+   {
+    "item": "P186",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (1–31) is stated."
+   },
+   {
+    "item": "P187",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "The range (1-3) is stated."
+   },
+   {
+    "item": "P188",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default false' is stated."
+   },
+   {
+    "item": "P189",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to 100' is stated."
+   },
+   {
+    "item": "P190",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 0' is stated; the minimum is already in the schema."
+   },
+   {
+    "item": "P191",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 1' is stated."
+   },
+   {
+    "item": "P192",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Default false' is stated."
+   },
+   {
+    "item": "P193",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default 180000' is stated."
+   },
+   {
+    "item": "P194",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max: 20' is stated; the default is already in the schema."
+   },
+   {
+    "item": "P195",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: 10' is stated."
+   },
+   {
+    "item": "P196",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'max 256 chars' means maxLength 256."
+   },
+   {
+    "item": "P197",
+    "correct": false,
+    "wrong_keywords": [
+     "enum"
+    ],
+    "reason": "'location' and 'bbox' are parameter names in an either-or requirement, not allowed values of bbox."
+   },
+   {
+    "item": "P198",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'default: false' is stated."
+   },
+   {
+    "item": "P199",
+    "correct": true,
+    "wrong_keywords": [],
+    "reason": "'Defaults to \"send\"' is stated."
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 60,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "R000",
+    "constraints": [],
+    "doubt": "Enum already in schema; 'Default is all' names no value from the enum, so it describes the behaviour and is not a literal default."
+   },
+   {
+    "item": "R001",
+    "constraints": []
+   },
+   {
+    "item": "R002",
+    "constraints": [],
+    "doubt": "Enum already covers the four-digit years; '2020' is only an example."
+   },
+   {
+    "item": "R003",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "spades",
+       "clubs",
+       "hearts",
+       "diamonds"
+      ]
+     }
+    ],
+    "doubt": "Says 'Valid values include', but there is no 'etc.' and the four suits are the complete set, so I read the list as closed."
+   },
+   {
+    "item": "R004",
+    "constraints": [],
+    "doubt": "'City, Country' is a free-text composite format."
+   },
+   {
+    "item": "R005",
+    "constraints": [],
+    "doubt": "The bound is in days but the value is in seconds."
+   },
+   {
+    "item": "R006",
+    "constraints": []
+   },
+   {
+    "item": "R007",
+    "constraints": []
+   },
+   {
+    "item": "R008",
+    "constraints": []
+   },
+   {
+    "item": "R009",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R010",
+    "constraints": [],
+    "doubt": "The 1.0-5.0 range is broken by the 'dontcare' sentinel."
+   },
+   {
+    "item": "R011",
+    "constraints": [],
+    "doubt": "'Options include ... etc.' is a list of examples; the default 'all types' is descriptive."
+   },
+   {
+    "item": "R012",
+    "constraints": []
+   },
+   {
+    "item": "R013",
+    "constraints": []
+   },
+   {
+    "item": "R014",
+    "constraints": []
+   },
+   {
+    "item": "R015",
+    "constraints": []
+   },
+   {
+    "item": "R016",
+    "constraints": [],
+    "doubt": "'On a 5.0 scale' may imply maximum 5.0, but no bound is stated outright."
+   },
+   {
+    "item": "R017",
+    "constraints": []
+   },
+   {
+    "item": "R018",
+    "constraints": []
+   },
+   {
+    "item": "R019",
+    "constraints": []
+   },
+   {
+    "item": "R020",
+    "constraints": []
+   },
+   {
+    "item": "R021",
+    "constraints": [],
+    "doubt": "'First Last' is a composite free-text format; the required rule is conditional."
+   },
+   {
+    "item": "R022",
+    "constraints": []
+   },
+   {
+    "item": "R023",
+    "constraints": [],
+    "doubt": "'example.com' points to a hostname format, but hostname is not one of the listed format types and 'example.com' is an illustration."
+   },
+   {
+    "item": "R024",
+    "constraints": []
+   },
+   {
+    "item": "R025",
+    "constraints": []
+   },
+   {
+    "item": "R026",
+    "constraints": []
+   },
+   {
+    "item": "R027",
+    "constraints": []
+   },
+   {
+    "item": "R028",
+    "constraints": []
+   },
+   {
+    "item": "R029",
+    "constraints": []
+   },
+   {
+    "item": "R030",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2024
+     }
+    ]
+   },
+   {
+    "item": "R031",
+    "constraints": []
+   },
+   {
+    "item": "R032",
+    "constraints": []
+   },
+   {
+    "item": "R033",
+    "constraints": []
+   },
+   {
+    "item": "R034",
+    "constraints": []
+   },
+   {
+    "item": "R035",
+    "constraints": []
+   },
+   {
+    "item": "R036",
+    "constraints": []
+   },
+   {
+    "item": "R037",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "R038",
+    "constraints": []
+   },
+   {
+    "item": "R039",
+    "constraints": [],
+    "doubt": "ISO 8601 is introduced with 'typically', so it is soft."
+   },
+   {
+    "item": "R040",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 31536000
+     }
+    ]
+   },
+   {
+    "item": "R041",
+    "constraints": []
+   },
+   {
+    "item": "R042",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ],
+    "doubt": "'Default is empty' is not counted, because no literal empty string is quoted."
+   },
+   {
+    "item": "R043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R044",
+    "constraints": [],
+    "doubt": "The description allows several alternative formats, and the example '9:30 AM' does not fit HH:MM, so a single format cannot be checked reliably."
+   },
+   {
+    "item": "R045",
+    "constraints": []
+   },
+   {
+    "item": "R046",
+    "constraints": []
+   },
+   {
+    "item": "R047",
+    "constraints": [],
+    "doubt": "'Current season' is a descriptive default with no literal value."
+   },
+   {
+    "item": "R048",
+    "constraints": []
+   },
+   {
+    "item": "R049",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "square meters"
+     }
+    ],
+    "doubt": "The value is not quoted, but it is a concrete literal."
+   },
+   {
+    "item": "R050",
+    "constraints": []
+   },
+   {
+    "item": "R051",
+    "constraints": []
+   },
+   {
+    "item": "R052",
+    "constraints": []
+   },
+   {
+    "item": "R053",
+    "constraints": []
+   },
+   {
+    "item": "R054",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 50
+     }
+    ],
+    "doubt": "A percentage implies 0-100, but no bounds are stated outright."
+   },
+   {
+    "item": "R055",
+    "constraints": []
+   },
+   {
+    "item": "R056",
+    "constraints": [],
+    "doubt": "'Positive integer' is broken by the 'dontcare' sentinel."
+   },
+   {
+    "item": "R057",
+    "constraints": [],
+    "doubt": "'often ... by default' is soft."
+   },
+   {
+    "item": "R058",
+    "constraints": [],
+    "doubt": "The 0.0 and 1.0 values have stated meanings, but no bounds are stated outright."
+   },
+   {
+    "item": "R059",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 60,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "R000",
+    "constraints": [],
+    "doubt": "'Default is all' is not a value in the enum; treated as a descriptive default"
+   },
+   {
+    "item": "R001",
+    "constraints": []
+   },
+   {
+    "item": "R002",
+    "constraints": [],
+    "doubt": "The four-digit format is already covered by the enum, and 'dontcare' breaks it"
+   },
+   {
+    "item": "R003",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "spades",
+       "clubs",
+       "hearts",
+       "diamonds"
+      ]
+     }
+    ],
+    "doubt": "'Valid values include' could be read as non-exhaustive, but there is no 'etc.' and the four suits are the complete set"
+   },
+   {
+    "item": "R004",
+    "constraints": []
+   },
+   {
+    "item": "R005",
+    "constraints": [],
+    "doubt": "The bound is in days, but the value is in seconds"
+   },
+   {
+    "item": "R006",
+    "constraints": []
+   },
+   {
+    "item": "R007",
+    "constraints": []
+   },
+   {
+    "item": "R008",
+    "constraints": []
+   },
+   {
+    "item": "R009",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R010",
+    "constraints": [],
+    "doubt": "The 1.0-5.0 range is broken by the 'dontcare' sentinel"
+   },
+   {
+    "item": "R011",
+    "constraints": []
+   },
+   {
+    "item": "R012",
+    "constraints": []
+   },
+   {
+    "item": "R013",
+    "constraints": []
+   },
+   {
+    "item": "R014",
+    "constraints": []
+   },
+   {
+    "item": "R015",
+    "constraints": []
+   },
+   {
+    "item": "R016",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 5
+     }
+    ],
+    "doubt": "'on a 5.0 scale' implies a maximum of 5.0; no lower bound is stated"
+   },
+   {
+    "item": "R017",
+    "constraints": []
+   },
+   {
+    "item": "R018",
+    "constraints": []
+   },
+   {
+    "item": "R019",
+    "constraints": []
+   },
+   {
+    "item": "R020",
+    "constraints": []
+   },
+   {
+    "item": "R021",
+    "constraints": [],
+    "doubt": "'First Last' is a composite free-text format, and the required rule is conditional"
+   },
+   {
+    "item": "R022",
+    "constraints": []
+   },
+   {
+    "item": "R023",
+    "constraints": [],
+    "doubt": "'example.com' reads as an example hostname, and hostname is not one of the listed formats"
+   },
+   {
+    "item": "R024",
+    "constraints": []
+   },
+   {
+    "item": "R025",
+    "constraints": []
+   },
+   {
+    "item": "R026",
+    "constraints": []
+   },
+   {
+    "item": "R027",
+    "constraints": []
+   },
+   {
+    "item": "R028",
+    "constraints": []
+   },
+   {
+    "item": "R029",
+    "constraints": []
+   },
+   {
+    "item": "R030",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2024
+     }
+    ]
+   },
+   {
+    "item": "R031",
+    "constraints": []
+   },
+   {
+    "item": "R032",
+    "constraints": []
+   },
+   {
+    "item": "R033",
+    "constraints": []
+   },
+   {
+    "item": "R034",
+    "constraints": []
+   },
+   {
+    "item": "R035",
+    "constraints": []
+   },
+   {
+    "item": "R036",
+    "constraints": []
+   },
+   {
+    "item": "R037",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "R038",
+    "constraints": []
+   },
+   {
+    "item": "R039",
+    "constraints": [],
+    "doubt": "ISO 8601 is qualified with 'typically'"
+   },
+   {
+    "item": "R040",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 31536000
+     }
+    ]
+   },
+   {
+    "item": "R041",
+    "constraints": []
+   },
+   {
+    "item": "R042",
+    "constraints": [],
+    "doubt": "'Default is empty' for a string without a quoted empty string literal"
+   },
+   {
+    "item": "R043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R044",
+    "constraints": [],
+    "doubt": "Several alternative formats are given with examples, so this needs a judgement-based composite check"
+   },
+   {
+    "item": "R045",
+    "constraints": []
+   },
+   {
+    "item": "R046",
+    "constraints": []
+   },
+   {
+    "item": "R047",
+    "constraints": []
+   },
+   {
+    "item": "R048",
+    "constraints": []
+   },
+   {
+    "item": "R049",
+    "constraints": [],
+    "doubt": "'Defaults to square meters' does not give the literal string token"
+   },
+   {
+    "item": "R050",
+    "constraints": []
+   },
+   {
+    "item": "R051",
+    "constraints": []
+   },
+   {
+    "item": "R052",
+    "constraints": []
+   },
+   {
+    "item": "R053",
+    "constraints": []
+   },
+   {
+    "item": "R054",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 50
+     }
+    ],
+    "doubt": "'in percentage' suggests a 0-100 range, but no bounds are stated, so the range is left out"
+   },
+   {
+    "item": "R055",
+    "constraints": []
+   },
+   {
+    "item": "R056",
+    "constraints": [],
+    "doubt": "'positive integer' is broken by the 'dontcare' sentinel"
+   },
+   {
+    "item": "R057",
+    "constraints": [],
+    "doubt": "'often ... by default' is soft"
+   },
+   {
+    "item": "R058",
+    "constraints": [],
+    "doubt": "A 0.0-1.0 range is implied by the meaning of the endpoints but not stated as bounds"
+   },
+   {
+    "item": "R059",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 60,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "R000",
+    "constraints": [],
+    "doubt": "'Default is all' names no value in the enum; descriptive default, left out"
+   },
+   {
+    "item": "R001",
+    "constraints": []
+   },
+   {
+    "item": "R002",
+    "constraints": [],
+    "doubt": "enum and default already in schema; the four-digit format is given only with 'e.g.'"
+   },
+   {
+    "item": "R003",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "spades",
+       "clubs",
+       "hearts",
+       "diamonds"
+      ]
+     }
+    ],
+    "doubt": "'Valid values include' could be read as examples, but the list covers all four suits and has no 'etc.'"
+   },
+   {
+    "item": "R004",
+    "constraints": [],
+    "doubt": "composite 'City, Country' format, and it applies only to non-US cities"
+   },
+   {
+    "item": "R005",
+    "constraints": [],
+    "doubt": "bound is in days while the value is in seconds"
+   },
+   {
+    "item": "R006",
+    "constraints": []
+   },
+   {
+    "item": "R007",
+    "constraints": []
+   },
+   {
+    "item": "R008",
+    "constraints": []
+   },
+   {
+    "item": "R009",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R010",
+    "constraints": [],
+    "doubt": "the 1.0-5.0 range is broken by the 'dontcare' sentinel; default already in schema"
+   },
+   {
+    "item": "R011",
+    "constraints": [],
+    "doubt": "options are examples ('etc.'); default is descriptive"
+   },
+   {
+    "item": "R012",
+    "constraints": []
+   },
+   {
+    "item": "R013",
+    "constraints": []
+   },
+   {
+    "item": "R014",
+    "constraints": []
+   },
+   {
+    "item": "R015",
+    "constraints": []
+   },
+   {
+    "item": "R016",
+    "constraints": [],
+    "doubt": "'on a 5.0 scale' suggests maximum 5.0, but no lower bound is stated and no explicit bound; left out"
+   },
+   {
+    "item": "R017",
+    "constraints": []
+   },
+   {
+    "item": "R018",
+    "constraints": []
+   },
+   {
+    "item": "R019",
+    "constraints": []
+   },
+   {
+    "item": "R020",
+    "constraints": []
+   },
+   {
+    "item": "R021",
+    "constraints": [],
+    "doubt": "'First Last' is a composite free-text format; the required rule is conditional on id_no"
+   },
+   {
+    "item": "R022",
+    "constraints": []
+   },
+   {
+    "item": "R023",
+    "constraints": [],
+    "doubt": "'example.com' is a hostname template, which is not among the listed format types"
+   },
+   {
+    "item": "R024",
+    "constraints": []
+   },
+   {
+    "item": "R025",
+    "constraints": []
+   },
+   {
+    "item": "R026",
+    "constraints": []
+   },
+   {
+    "item": "R027",
+    "constraints": []
+   },
+   {
+    "item": "R028",
+    "constraints": []
+   },
+   {
+    "item": "R029",
+    "constraints": []
+   },
+   {
+    "item": "R030",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2024
+     }
+    ]
+   },
+   {
+    "item": "R031",
+    "constraints": []
+   },
+   {
+    "item": "R032",
+    "constraints": []
+   },
+   {
+    "item": "R033",
+    "constraints": []
+   },
+   {
+    "item": "R034",
+    "constraints": []
+   },
+   {
+    "item": "R035",
+    "constraints": []
+   },
+   {
+    "item": "R036",
+    "constraints": []
+   },
+   {
+    "item": "R037",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "R038",
+    "constraints": []
+   },
+   {
+    "item": "R039",
+    "constraints": [],
+    "doubt": "ISO 8601 is only 'typically'"
+   },
+   {
+    "item": "R040",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 31536000
+     }
+    ]
+   },
+   {
+    "item": "R041",
+    "constraints": []
+   },
+   {
+    "item": "R042",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ],
+    "doubt": "'Default is empty' is not counted: it is a string and no literal empty string is quoted"
+   },
+   {
+    "item": "R043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   {
+    "item": "R044",
+    "constraints": [],
+    "doubt": "several alternative formats, and the example '9:30 AM' breaks HH:MM; no single checkable format"
+   },
+   {
+    "item": "R045",
+    "constraints": []
+   },
+   {
+    "item": "R046",
+    "constraints": []
+   },
+   {
+    "item": "R047",
+    "constraints": []
+   },
+   {
+    "item": "R048",
+    "constraints": []
+   },
+   {
+    "item": "R049",
+    "constraints": [],
+    "doubt": "'Defaults to square meters' gives no literal string value"
+   },
+   {
+    "item": "R050",
+    "constraints": []
+   },
+   {
+    "item": "R051",
+    "constraints": []
+   },
+   {
+    "item": "R052",
+    "constraints": []
+   },
+   {
+    "item": "R053",
+    "constraints": []
+   },
+   {
+    "item": "R054",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 50
+     }
+    ],
+    "doubt": "a 0-100 range is only implied by 'percentage', so it is not listed"
+   },
+   {
+    "item": "R055",
+    "constraints": []
+   },
+   {
+    "item": "R056",
+    "constraints": [],
+    "doubt": "'positive integer' is broken by the 'dontcare' sentinel; default already in schema"
+   },
+   {
+    "item": "R057",
+    "constraints": [],
+    "doubt": "'often ... by default' is soft"
+   },
+   {
+    "item": "R058",
+    "constraints": [],
+    "doubt": "a 0.0-1.0 range is implied by what the endpoints mean but never stated as a bound"
+   },
+   {
+    "item": "R059",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 61,
+  "to": 120,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "R060",
+    "constraints": []
+   },
+   {
+    "item": "R061",
+    "constraints": []
+   },
+   {
+    "item": "R062",
+    "constraints": []
+   },
+   {
+    "item": "R063",
+    "constraints": []
+   },
+   {
+    "item": "R064",
+    "constraints": [],
+    "doubt": "Says UUID, but the description's own example 'PROJECTGO' is not a UUID, so the format is not unconditional."
+   },
+   {
+    "item": "R065",
+    "constraints": []
+   },
+   {
+    "item": "R066",
+    "constraints": []
+   },
+   {
+    "item": "R067",
+    "constraints": [],
+    "doubt": "'should follow semantic versioning' could be checked with a regex, but semver is not one of the listed formats and 'should' reads as soft advice."
+   },
+   {
+    "item": "R068",
+    "constraints": []
+   },
+   {
+    "item": "R069",
+    "constraints": []
+   },
+   {
+    "item": "R070",
+    "constraints": []
+   },
+   {
+    "item": "R071",
+    "constraints": []
+   },
+   {
+    "item": "R072",
+    "constraints": []
+   },
+   {
+    "item": "R073",
+    "constraints": []
+   },
+   {
+    "item": "R074",
+    "constraints": []
+   },
+   {
+    "item": "R075",
+    "constraints": []
+   },
+   {
+    "item": "R076",
+    "constraints": []
+   },
+   {
+    "item": "R077",
+    "constraints": []
+   },
+   {
+    "item": "R078",
+    "constraints": []
+   },
+   {
+    "item": "R079",
+    "constraints": [],
+    "doubt": "'Defaults to false' is already in the schema's default."
+   },
+   {
+    "item": "R080",
+    "constraints": []
+   },
+   {
+    "item": "R081",
+    "constraints": []
+   },
+   {
+    "item": "R082",
+    "constraints": []
+   },
+   {
+    "item": "R083",
+    "constraints": []
+   },
+   {
+    "item": "R084",
+    "constraints": []
+   },
+   {
+    "item": "R085",
+    "constraints": []
+   },
+   {
+    "item": "R086",
+    "constraints": []
+   },
+   {
+    "item": "R087",
+    "constraints": []
+   },
+   {
+    "item": "R088",
+    "constraints": []
+   },
+   {
+    "item": "R089",
+    "constraints": [],
+    "doubt": "A Unix timestamp is an integer unit, not one of the listed textual formats."
+   },
+   {
+    "item": "R090",
+    "constraints": []
+   },
+   {
+    "item": "R091",
+    "constraints": []
+   },
+   {
+    "item": "R092",
+    "constraints": [],
+    "doubt": "'without the HTTPS schema' is a free-text host rule, not a listed format such as uri."
+   },
+   {
+    "item": "R093",
+    "constraints": []
+   },
+   {
+    "item": "R094",
+    "constraints": []
+   },
+   {
+    "item": "R095",
+    "constraints": []
+   },
+   {
+    "item": "R096",
+    "constraints": []
+   },
+   {
+    "item": "R097",
+    "constraints": []
+   },
+   {
+    "item": "R098",
+    "constraints": []
+   },
+   {
+    "item": "R099",
+    "constraints": []
+   },
+   {
+    "item": "R100",
+    "constraints": []
+   },
+   {
+    "item": "R101",
+    "constraints": []
+   },
+   {
+    "item": "R102",
+    "constraints": []
+   },
+   {
+    "item": "R103",
+    "constraints": []
+   },
+   {
+    "item": "R104",
+    "constraints": []
+   },
+   {
+    "item": "R105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "R106",
+    "constraints": []
+   },
+   {
+    "item": "R107",
+    "constraints": []
+   },
+   {
+    "item": "R108",
+    "constraints": [],
+    "doubt": "'required to fetch' is already covered because the parameter is required in the schema."
+   },
+   {
+    "item": "R109",
+    "constraints": []
+   },
+   {
+    "item": "R110",
+    "constraints": []
+   },
+   {
+    "item": "R111",
+    "constraints": []
+   },
+   {
+    "item": "R112",
+    "constraints": []
+   },
+   {
+    "item": "R113",
+    "constraints": []
+   },
+   {
+    "item": "R114",
+    "constraints": []
+   },
+   {
+    "item": "R115",
+    "constraints": []
+   },
+   {
+    "item": "R116",
+    "constraints": []
+   },
+   {
+    "item": "R117",
+    "constraints": []
+   },
+   {
+    "item": "R118",
+    "constraints": []
+   },
+   {
+    "item": "R119",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 61,
+  "to": 120,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "R060",
+    "constraints": []
+   },
+   {
+    "item": "R061",
+    "constraints": []
+   },
+   {
+    "item": "R062",
+    "constraints": [],
+    "doubt": "enum and default 'dontcare' already in schema"
+   },
+   {
+    "item": "R063",
+    "constraints": []
+   },
+   {
+    "item": "R064",
+    "constraints": [],
+    "doubt": "Says UUID, but the example 'PROJECTGO' in the same description is not a UUID, so the format is not unconditional"
+   },
+   {
+    "item": "R065",
+    "constraints": []
+   },
+   {
+    "item": "R066",
+    "constraints": []
+   },
+   {
+    "item": "R067",
+    "constraints": [],
+    "doubt": "Semantic versioning: 'should follow' is soft wording, and semver is not one of the listed fixed formats"
+   },
+   {
+    "item": "R068",
+    "constraints": [],
+    "doubt": "default already in schema"
+   },
+   {
+    "item": "R069",
+    "constraints": []
+   },
+   {
+    "item": "R070",
+    "constraints": []
+   },
+   {
+    "item": "R071",
+    "constraints": []
+   },
+   {
+    "item": "R072",
+    "constraints": []
+   },
+   {
+    "item": "R073",
+    "constraints": []
+   },
+   {
+    "item": "R074",
+    "constraints": []
+   },
+   {
+    "item": "R075",
+    "constraints": []
+   },
+   {
+    "item": "R076",
+    "constraints": []
+   },
+   {
+    "item": "R077",
+    "constraints": []
+   },
+   {
+    "item": "R078",
+    "constraints": []
+   },
+   {
+    "item": "R079",
+    "constraints": [],
+    "doubt": "'Defaults to false' already encoded as default false"
+   },
+   {
+    "item": "R080",
+    "constraints": []
+   },
+   {
+    "item": "R081",
+    "constraints": []
+   },
+   {
+    "item": "R082",
+    "constraints": []
+   },
+   {
+    "item": "R083",
+    "constraints": []
+   },
+   {
+    "item": "R084",
+    "constraints": []
+   },
+   {
+    "item": "R085",
+    "constraints": []
+   },
+   {
+    "item": "R086",
+    "constraints": []
+   },
+   {
+    "item": "R087",
+    "constraints": [],
+    "doubt": "enum already in schema; the description lists only examples"
+   },
+   {
+    "item": "R088",
+    "constraints": []
+   },
+   {
+    "item": "R089",
+    "constraints": [],
+    "doubt": "Unix timestamp is not one of the listed formats, and the schema already says integer"
+   },
+   {
+    "item": "R090",
+    "constraints": []
+   },
+   {
+    "item": "R091",
+    "constraints": []
+   },
+   {
+    "item": "R092",
+    "constraints": [],
+    "doubt": "A host without a scheme is not a uri; there is only an example"
+   },
+   {
+    "item": "R093",
+    "constraints": []
+   },
+   {
+    "item": "R094",
+    "constraints": []
+   },
+   {
+    "item": "R095",
+    "constraints": []
+   },
+   {
+    "item": "R096",
+    "constraints": []
+   },
+   {
+    "item": "R097",
+    "constraints": []
+   },
+   {
+    "item": "R098",
+    "constraints": []
+   },
+   {
+    "item": "R099",
+    "constraints": []
+   },
+   {
+    "item": "R100",
+    "constraints": []
+   },
+   {
+    "item": "R101",
+    "constraints": []
+   },
+   {
+    "item": "R102",
+    "constraints": []
+   },
+   {
+    "item": "R103",
+    "constraints": []
+   },
+   {
+    "item": "R104",
+    "constraints": []
+   },
+   {
+    "item": "R105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "R106",
+    "constraints": []
+   },
+   {
+    "item": "R107",
+    "constraints": []
+   },
+   {
+    "item": "R108",
+    "constraints": [],
+    "doubt": "'required' already encoded in parent required"
+   },
+   {
+    "item": "R109",
+    "constraints": []
+   },
+   {
+    "item": "R110",
+    "constraints": []
+   },
+   {
+    "item": "R111",
+    "constraints": []
+   },
+   {
+    "item": "R112",
+    "constraints": [],
+    "doubt": "'Default is false' already in schema"
+   },
+   {
+    "item": "R113",
+    "constraints": []
+   },
+   {
+    "item": "R114",
+    "constraints": []
+   },
+   {
+    "item": "R115",
+    "constraints": []
+   },
+   {
+    "item": "R116",
+    "constraints": []
+   },
+   {
+    "item": "R117",
+    "constraints": []
+   },
+   {
+    "item": "R118",
+    "constraints": [],
+    "doubt": "'default is false' already in schema"
+   },
+   {
+    "item": "R119",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 61,
+  "to": 120,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "R060",
+    "constraints": []
+   },
+   {
+    "item": "R061",
+    "constraints": []
+   },
+   {
+    "item": "R062",
+    "constraints": []
+   },
+   {
+    "item": "R063",
+    "constraints": []
+   },
+   {
+    "item": "R064",
+    "constraints": [],
+    "doubt": "States 'The UUID of the project', but the description's own example 'PROJECTGO' is not a UUID, so the format is not unconditional."
+   },
+   {
+    "item": "R065",
+    "constraints": []
+   },
+   {
+    "item": "R066",
+    "constraints": []
+   },
+   {
+    "item": "R067",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d+\\.\\d+\\.\\d+$"
+     }
+    ],
+    "doubt": "Says 'should follow semantic versioning'. The worded 'should' could be read as soft advice, but semver is a fixed, checkable format."
+   },
+   {
+    "item": "R068",
+    "constraints": []
+   },
+   {
+    "item": "R069",
+    "constraints": []
+   },
+   {
+    "item": "R070",
+    "constraints": []
+   },
+   {
+    "item": "R071",
+    "constraints": []
+   },
+   {
+    "item": "R072",
+    "constraints": []
+   },
+   {
+    "item": "R073",
+    "constraints": []
+   },
+   {
+    "item": "R074",
+    "constraints": []
+   },
+   {
+    "item": "R075",
+    "constraints": []
+   },
+   {
+    "item": "R076",
+    "constraints": []
+   },
+   {
+    "item": "R077",
+    "constraints": []
+   },
+   {
+    "item": "R078",
+    "constraints": []
+   },
+   {
+    "item": "R079",
+    "constraints": [],
+    "doubt": "'Defaults to false' is already encoded in the schema default."
+   },
+   {
+    "item": "R080",
+    "constraints": []
+   },
+   {
+    "item": "R081",
+    "constraints": []
+   },
+   {
+    "item": "R082",
+    "constraints": []
+   },
+   {
+    "item": "R083",
+    "constraints": []
+   },
+   {
+    "item": "R084",
+    "constraints": []
+   },
+   {
+    "item": "R085",
+    "constraints": []
+   },
+   {
+    "item": "R086",
+    "constraints": []
+   },
+   {
+    "item": "R087",
+    "constraints": []
+   },
+   {
+    "item": "R088",
+    "constraints": []
+   },
+   {
+    "item": "R089",
+    "constraints": [],
+    "doubt": "A Unix timestamp is not one of the listed format types, and the schema already gives the integer type."
+   },
+   {
+    "item": "R090",
+    "constraints": []
+   },
+   {
+    "item": "R091",
+    "constraints": []
+   },
+   {
+    "item": "R092",
+    "constraints": [],
+    "doubt": "'URL without the HTTPS schema' is a host string that needs judgement to check, not a standard uri format."
+   },
+   {
+    "item": "R093",
+    "constraints": []
+   },
+   {
+    "item": "R094",
+    "constraints": []
+   },
+   {
+    "item": "R095",
+    "constraints": []
+   },
+   {
+    "item": "R096",
+    "constraints": []
+   },
+   {
+    "item": "R097",
+    "constraints": []
+   },
+   {
+    "item": "R098",
+    "constraints": []
+   },
+   {
+    "item": "R099",
+    "constraints": []
+   },
+   {
+    "item": "R100",
+    "constraints": []
+   },
+   {
+    "item": "R101",
+    "constraints": []
+   },
+   {
+    "item": "R102",
+    "constraints": []
+   },
+   {
+    "item": "R103",
+    "constraints": []
+   },
+   {
+    "item": "R104",
+    "constraints": []
+   },
+   {
+    "item": "R105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "R106",
+    "constraints": []
+   },
+   {
+    "item": "R107",
+    "constraints": [],
+    "doubt": "'If not provided, scores for all players' is a descriptive default, and default null is already in the schema."
+   },
+   {
+    "item": "R108",
+    "constraints": [],
+    "doubt": "'required to fetch' is already encoded as required in the schema."
+   },
+   {
+    "item": "R109",
+    "constraints": []
+   },
+   {
+    "item": "R110",
+    "constraints": []
+   },
+   {
+    "item": "R111",
+    "constraints": []
+   },
+   {
+    "item": "R112",
+    "constraints": []
+   },
+   {
+    "item": "R113",
+    "constraints": []
+   },
+   {
+    "item": "R114",
+    "constraints": []
+   },
+   {
+    "item": "R115",
+    "constraints": []
+   },
+   {
+    "item": "R116",
+    "constraints": []
+   },
+   {
+    "item": "R117",
+    "constraints": []
+   },
+   {
+    "item": "R118",
+    "constraints": []
+   },
+   {
+    "item": "R119",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 121,
+  "to": 180,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "R120",
+    "constraints": []
+   },
+   {
+    "item": "R121",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R122",
+    "constraints": [],
+    "doubt": "default already in schema; values are examples"
+   },
+   {
+    "item": "R123",
+    "constraints": [],
+    "doubt": "'A1:C10' is an example; required already encoded"
+   },
+   {
+    "item": "R124",
+    "constraints": []
+   },
+   {
+    "item": "R125",
+    "constraints": [],
+    "doubt": "conditional on searchMode; 'all fields' default is not a literal value"
+   },
+   {
+    "item": "R126",
+    "constraints": []
+   },
+   {
+    "item": "R127",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "R128",
+    "constraints": [],
+    "doubt": "default already in schema; 'non-positive ignored' is not a bound"
+   },
+   {
+    "item": "R129",
+    "constraints": [],
+    "doubt": "A1 notation is not among the listed checkable formats"
+   },
+   {
+    "item": "R130",
+    "constraints": []
+   },
+   {
+    "item": "R131",
+    "constraints": []
+   },
+   {
+    "item": "R132",
+    "constraints": []
+   },
+   {
+    "item": "R133",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "RFC3339 mapped to date-time although text says 'date'"
+   },
+   {
+    "item": "R134",
+    "constraints": []
+   },
+   {
+    "item": "R135",
+    "constraints": []
+   },
+   {
+    "item": "R136",
+    "constraints": []
+   },
+   {
+    "item": "R137",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ]
+   },
+   {
+    "item": "R138",
+    "constraints": []
+   },
+   {
+    "item": "R139",
+    "constraints": []
+   },
+   {
+    "item": "R140",
+    "constraints": []
+   },
+   {
+    "item": "R141",
+    "constraints": []
+   },
+   {
+    "item": "R142",
+    "constraints": [
+     {
+      "type": "required",
+      "keyword": "required",
+      "value": true
+     }
+    ],
+    "doubt": "'Country' format is free-text; default already in schema"
+   },
+   {
+    "item": "R143",
+    "constraints": []
+   },
+   {
+    "item": "R144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R145",
+    "constraints": []
+   },
+   {
+    "item": "R146",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       null,
+       "Minor",
+       "NotAdult",
+       "Adult"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R147",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R148",
+    "constraints": []
+   },
+   {
+    "item": "R149",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "identity"
+      ]
+     }
+    ],
+    "doubt": "description says comma-separated string 'identity' but schema is array; given as array"
+   },
+   {
+    "item": "R150",
+    "constraints": []
+   },
+   {
+    "item": "R151",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 64
+     }
+    ]
+   },
+   {
+    "item": "R152",
+    "constraints": []
+   },
+   {
+    "item": "R153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R154",
+    "constraints": []
+   },
+   {
+    "item": "R155",
+    "constraints": []
+   },
+   {
+    "item": "R156",
+    "constraints": []
+   },
+   {
+    "item": "R157",
+    "constraints": []
+   },
+   {
+    "item": "R158",
+    "constraints": []
+   },
+   {
+    "item": "R159",
+    "constraints": []
+   },
+   {
+    "item": "R160",
+    "constraints": [],
+    "doubt": "no explicit numeric bounds stated"
+   },
+   {
+    "item": "R161",
+    "constraints": []
+   },
+   {
+    "item": "R162",
+    "constraints": []
+   },
+   {
+    "item": "R163",
+    "constraints": [],
+    "doubt": "'branch or username:branch' is a composite free-text format"
+   },
+   {
+    "item": "R164",
+    "constraints": [],
+    "doubt": "Jira duration format not among listed checkable formats; values are examples"
+   },
+   {
+    "item": "R165",
+    "constraints": []
+   },
+   {
+    "item": "R166",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R167",
+    "constraints": []
+   },
+   {
+    "item": "R168",
+    "constraints": []
+   },
+   {
+    "item": "R169",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "RFC3339 mapped to date-time although text says 'date'"
+   },
+   {
+    "item": "R170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R171",
+    "constraints": []
+   },
+   {
+    "item": "R172",
+    "constraints": [],
+    "doubt": "conditional on scope; descriptive default"
+   },
+   {
+    "item": "R173",
+    "constraints": []
+   },
+   {
+    "item": "R174",
+    "constraints": []
+   },
+   {
+    "item": "R175",
+    "constraints": []
+   },
+   {
+    "item": "R176",
+    "constraints": [],
+    "doubt": "'key:value|key:value' is a composite free-text format"
+   },
+   {
+    "item": "R177",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "R178",
+    "constraints": []
+   },
+   {
+    "item": "R179",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 121,
+  "to": 180,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "R120",
+    "constraints": []
+   },
+   {
+    "item": "R121",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R122",
+    "constraints": [],
+    "doubt": "default already in schema; rest are examples"
+   },
+   {
+    "item": "R123",
+    "constraints": [],
+    "doubt": "A1 range given only as example"
+   },
+   {
+    "item": "R124",
+    "constraints": []
+   },
+   {
+    "item": "R125",
+    "constraints": [],
+    "doubt": "conditional on searchMode=keyword; 'all fields' default is descriptive"
+   },
+   {
+    "item": "R126",
+    "constraints": []
+   },
+   {
+    "item": "R127",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "R128",
+    "constraints": [],
+    "doubt": "'Non-positive values are ignored' is behaviour, not a bound; default already in schema"
+   },
+   {
+    "item": "R129",
+    "constraints": [],
+    "doubt": "A1 notation is not one of the listed checkable formats"
+   },
+   {
+    "item": "R130",
+    "constraints": [],
+    "doubt": "enum and default already in schema"
+   },
+   {
+    "item": "R131",
+    "constraints": [],
+    "doubt": "descriptive default (linked service)"
+   },
+   {
+    "item": "R132",
+    "constraints": []
+   },
+   {
+    "item": "R133",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "required already in schema"
+   },
+   {
+    "item": "R134",
+    "constraints": [],
+    "doubt": "filter requirement is conditional on clear=true"
+   },
+   {
+    "item": "R135",
+    "constraints": [],
+    "doubt": "default is descriptive (mistflow.json's deploy.url)"
+   },
+   {
+    "item": "R136",
+    "constraints": []
+   },
+   {
+    "item": "R137",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ],
+    "doubt": "'strongly recommended' is soft, not required"
+   },
+   {
+    "item": "R138",
+    "constraints": [],
+    "doubt": "'up to 100 results' bounds fetched results, not this boolean"
+   },
+   {
+    "item": "R139",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R140",
+    "constraints": []
+   },
+   {
+    "item": "R141",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R142",
+    "constraints": [
+     {
+      "type": "required",
+      "keyword": "required",
+      "value": true
+     }
+    ],
+    "doubt": "'Country' format is composite free text; examples not an enum"
+   },
+   {
+    "item": "R143",
+    "constraints": []
+   },
+   {
+    "item": "R144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R145",
+    "constraints": []
+   },
+   {
+    "item": "R146",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       null,
+       "Minor",
+       "NotAdult",
+       "Adult"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R147",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R148",
+    "constraints": []
+   },
+   {
+    "item": "R149",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "identity"
+      ]
+     }
+    ],
+    "doubt": "description says comma-separated string while schema is array; default rendered as array"
+   },
+   {
+    "item": "R150",
+    "constraints": []
+   },
+   {
+    "item": "R151",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 64
+     }
+    ]
+   },
+   {
+    "item": "R152",
+    "constraints": [],
+    "doubt": "descriptive default (repo default branch)"
+   },
+   {
+    "item": "R153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R154",
+    "constraints": []
+   },
+   {
+    "item": "R155",
+    "constraints": [],
+    "doubt": "valid values via another call, no list given"
+   },
+   {
+    "item": "R156",
+    "constraints": []
+   },
+   {
+    "item": "R157",
+    "constraints": []
+   },
+   {
+    "item": "R158",
+    "constraints": []
+   },
+   {
+    "item": "R159",
+    "constraints": []
+   },
+   {
+    "item": "R160",
+    "constraints": [],
+    "doubt": "no explicit numeric bounds stated"
+   },
+   {
+    "item": "R161",
+    "constraints": []
+   },
+   {
+    "item": "R162",
+    "constraints": []
+   },
+   {
+    "item": "R163",
+    "constraints": [],
+    "doubt": "'branch or username:branch' is composite free text"
+   },
+   {
+    "item": "R164",
+    "constraints": [],
+    "doubt": "Jira duration format not in the listed checkable formats; minLength already in schema"
+   },
+   {
+    "item": "R165",
+    "constraints": []
+   },
+   {
+    "item": "R166",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R167",
+    "constraints": []
+   },
+   {
+    "item": "R168",
+    "constraints": []
+   },
+   {
+    "item": "R169",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "required already in schema"
+   },
+   {
+    "item": "R170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R171",
+    "constraints": []
+   },
+   {
+    "item": "R172",
+    "constraints": [],
+    "doubt": "conditional on scope; descriptive default"
+   },
+   {
+    "item": "R173",
+    "constraints": []
+   },
+   {
+    "item": "R174",
+    "constraints": [],
+    "doubt": "conditional (browse mode only)"
+   },
+   {
+    "item": "R175",
+    "constraints": []
+   },
+   {
+    "item": "R176",
+    "constraints": [],
+    "doubt": "'key:value|key:value' is a composite free-text format"
+   },
+   {
+    "item": "R177",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 20
+     }
+    ],
+    "doubt": "schema node is empty; required already in schema"
+   },
+   {
+    "item": "R178",
+    "constraints": []
+   },
+   {
+    "item": "R179",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 121,
+  "to": 180,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "R120",
+    "constraints": []
+   },
+   {
+    "item": "R121",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R122",
+    "constraints": [],
+    "doubt": "default already in schema; values are examples"
+   },
+   {
+    "item": "R123",
+    "constraints": [],
+    "doubt": "required already encoded; A1 range is an example"
+   },
+   {
+    "item": "R124",
+    "constraints": []
+   },
+   {
+    "item": "R125",
+    "constraints": [],
+    "doubt": "conditional on searchMode=keyword; 'Default: all fields' has no literal value"
+   },
+   {
+    "item": "R126",
+    "constraints": []
+   },
+   {
+    "item": "R127",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "R128",
+    "constraints": [],
+    "doubt": "default already in schema; 'non-positive ignored' is not a bound"
+   },
+   {
+    "item": "R129",
+    "constraints": [],
+    "doubt": "A1 notation is a composite format needing judgement"
+   },
+   {
+    "item": "R130",
+    "constraints": []
+   },
+   {
+    "item": "R131",
+    "constraints": [],
+    "doubt": "descriptive default without literal"
+   },
+   {
+    "item": "R132",
+    "constraints": []
+   },
+   {
+    "item": "R133",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R134",
+    "constraints": [],
+    "doubt": "filter requirement is conditional on clear=true"
+   },
+   {
+    "item": "R135",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R136",
+    "constraints": []
+   },
+   {
+    "item": "R137",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ],
+    "doubt": "'optional but strongly recommended' is not required"
+   },
+   {
+    "item": "R138",
+    "constraints": [],
+    "doubt": "100 results is a behavior, not a bound on this boolean"
+   },
+   {
+    "item": "R139",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R140",
+    "constraints": []
+   },
+   {
+    "item": "R141",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R142",
+    "constraints": [
+     {
+      "type": "required",
+      "keyword": "required",
+      "value": true
+     }
+    ],
+    "doubt": "'Country' format is free text; default already encoded"
+   },
+   {
+    "item": "R143",
+    "constraints": [],
+    "doubt": "'default' is a usable value, not a default"
+   },
+   {
+    "item": "R144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R145",
+    "constraints": []
+   },
+   {
+    "item": "R146",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       null,
+       "Minor",
+       "NotAdult",
+       "Adult"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R147",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "R148",
+    "constraints": []
+   },
+   {
+    "item": "R149",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "identity"
+      ]
+     }
+    ],
+    "doubt": "description says comma-separated string but schema is array; default expressed as array"
+   },
+   {
+    "item": "R150",
+    "constraints": []
+   },
+   {
+    "item": "R151",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 64
+     }
+    ]
+   },
+   {
+    "item": "R152",
+    "constraints": [],
+    "doubt": "descriptive default (default branch)"
+   },
+   {
+    "item": "R153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R154",
+    "constraints": []
+   },
+   {
+    "item": "R155",
+    "constraints": [],
+    "doubt": "valid values external, not listed"
+   },
+   {
+    "item": "R156",
+    "constraints": []
+   },
+   {
+    "item": "R157",
+    "constraints": []
+   },
+   {
+    "item": "R158",
+    "constraints": []
+   },
+   {
+    "item": "R159",
+    "constraints": []
+   },
+   {
+    "item": "R160",
+    "constraints": [],
+    "doubt": "no explicit numeric bounds stated"
+   },
+   {
+    "item": "R161",
+    "constraints": []
+   },
+   {
+    "item": "R162",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R163",
+    "constraints": [],
+    "doubt": "'branch or username:branch' is composite free text"
+   },
+   {
+    "item": "R164",
+    "constraints": [],
+    "doubt": "Jira duration given by examples only"
+   },
+   {
+    "item": "R165",
+    "constraints": []
+   },
+   {
+    "item": "R166",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R167",
+    "constraints": [],
+    "doubt": "descriptive default"
+   },
+   {
+    "item": "R168",
+    "constraints": []
+   },
+   {
+    "item": "R169",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "R170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "R171",
+    "constraints": []
+   },
+   {
+    "item": "R172",
+    "constraints": [],
+    "doubt": "descriptive default, conditional on scope"
+   },
+   {
+    "item": "R173",
+    "constraints": [],
+    "doubt": "'Default font size' names the meaning, no default value; conditional on set_theme"
+   },
+   {
+    "item": "R174",
+    "constraints": [],
+    "doubt": "browse mode only - conditional"
+   },
+   {
+    "item": "R175",
+    "constraints": []
+   },
+   {
+    "item": "R176",
+    "constraints": [],
+    "doubt": "'key:value|key:value' is a composite free-text format needing judgement"
+   },
+   {
+    "item": "R177",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "R178",
+    "constraints": []
+   },
+   {
+    "item": "R179",
+    "constraints": [],
+    "doubt": "descriptive fallback default"
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 181,
+  "to": 240,
+  "annotator": "G",
+  "items": [
+   {
+    "item": "R180",
+    "constraints": [],
+    "doubt": "date-time format already encoded in anyOf string branch"
+   },
+   {
+    "item": "R181",
+    "constraints": []
+   },
+   {
+    "item": "R182",
+    "constraints": [],
+    "doubt": "items.enum and default [local] already in schema"
+   },
+   {
+    "item": "R183",
+    "constraints": [],
+    "doubt": "enum already in schema"
+   },
+   {
+    "item": "R184",
+    "constraints": []
+   },
+   {
+    "item": "R185",
+    "constraints": []
+   },
+   {
+    "item": "R186",
+    "constraints": []
+   },
+   {
+    "item": "R187",
+    "constraints": [],
+    "doubt": "'Required for get action' is conditional; default false already encoded"
+   },
+   {
+    "item": "R188",
+    "constraints": [],
+    "doubt": "default 15 already encoded"
+   },
+   {
+    "item": "R189",
+    "constraints": [],
+    "doubt": "default 0 already encoded"
+   },
+   {
+    "item": "R190",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ],
+    "doubt": "'1-indexed' read as lower bound 1; it is an indexing convention rather than an explicit bound"
+   },
+   {
+    "item": "R191",
+    "constraints": []
+   },
+   {
+    "item": "R192",
+    "constraints": [],
+    "doubt": "examples and conditional usage only"
+   },
+   {
+    "item": "R193",
+    "constraints": []
+   },
+   {
+    "item": "R194",
+    "constraints": []
+   },
+   {
+    "item": "R195",
+    "constraints": []
+   },
+   {
+    "item": "R196",
+    "constraints": []
+   },
+   {
+    "item": "R197",
+    "constraints": []
+   },
+   {
+    "item": "R198",
+    "constraints": []
+   },
+   {
+    "item": "R199",
+    "constraints": []
+   },
+   {
+    "item": "R200",
+    "constraints": [],
+    "doubt": "Read-only/Nullable are not one of the five constraint types"
+   },
+   {
+    "item": "R201",
+    "constraints": []
+   },
+   {
+    "item": "R202",
+    "constraints": []
+   },
+   {
+    "item": "R203",
+    "constraints": [],
+    "doubt": "examples only; default already encoded"
+   },
+   {
+    "item": "R204",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "R205",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "javascript"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R206",
+    "constraints": [],
+    "doubt": "'such as' example"
+   },
+   {
+    "item": "R207",
+    "constraints": []
+   },
+   {
+    "item": "R208",
+    "constraints": [],
+    "doubt": "soft advice (start small, e.g. 5-15)"
+   },
+   {
+    "item": "R209",
+    "constraints": []
+   },
+   {
+    "item": "R210",
+    "constraints": []
+   },
+   {
+    "item": "R211",
+    "constraints": []
+   },
+   {
+    "item": "R212",
+    "constraints": []
+   },
+   {
+    "item": "R213",
+    "constraints": []
+   },
+   {
+    "item": "R214",
+    "constraints": []
+   },
+   {
+    "item": "R215",
+    "constraints": [],
+    "doubt": "enum and default already encoded"
+   },
+   {
+    "item": "R216",
+    "constraints": [],
+    "doubt": "conditional on type"
+   },
+   {
+    "item": "R217",
+    "constraints": [],
+    "doubt": "default false already encoded"
+   },
+   {
+    "item": "R218",
+    "constraints": [],
+    "doubt": "example only"
+   },
+   {
+    "item": "R219",
+    "constraints": [],
+    "doubt": "enum already encoded"
+   },
+   {
+    "item": "R220",
+    "constraints": []
+   },
+   {
+    "item": "R221",
+    "constraints": [],
+    "doubt": "conditional usage"
+   },
+   {
+    "item": "R222",
+    "constraints": [],
+    "doubt": "e.g. example address, no stated format"
+   },
+   {
+    "item": "R223",
+    "constraints": [],
+    "doubt": "enum and default already encoded"
+   },
+   {
+    "item": "R224",
+    "constraints": []
+   },
+   {
+    "item": "R225",
+    "constraints": []
+   },
+   {
+    "item": "R226",
+    "constraints": [],
+    "doubt": "minimum 0 already encoded"
+   },
+   {
+    "item": "R227",
+    "constraints": []
+   },
+   {
+    "item": "R228",
+    "constraints": []
+   },
+   {
+    "item": "R229",
+    "constraints": [],
+    "doubt": "(mode=tags) is conditional"
+   },
+   {
+    "item": "R230",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "'Python identifiers' could be a regex pattern but is not one of the listed format kinds; left out"
+   },
+   {
+    "item": "R231",
+    "constraints": []
+   },
+   {
+    "item": "R232",
+    "constraints": [],
+    "doubt": "required and maxLength 2 MB (2097152) already encoded"
+   },
+   {
+    "item": "R233",
+    "constraints": []
+   },
+   {
+    "item": "R234",
+    "constraints": [],
+    "doubt": "default 4 already encoded"
+   },
+   {
+    "item": "R235",
+    "constraints": []
+   },
+   {
+    "item": "R236",
+    "constraints": [],
+    "doubt": "enum and default already encoded"
+   },
+   {
+    "item": "R237",
+    "constraints": [],
+    "doubt": "e.g. example patterns"
+   },
+   {
+    "item": "R238",
+    "constraints": []
+   },
+   {
+    "item": "R239",
+    "constraints": [],
+    "doubt": "required and minItems already encoded"
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 181,
+  "to": 240,
+  "annotator": "H",
+  "items": [
+   {
+    "item": "R180",
+    "constraints": [],
+    "doubt": "date-time format already encoded in anyOf branch"
+   },
+   {
+    "item": "R181",
+    "constraints": []
+   },
+   {
+    "item": "R182",
+    "constraints": [],
+    "doubt": "default [local] already in schema"
+   },
+   {
+    "item": "R183",
+    "constraints": []
+   },
+   {
+    "item": "R184",
+    "constraints": []
+   },
+   {
+    "item": "R185",
+    "constraints": []
+   },
+   {
+    "item": "R186",
+    "constraints": []
+   },
+   {
+    "item": "R187",
+    "constraints": [],
+    "doubt": "'Required for get action' is conditional; default already encoded"
+   },
+   {
+    "item": "R188",
+    "constraints": [],
+    "doubt": "default 15 already encoded"
+   },
+   {
+    "item": "R189",
+    "constraints": [],
+    "doubt": "default 0 already encoded"
+   },
+   {
+    "item": "R190",
+    "constraints": [],
+    "doubt": "'1-indexed' is an indexing convention; could imply minimum 1 but not stated as an explicit bound"
+   },
+   {
+    "item": "R191",
+    "constraints": []
+   },
+   {
+    "item": "R192",
+    "constraints": [],
+    "doubt": "values are examples; platform restriction is conditional"
+   },
+   {
+    "item": "R193",
+    "constraints": []
+   },
+   {
+    "item": "R194",
+    "constraints": []
+   },
+   {
+    "item": "R195",
+    "constraints": []
+   },
+   {
+    "item": "R196",
+    "constraints": []
+   },
+   {
+    "item": "R197",
+    "constraints": []
+   },
+   {
+    "item": "R198",
+    "constraints": []
+   },
+   {
+    "item": "R199",
+    "constraints": []
+   },
+   {
+    "item": "R200",
+    "constraints": [],
+    "doubt": "Read-only/Nullable are not among the five constraint types"
+   },
+   {
+    "item": "R201",
+    "constraints": []
+   },
+   {
+    "item": "R202",
+    "constraints": []
+   },
+   {
+    "item": "R203",
+    "constraints": [],
+    "doubt": "default already encoded; listed values are examples"
+   },
+   {
+    "item": "R204",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "R205",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "javascript"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R206",
+    "constraints": []
+   },
+   {
+    "item": "R207",
+    "constraints": []
+   },
+   {
+    "item": "R208",
+    "constraints": [],
+    "doubt": "5-15 is soft advice/example"
+   },
+   {
+    "item": "R209",
+    "constraints": []
+   },
+   {
+    "item": "R210",
+    "constraints": []
+   },
+   {
+    "item": "R211",
+    "constraints": []
+   },
+   {
+    "item": "R212",
+    "constraints": []
+   },
+   {
+    "item": "R213",
+    "constraints": []
+   },
+   {
+    "item": "R214",
+    "constraints": []
+   },
+   {
+    "item": "R215",
+    "constraints": []
+   },
+   {
+    "item": "R216",
+    "constraints": [],
+    "doubt": "applies only for certain type values (conditional)"
+   },
+   {
+    "item": "R217",
+    "constraints": []
+   },
+   {
+    "item": "R218",
+    "constraints": []
+   },
+   {
+    "item": "R219",
+    "constraints": []
+   },
+   {
+    "item": "R220",
+    "constraints": []
+   },
+   {
+    "item": "R221",
+    "constraints": []
+   },
+   {
+    "item": "R222",
+    "constraints": [],
+    "doubt": "address is an example, not a stated format"
+   },
+   {
+    "item": "R223",
+    "constraints": []
+   },
+   {
+    "item": "R224",
+    "constraints": []
+   },
+   {
+    "item": "R225",
+    "constraints": []
+   },
+   {
+    "item": "R226",
+    "constraints": []
+   },
+   {
+    "item": "R227",
+    "constraints": []
+   },
+   {
+    "item": "R228",
+    "constraints": []
+   },
+   {
+    "item": "R229",
+    "constraints": [],
+    "doubt": "(mode=tags) is conditional"
+   },
+   {
+    "item": "R230",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "'Python identifiers' could be a pattern but is not a listed format; left out"
+   },
+   {
+    "item": "R231",
+    "constraints": []
+   },
+   {
+    "item": "R232",
+    "constraints": [],
+    "doubt": "required and max 2 MB already encoded"
+   },
+   {
+    "item": "R233",
+    "constraints": []
+   },
+   {
+    "item": "R234",
+    "constraints": [],
+    "doubt": "default 4 already encoded"
+   },
+   {
+    "item": "R235",
+    "constraints": []
+   },
+   {
+    "item": "R236",
+    "constraints": []
+   },
+   {
+    "item": "R237",
+    "constraints": []
+   },
+   {
+    "item": "R238",
+    "constraints": []
+   },
+   {
+    "item": "R239",
+    "constraints": [],
+    "doubt": "required and minItems already encoded"
+   }
+  ]
+ },
+ {
+  "file": "packet_recall_v4.jsonl",
+  "task": "R",
+  "from": 181,
+  "to": 240,
+  "annotator": "I",
+  "items": [
+   {
+    "item": "R180",
+    "constraints": []
+   },
+   {
+    "item": "R181",
+    "constraints": []
+   },
+   {
+    "item": "R182",
+    "constraints": [],
+    "doubt": "default [local] and items.enum already in schema"
+   },
+   {
+    "item": "R183",
+    "constraints": []
+   },
+   {
+    "item": "R184",
+    "constraints": []
+   },
+   {
+    "item": "R185",
+    "constraints": []
+   },
+   {
+    "item": "R186",
+    "constraints": []
+   },
+   {
+    "item": "R187",
+    "constraints": [],
+    "doubt": "'Required for get action' is conditional; default false already encoded"
+   },
+   {
+    "item": "R188",
+    "constraints": [],
+    "doubt": "default 15 already encoded"
+   },
+   {
+    "item": "R189",
+    "constraints": [],
+    "doubt": "default 0 already encoded"
+   },
+   {
+    "item": "R190",
+    "constraints": [],
+    "doubt": "'1-indexed' implies minimum 1, but it is an indexing convention rather than an explicitly stated bound; left out"
+   },
+   {
+    "item": "R191",
+    "constraints": []
+   },
+   {
+    "item": "R192",
+    "constraints": []
+   },
+   {
+    "item": "R193",
+    "constraints": []
+   },
+   {
+    "item": "R194",
+    "constraints": []
+   },
+   {
+    "item": "R195",
+    "constraints": []
+   },
+   {
+    "item": "R196",
+    "constraints": []
+   },
+   {
+    "item": "R197",
+    "constraints": []
+   },
+   {
+    "item": "R198",
+    "constraints": []
+   },
+   {
+    "item": "R199",
+    "constraints": []
+   },
+   {
+    "item": "R200",
+    "constraints": [],
+    "doubt": "'Read-only. Nullable.' are not value constraints of the five types"
+   },
+   {
+    "item": "R201",
+    "constraints": []
+   },
+   {
+    "item": "R202",
+    "constraints": []
+   },
+   {
+    "item": "R203",
+    "constraints": [],
+    "doubt": "default already encoded; values are examples"
+   },
+   {
+    "item": "R204",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "R205",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "javascript"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "R206",
+    "constraints": []
+   },
+   {
+    "item": "R207",
+    "constraints": []
+   },
+   {
+    "item": "R208",
+    "constraints": [],
+    "doubt": "5-15 is soft advice/example"
+   },
+   {
+    "item": "R209",
+    "constraints": []
+   },
+   {
+    "item": "R210",
+    "constraints": []
+   },
+   {
+    "item": "R211",
+    "constraints": []
+   },
+   {
+    "item": "R212",
+    "constraints": []
+   },
+   {
+    "item": "R213",
+    "constraints": []
+   },
+   {
+    "item": "R214",
+    "constraints": []
+   },
+   {
+    "item": "R215",
+    "constraints": []
+   },
+   {
+    "item": "R216",
+    "constraints": [],
+    "doubt": "type list refers to a sibling parameter (conditional), not this value"
+   },
+   {
+    "item": "R217",
+    "constraints": []
+   },
+   {
+    "item": "R218",
+    "constraints": []
+   },
+   {
+    "item": "R219",
+    "constraints": []
+   },
+   {
+    "item": "R220",
+    "constraints": []
+   },
+   {
+    "item": "R221",
+    "constraints": []
+   },
+   {
+    "item": "R222",
+    "constraints": [],
+    "doubt": "address given only as example"
+   },
+   {
+    "item": "R223",
+    "constraints": []
+   },
+   {
+    "item": "R224",
+    "constraints": []
+   },
+   {
+    "item": "R225",
+    "constraints": []
+   },
+   {
+    "item": "R226",
+    "constraints": []
+   },
+   {
+    "item": "R227",
+    "constraints": []
+   },
+   {
+    "item": "R228",
+    "constraints": []
+   },
+   {
+    "item": "R229",
+    "constraints": [],
+    "doubt": "'(mode=tags)' is conditional"
+   },
+   {
+    "item": "R230",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "'Python identifiers' could be a pattern ^[A-Za-z_][A-Za-z0-9_]*$ but is not among the listed format kinds; left out"
+   },
+   {
+    "item": "R231",
+    "constraints": []
+   },
+   {
+    "item": "R232",
+    "constraints": [],
+    "doubt": "minLength/maxLength and required already encoded"
+   },
+   {
+    "item": "R233",
+    "constraints": []
+   },
+   {
+    "item": "R234",
+    "constraints": []
+   },
+   {
+    "item": "R235",
+    "constraints": []
+   },
+   {
+    "item": "R236",
+    "constraints": []
+   },
+   {
+    "item": "R237",
+    "constraints": []
+   },
+   {
+    "item": "R238",
+    "constraints": []
+   },
+   {
+    "item": "R239",
+    "constraints": []
+   }
+  ]
+ }
+]

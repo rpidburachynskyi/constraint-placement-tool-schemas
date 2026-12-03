@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "percentage": {
+    "type": "number",
+    "description": "Progress percentage (0-100)",
+    "minimum": 0,
+    "maximum": 100
+   }
+  },
+  "required": [
+   "percentage"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00036825
+}

@@ -1,0 +1,1337 @@
+{
+ "counts": {
+  "gt_values_checked": 10656,
+  "gt_params_on_repaired": 1087,
+  "gt_values_on_repaired_params": 1223,
+  "gt_values_rejected_by_original": 520,
+  "gt_values_rejected_by_repaired": 91,
+  "gt_params_all_alternatives_rejected": 23
+ },
+ "rejections": [
+  {
+   "id": "simple_python_247",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "03/17/1915",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "simple_python_247",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "Mar.17,1915",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "simple_python_286",
+   "func": "concert.get_details",
+   "param": "date",
+   "value": "April 2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-\\d{4}$"
+    }
+   ],
+   "description": "Date of the concert in 'mm-yyyy' format. Default is the current month if not specified."
+  },
+  {
+   "id": "simple_python_307",
+   "func": "game_result.get_winner",
+   "param": "date",
+   "value": "01/28/2021",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the game, formatted as YYYY-MM-DD."
+  },
+  {
+   "id": "simple_python_307",
+   "func": "game_result.get_winner",
+   "param": "date",
+   "value": "Jan.28,2021",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the game, formatted as YYYY-MM-DD."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "from_date",
+   "value": "2022-07-10",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The start date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "from_date",
+   "value": "10/07/2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The start date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "from_date",
+   "value": "Jul.10,2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The start date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "to_date",
+   "value": "2022-07-20",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The end date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "to_date",
+   "value": "20/07/2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The end date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_384",
+   "func": "hotel_booking.book",
+   "param": "to_date",
+   "value": "Jul.20,2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The end date of the booking. The format is MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_385",
+   "func": "hotel_bookings.book_room",
+   "param": "check_in_date",
+   "value": "15th October",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|[12]\\d|3[01])\\-(?:0[1-9]|1[0-2])\\-\\d{4}$"
+    }
+   ],
+   "description": "Check-in date for the hotel. Format - DD-MM-YYYY."
+  },
+  {
+   "id": "simple_python_385",
+   "func": "hotel_bookings.book_room",
+   "param": "check_in_date",
+   "value": "2023-10-15",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|[12]\\d|3[01])\\-(?:0[1-9]|1[0-2])\\-\\d{4}$"
+    }
+   ],
+   "description": "Check-in date for the hotel. Format - DD-MM-YYYY."
+  },
+  {
+   "id": "simple_python_385",
+   "func": "hotel_bookings.book_room",
+   "param": "check_in_date",
+   "value": "10/15/2023",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|[12]\\d|3[01])\\-(?:0[1-9]|1[0-2])\\-\\d{4}$"
+    }
+   ],
+   "description": "Check-in date for the hotel. Format - DD-MM-YYYY."
+  },
+  {
+   "id": "simple_python_385",
+   "func": "hotel_bookings.book_room",
+   "param": "check_in_date",
+   "value": "Oct.15,2023",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|[12]\\d|3[01])\\-(?:0[1-9]|1[0-2])\\-\\d{4}$"
+    }
+   ],
+   "description": "Check-in date for the hotel. Format - DD-MM-YYYY."
+  },
+  {
+   "id": "simple_python_386",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "2022-05-12",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_386",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "12/05/2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_386",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "May.12,2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_386",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "May 12, 2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "simple_python_387",
+   "func": "hotel_booking",
+   "param": "start_date",
+   "value": "06/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The start date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "simple_python_387",
+   "func": "hotel_booking",
+   "param": "start_date",
+   "value": "Jun.1,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The start date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "simple_python_387",
+   "func": "hotel_booking",
+   "param": "end_date",
+   "value": "06/04/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The end date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "simple_python_387",
+   "func": "hotel_booking",
+   "param": "end_date",
+   "value": "Jun.4,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The end date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "multiple_156",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "03/17/1915",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "multiple_156",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "Mar.17,1915",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "multiple_171",
+   "func": "game_result.get_winner",
+   "param": "date",
+   "value": "01/28/2021",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the game, formatted as YYYY-MM-DD."
+  },
+  {
+   "id": "multiple_171",
+   "func": "game_result.get_winner",
+   "param": "date",
+   "value": "Jan.28,2021",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the game, formatted as YYYY-MM-DD."
+  },
+  {
+   "id": "multiple_191",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "2022-05-12",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "multiple_191",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "12/05/2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "multiple_191",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "May.12,2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "multiple_191",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "May 12, 2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_in_date",
+   "value": "03/10/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_in_date",
+   "value": "Mar.10,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_out_date",
+   "value": "03/20/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_out_date",
+   "value": "Mar.20,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_in_date",
+   "value": "04/05/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_in_date",
+   "value": "Apr.5,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_out_date",
+   "value": "04/15/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_56",
+   "func": "hotel_booking.check_availability",
+   "param": "check_out_date",
+   "value": "Apr.15,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in YYYY-MM-DD format."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_in",
+   "value": "05/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_in",
+   "value": "May 1, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_out",
+   "value": "05/05/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_out",
+   "value": "May 5, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_in",
+   "value": "06/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_in",
+   "value": "June 1, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_out",
+   "value": "06/10/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_57",
+   "func": "hotel_booking.book",
+   "param": "check_out",
+   "value": "June 10, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "01/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "Jan.1,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "02/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "Feb.1,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "01/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "Jan.1,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "02/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_178",
+   "func": "get_stock_price",
+   "param": "date",
+   "value": "Feb.1,2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of when to get the stock price. Format: yyyy-mm-dd."
+  },
+  {
+   "id": "parallel_multiple_130",
+   "func": "get_stock_info",
+   "param": "detail_level",
+   "value": "\"detailed\"",
+   "added": [
+    {
+     "enum": [
+      "summary",
+      "detailed"
+     ]
+    }
+   ],
+   "description": "Level of detail for stock information. Can be 'summary' or 'detailed'."
+  },
+  {
+   "id": "parallel_multiple_151",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "2022-12-01",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "parallel_multiple_151",
+   "func": "book_hotel",
+   "param": "start_date",
+   "value": "Dec 1, 2022",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\-\\d{4}$"
+    }
+   ],
+   "description": "The starting date of the stay in format MM-DD-YYYY."
+  },
+  {
+   "id": "parallel_multiple_168",
+   "func": "hilton_hotel.check_availability",
+   "param": "check_in_date",
+   "value": "10/15/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format YYYY-MM-DD."
+  },
+  {
+   "id": "parallel_multiple_168",
+   "func": "hilton_hotel.check_availability",
+   "param": "check_in_date",
+   "value": "Oct. 15, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-in date in the format YYYY-MM-DD."
+  },
+  {
+   "id": "parallel_multiple_168",
+   "func": "hilton_hotel.check_availability",
+   "param": "check_out_date",
+   "value": "10/20/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format YYYY-MM-DD."
+  },
+  {
+   "id": "parallel_multiple_168",
+   "func": "hilton_hotel.check_availability",
+   "param": "check_out_date",
+   "value": "Oct. 20, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The check-out date in the format YYYY-MM-DD."
+  },
+  {
+   "id": "parallel_multiple_176",
+   "func": "hotel_booking",
+   "param": "start_date",
+   "value": "05/01/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The start date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "parallel_multiple_176",
+   "func": "hotel_booking",
+   "param": "start_date",
+   "value": "May 1, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The start date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "parallel_multiple_176",
+   "func": "hotel_booking",
+   "param": "end_date",
+   "value": "05/10/2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The end date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "parallel_multiple_176",
+   "func": "hotel_booking",
+   "param": "end_date",
+   "value": "May 10, 2022",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The end date of the reservation. Use format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "parallel_multiple_181",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "05/14/1905",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "parallel_multiple_181",
+   "func": "historical_contrib.get_contrib",
+   "param": "date",
+   "value": "May 14, 1905",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date when the contribution was made in yyyy-mm-dd format."
+  },
+  {
+   "id": "live_multiple_263-126-0",
+   "func": "EventQuery",
+   "param": "start_date",
+   "kind": "all_rejected",
+   "values": [
+    "null"
+   ],
+   "description": "The start date for the range of events to search, in the format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "live_multiple_263-126-0",
+   "func": "EventQuery",
+   "param": "start_date",
+   "value": "null",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The start date for the range of events to search, in the format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "live_multiple_263-126-0",
+   "func": "EventQuery",
+   "param": "end_date",
+   "kind": "all_rejected",
+   "values": [
+    "null"
+   ],
+   "description": "The end date for the range of events to search, in the format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "live_multiple_263-126-0",
+   "func": "EventQuery",
+   "param": "end_date",
+   "value": "null",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The end date for the range of events to search, in the format 'YYYY-MM-DD'."
+  },
+  {
+   "id": "live_multiple_495-148-5",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "null"
+   ],
+   "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed."
+  },
+  {
+   "id": "live_multiple_495-148-5",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "null",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed."
+  },
+  {
+   "id": "live_multiple_500-148-10",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "null"
+   ],
+   "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed."
+  },
+  {
+   "id": "live_multiple_500-148-10",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "null",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed."
+  },
+  {
+   "id": "live_multiple_524-151-0",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_524-151-0",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_528-151-4",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_528-151-4",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_531-151-7",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_531-151-7",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_532-151-8",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_532-151-8",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_533-151-9",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_533-151-9",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_535-151-11",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_535-151-11",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_537-151-13",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_537-151-13",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:0[1-9]|1[0-2])/(?:0[1-9]|[12]\\d|3[01])/\\d{4}$"
+    }
+   ],
+   "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates."
+  },
+  {
+   "id": "live_multiple_560-155-0",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "any"
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_560-155-0",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "any",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_561-155-1",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "any"
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_561-155-1",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "any",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_562-155-2",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "any"
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_562-155-2",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "any",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_566-155-6",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "any"
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_566-155-6",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "any",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_570-155-10",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "any"
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_570-155-10",
+   "func": "Events_3_FindEvents",
+   "param": "date",
+   "value": "any",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered."
+  },
+  {
+   "id": "live_multiple_678-163-3",
+   "func": "Weather_1_GetWeather",
+   "param": "date",
+   "kind": "all_rejected",
+   "values": [
+    "20023-04-2"
+   ],
+   "description": "The date for which to retrieve the weather, in the format 'YYYY-MM-DD'. If not provided, the current date is used."
+  },
+  {
+   "id": "live_multiple_678-163-3",
+   "func": "Weather_1_GetWeather",
+   "param": "date",
+   "value": "20023-04-2",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "The date for which to retrieve the weather, in the format 'YYYY-MM-DD'. If not provided, the current date is used."
+  },
+  {
+   "id": "live_multiple_862-181-3",
+   "func": "Trains_1_FindTrains",
+   "param": "date_of_journey",
+   "kind": "all_rejected",
+   "values": [
+    "05/15/2023"
+   ],
+   "description": "Date of the train journey, in the format 'YYYY-MM-DD', such as '2023-04-15'."
+  },
+  {
+   "id": "live_multiple_862-181-3",
+   "func": "Trains_1_FindTrains",
+   "param": "date_of_journey",
+   "value": "05/15/2023",
+   "added": [
+    {
+     "format": "date"
+    }
+   ],
+   "description": "Date of the train journey, in the format 'YYYY-MM-DD', such as '2023-04-15'."
+  },
+  {
+   "id": "live_multiple_905-186-2",
+   "func": "Trains_1_GetTrainTickets",
+   "param": "journey_start_time",
+   "kind": "all_rejected",
+   "values": [
+    "dontcare"
+   ],
+   "description": "The start time of the train journey, in 24-hour format 'HH:MM'."
+  },
+  {
+   "id": "live_multiple_905-186-2",
+   "func": "Trains_1_GetTrainTickets",
+   "param": "journey_start_time",
+   "value": "dontcare",
+   "added": [
+    {
+     "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+    }
+   ],
+   "description": "The start time of the train journey, in 24-hour format 'HH:MM'."
+  },
+  {
+   "id": "live_multiple_973-213-0",
+   "func": "get_service_providers",
+   "param": "start_available_date",
+   "kind": "all_rejected",
+   "values": [
+    "now"
+   ],
+   "description": "The start of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, immediate availability is assumed."
+  },
+  {
+   "id": "live_multiple_973-213-0",
+   "func": "get_service_providers",
+   "param": "start_available_date",
+   "value": "now",
+   "added": [
+    {
+     "pattern": "^\\d{4}\\-(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\ (?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d$"
+    }
+   ],
+   "description": "The start of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, immediate availability is assumed."
+  },
+  {
+   "id": "live_multiple_973-213-0",
+   "func": "get_service_providers",
+   "param": "end_available_date",
+   "kind": "all_rejected",
+   "values": [
+    "indefinite"
+   ],
+   "description": "The end of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, open-ended availability is assumed."
+  },
+  {
+   "id": "live_multiple_973-213-0",
+   "func": "get_service_providers",
+   "param": "end_available_date",
+   "value": "indefinite",
+   "added": [
+    {
+     "pattern": "^\\d{4}\\-(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\ (?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d$"
+    }
+   ],
+   "description": "The end of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, open-ended availability is assumed."
+  },
+  {
+   "id": "live_multiple_1007-236-0",
+   "func": "software_versions",
+   "param": "time",
+   "kind": "all_rejected",
+   "values": [
+    "null"
+   ],
+   "description": "The time at which the software details were retrieved, in the format 'YYYY-MM-DD HH:MM:SS'."
+  },
+  {
+   "id": "live_multiple_1007-236-0",
+   "func": "software_versions",
+   "param": "time",
+   "value": "null",
+   "added": [
+    {
+     "pattern": "^\\d{4}\\-(?:0[1-9]|1[0-2])\\-(?:0[1-9]|[12]\\d|3[01])\\ (?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d$"
+    }
+   ],
+   "description": "The time at which the software details were retrieved, in the format 'YYYY-MM-DD HH:MM:SS'."
+  },
+  {
+   "id": "live_multiple_1030-258-0",
+   "func": "get_website_geo_mapping_rules",
+   "param": "websiteId",
+   "kind": "all_rejected",
+   "values": [
+    "larry_rotter"
+   ],
+   "description": "The unique identifier of the website for which the geo mapping rules are to be retrieved. The identifier should be in UUID format."
+  },
+  {
+   "id": "live_multiple_1030-258-0",
+   "func": "get_website_geo_mapping_rules",
+   "param": "websiteId",
+   "value": "larry_rotter",
+   "added": [
+    {
+     "format": "uuid"
+    }
+   ],
+   "description": "The unique identifier of the website for which the geo mapping rules are to be retrieved. The identifier should be in UUID format."
+  }
+ ]
+}

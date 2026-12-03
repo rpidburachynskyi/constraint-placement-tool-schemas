@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "present_value": {
+    "type": "integer",
+    "description": "The present value or principal amount."
+   },
+   "annual_interest_rate": {
+    "type": "number",
+    "description": "The annual interest rate in decimal form. Example, 5% is 0.05."
+   },
+   "years": {
+    "type": "integer",
+    "description": "The time period in years for which the investment is made."
+   },
+   "compounds_per_year": {
+    "type": "integer",
+    "description": "The number of times the interest is compounded per year. Default is 1 (annual compounding).",
+    "default": 1
+   }
+  },
+  "required": [
+   "present_value",
+   "annual_interest_rate",
+   "years"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00084575
+}

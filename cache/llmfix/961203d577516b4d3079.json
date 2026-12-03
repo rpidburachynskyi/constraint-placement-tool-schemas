@@ -1,0 +1,36 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "function": {
+    "type": "string",
+    "description": "The function to integrate, represented as a string. For example, 'x^3'"
+   },
+   "start_x": {
+    "type": "integer",
+    "description": "The starting x-value to integrate over."
+   },
+   "end_x": {
+    "type": "integer",
+    "description": "The ending x-value to integrate over."
+   },
+   "method": {
+    "type": "string",
+    "description": "The method of numerical integration to use. Choices are 'trapezoid' or 'simpson'. Default is 'trapezoid'.",
+    "enum": [
+     "trapezoid",
+     "simpson"
+    ],
+    "default": "trapezoid"
+   }
+  },
+  "required": [
+   "function",
+   "start_x",
+   "end_x"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00071175
+}

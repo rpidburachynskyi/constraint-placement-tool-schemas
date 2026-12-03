@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "start_date": {
+    "type": "string",
+    "description": "Start date in YYYY-MM-DD format",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   }
+  },
+  "required": [
+   "start_date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000943
+}

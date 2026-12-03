@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "quantity": {
+    "type": "integer",
+    "default": 1,
+    "minimum": 0,
+    "description": "Quantity of the product for bulk availability checks. Must be a non-negative number."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000408
+}

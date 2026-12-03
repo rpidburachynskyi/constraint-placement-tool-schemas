@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "volume"
+  ],
+  "properties": {
+   "volume": {
+    "type": "integer",
+    "description": "The volume level to be set for audio playback. Valid range is from 0 to 100, where 0 is completely muted and 100 is the highest volume.",
+    "minimum": 0,
+    "maximum": 100
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000429
+}

@@ -1,0 +1,39 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "principal": {
+    "type": "integer",
+    "description": "The initial principal."
+   },
+   "interest_rate": {
+    "type": "number",
+    "description": "The annual interest rate."
+   },
+   "period": {
+    "type": "integer",
+    "description": "The period in years."
+   },
+   "compounding_frequency": {
+    "type": "string",
+    "description": "The frequency of compounding per year. Defaults to 'Annually'.",
+    "enum": [
+     "Annually",
+     "Semiannually",
+     "Quarterly",
+     "Monthly",
+     "Daily"
+    ],
+    "default": "Annually"
+   }
+  },
+  "required": [
+   "principal",
+   "interest_rate",
+   "period"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00077475
+}

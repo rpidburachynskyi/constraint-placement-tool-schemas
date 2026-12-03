@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "start_location": {
+    "type": "string",
+    "description": "Starting point of the journey"
+   },
+   "end_location": {
+    "type": "string",
+    "description": "Ending point of the journey"
+   },
+   "traffic": {
+    "type": "boolean",
+    "description": "If true, considers current traffic. Default is false.",
+    "default": false
+   }
+  },
+  "required": [
+   "start_location",
+   "end_location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00047775
+}

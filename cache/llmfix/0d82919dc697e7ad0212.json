@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "weight": {
+    "type": "integer",
+    "description": "Weight of the person in kilograms."
+   },
+   "height": {
+    "type": "integer",
+    "description": "Height of the person in centimeters."
+   },
+   "unit": {
+    "type": "string",
+    "description": "Optional parameter to choose between 'imperial' and 'metric' systems. Default is 'metric'.",
+    "enum": [
+     "imperial",
+     "metric"
+    ],
+    "default": "metric"
+   }
+  },
+  "required": [
+   "weight",
+   "height"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00065775
+}

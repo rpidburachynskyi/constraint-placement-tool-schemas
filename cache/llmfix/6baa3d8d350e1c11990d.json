@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "maxWaitMs": {
+    "type": "number",
+    "description": "Max ms to wait for the session to go idle (default 180000, capped at 600000)",
+    "default": 180000,
+    "maximum": 600000
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00049225
+}

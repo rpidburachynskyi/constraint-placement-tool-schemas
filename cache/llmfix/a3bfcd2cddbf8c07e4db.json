@@ -1,0 +1,51 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "from_city",
+   "to_city",
+   "departure_date"
+  ],
+  "properties": {
+   "from_city": {
+    "type": "string",
+    "description": "The city of departure, formatted as 'City, State' (e.g., 'San Francisco, CA').",
+    "pattern": "^[A-Za-z .'\\-]+,\\s?[A-Z]{2}$"
+   },
+   "to_city": {
+    "type": "string",
+    "description": "The destination city, formatted as 'City, State' (e.g., 'Los Angeles, CA').",
+    "pattern": "^[A-Za-z .'\\-]+,\\s?[A-Z]{2}$"
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The date of departure, formatted as 'MM/DD/YYYY' (e.g., '04/25/2023').",
+    "pattern": "^(0[1-9]|1[0-2])\\/(0[1-9]|[12][0-9]|3[01])\\/(\\d{4})$"
+   },
+   "num_passengers": {
+    "type": "integer",
+    "description": "The number of passengers for which to book the trip. Must be an integer from 1 to 5.",
+    "enum": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "default": 1
+   },
+   "category": {
+    "type": "string",
+    "description": "The type of bus route, indicating the number of stops.",
+    "enum": [
+     "direct",
+     "one-stop"
+    ],
+    "default": "direct"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00141375
+}

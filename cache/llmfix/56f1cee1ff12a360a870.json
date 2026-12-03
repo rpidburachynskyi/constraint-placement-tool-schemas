@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "radius": {
+    "type": "integer",
+    "description": "The radius of the circle."
+   },
+   "units": {
+    "type": "string",
+    "description": "The units in which the radius is measured (defaults to 'meters').",
+    "default": "meters"
+   }
+  },
+  "required": [
+   "radius"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0004705
+}

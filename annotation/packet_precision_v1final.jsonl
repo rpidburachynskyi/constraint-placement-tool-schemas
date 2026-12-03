@@ -1,0 +1,200 @@
+{"item": "F000", "param": "t0", "type": "string", "description": "Start of the data timespan as a timestamp in ISO 8601 format (e.g., '2023-04-05T14:30:00Z'). Maximum lookback is 365 days from today.", "proposed": {"format": "date-time"}}
+{"item": "F001", "param": "aspect", "type": "string", "description": "Aspect of culture such as 'literature', 'art', 'philosophy' etc. This field is optional. Default 'any'", "proposed": {"default": "any"}}
+{"item": "F002", "param": "species", "type": "boolean", "description": "Whether to include species information. Default is false.", "proposed": {"default": false}}
+{"item": "F003", "param": "start_date", "type": "string", "description": "The start date of the experience or education in the format 'YYYY-MM-DD'. For example, '2023-01-01'.", "proposed": {"format": "date"}}
+{"item": "F004", "param": "t1", "type": "string", "description": "The end of the timespan for the data, formatted as an ISO 8601 timestamp (e.g., '2023-12-31T23:59:59Z'). t1 can be a maximum of 365 days after t0.", "proposed": {"format": "date-time"}}
+{"item": "F005", "param": "date", "type": "string", "description": "The date when the journey should be, in the format of yyyy-mm-dd.", "proposed": {"format": "date"}}
+{"item": "F006", "param": "rounding", "type": "integer", "description": "Optional: The number of decimals to round off the result. Default 0", "proposed": {"default": 0}}
+{"item": "F007", "param": "b", "type": "integer", "description": "The second non-negative integer for which to calculate the GCD.", "proposed": {"minimum": 0}}
+{"item": "F008", "param": "formatted", "type": "boolean", "description": "Return formatted string if true, array if false. Default is true.", "proposed": {"default": true}}
+{"item": "F009", "param": "region", "type": "string", "description": "The region where the reviews are coming from (optional, default is 'global')", "proposed": {"default": "global"}}
+{"item": "F010", "param": "optional_meal_time", "type": "string", "description": "Specific meal time of the day for the recipe (optional, could be 'Breakfast', 'Lunch', 'Dinner'). Default is 'Dinner'", "proposed": {"default": "Dinner"}}
+{"item": "F011", "param": "limit", "type": "integer", "description": "An upper limit on the number of results returned, irrespective of the number of pages. Should be a positive integer.", "proposed": {"minimum": 1}}
+{"item": "F012", "param": "duration", "type": "string", "description": "The countdown duration, expected in the format 'MM:SS', where MM is minutes and SS is seconds.", "proposed": {"pattern": "^\\d{2}:\\d{2}$"}}
+{"item": "F013", "param": "t1", "type": "string", "description": "End of the data timespan as a timestamp in ISO 8601 format (e.g., '2023-05-05T14:30:00Z'). Can be up to 365 days after t0.", "proposed": {"format": "date-time"}}
+{"item": "F014", "param": "start_date", "type": "string", "description": "The start date for the rental period, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F015", "param": "unit", "type": "string", "description": "The unit of measure (defaults to 'units' if not specified)", "proposed": {"default": "units"}}
+{"item": "F016", "param": "visit_date", "type": "string", "description": "The scheduled date for the property visit, in the format of 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F017", "param": "date", "type": "string", "description": "The scheduled date of the event, in the format 'MM/DD/YYYY'.", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F018", "param": "date", "type": "string", "description": "The date of the event, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F019", "param": "check_out_date", "type": "string", "description": "The end date for the reservation in the format 'MM/DD/YYYY'. For example, '04/27/2023'.", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F020", "param": "detailed", "type": "boolean", "description": "Whether to return detailed performance data. If set to true, returns high, low, opening, and closing prices. If false, returns only closing prices. Default is false.", "proposed": {"default": false}}
+{"item": "F021", "param": "volume", "type": "integer", "description": "The volume level at which the song should be played, ranging from 0 to 100.", "proposed": {"minimum": 0, "maximum": 100}}
+{"item": "F022", "param": "compounds_per_year", "type": "integer", "description": "The number of times the interest is compounded per year. Default is 1 (interest is compounded yearly).", "proposed": {"default": 1}}
+{"item": "F023", "param": "gravity", "type": "number", "description": "The gravitational acceleration. Default is 9.8 m/s^2.", "proposed": {"default": 9.8}}
+{"item": "F024", "param": "z", "type": "integer", "description": "Optional. The z-coordinate value. Default is 0.", "proposed": {"default": 0}}
+{"item": "F025", "param": "efficiency_reduction", "type": "integer", "description": "The percentage decrease in fuel efficiency per year (optional). Default is 0", "proposed": {"default": 0}}
+{"item": "F026", "param": "return_date", "type": "string", "description": "The return date for the trip in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F027", "param": "date", "type": "string", "description": "The date for which to retrieve the weather, in the format 'YYYY-MM-DD'. If not provided, defaults to the current date.", "proposed": {"format": "date"}}
+{"item": "F028", "param": "hand_size", "type": "integer", "description": "The size of the hand. Default is 5.", "proposed": {"default": 5}}
+{"item": "F029", "param": "amplitude", "type": "number", "description": "Amplitude of the sine wave. Default is 1.", "proposed": {"default": 1}}
+{"item": "F030", "param": "region", "type": "string", "description": "The region where you use energy. Default is 'USA'", "proposed": {"default": "USA"}}
+{"item": "F031", "param": "start_date", "type": "string", "description": "The starting date of the car rental in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F032", "param": "date_of_journey", "type": "string", "description": "The date of the train journey, in the format 'MM/DD/YYYY' (e.g., '04/23/2023').", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F033", "param": "count", "type": "integer", "description": "The number of repositories to retrieve per page. Must be between 1 and 100.", "proposed": {"minimum": 1, "maximum": 100}}
+{"item": "F034", "param": "departure_date", "type": "string", "description": "The start date of the trip in the format of 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F035", "param": "category", "type": "string", "description": "Category of the historical events. Default is 'Culture'.", "proposed": {"default": "Culture"}}
+{"item": "F036", "param": "check_out_date", "type": "string", "description": "The end date for the reservation, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F037", "param": "n_rolls", "type": "integer", "description": "Number of dice to be rolled. Default is 1", "proposed": {"default": 1}}
+{"item": "F038", "param": "return_date", "type": "string", "description": "The return date for the trip, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F039", "param": "end_date", "type": "string", "description": "The end date for the report period, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F040", "param": "length", "type": "integer", "description": "The desired number of characters in the password. Must be an integer greater than 0.", "proposed": {"minimum": 1}}
+{"item": "F041", "param": "atm_pressure", "type": "number", "description": "The atmospheric pressure in atmospheres (atm). Default is 1 atm if not provided.", "proposed": {"default": 1}}
+{"item": "F042", "param": "movie_date", "type": "string", "description": "The date to check for movies, formatted as 'DD-MM-YYYY'.", "proposed": {"pattern": "^\\d{2}\\-\\d{2}\\-\\d{4}$"}}
+{"item": "F043", "param": "date", "type": "string", "description": "The reservation date in ISO 8601 format, e.g., 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F044", "param": "check_out_date", "type": "string", "description": "The end date for the reservation in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F045", "param": "appointment_time", "type": "string", "description": "The time of the appointment in 24-hour format (HH:MM).", "proposed": {"pattern": "^\\d{2}:\\d{2}$"}}
+{"item": "F046", "param": "date", "type": "string", "description": "The date for the rainfall prediction, in the format mm/dd/yyyy.'", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F047", "param": "start_date", "type": "string", "description": "The start date for the range of projects to be retrieved, in the format of 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F048", "param": "year", "type": "integer", "description": "The year of the event/document. default is 0", "proposed": {"default": 0}}
+{"item": "F049", "param": "method", "type": "string", "description": "The specific method to use in the calculation. Supported values: 'standard', 'reduced'", "proposed": {"enum": ["standard", "reduced"]}}
+{"item": "F050", "param": "unit", "type": "string", "description": "Preferred unit of distance (optional, default is 'km').", "proposed": {"default": "km"}}
+{"item": "F051", "param": "departure_date", "type": "string", "description": "The departure date for the trip in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F052", "param": "end_date", "type": "string", "description": "The end date for the rental period, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F053", "param": "departure_date", "type": "string", "description": "The departure date for the trip in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F054", "param": "difficulty", "type": "string", "description": "Preferred difficulty level. E.g. beginner, intermediate, advanced etc. This is an optional parameter. Default to 'beginner' if not specified.", "proposed": {"default": "beginner"}}
+{"item": "F055", "param": "tempo", "type": "integer", "description": "The tempo of the music in beats per minute. Defaults to 120 beats per minute.", "proposed": {"default": 120}}
+{"item": "F056", "param": "date", "type": "string", "description": "The date for which to retrieve the stock price, in the format 'YYYY-MM-DD'. Defaults to the most recent trading day if not specified.", "proposed": {"format": "date"}}
+{"item": "F057", "param": "departure_date", "type": "string", "description": "The departure date for the trip in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F058", "param": "food_type", "type": "string", "description": "Type of cuisine for which to find restaurants. Default 'any'", "proposed": {"default": "any"}}
+{"item": "F059", "param": "departure_date", "type": "string", "description": "The date of departure, formatted as 'MM/DD/YYYY' (e.g., '04/25/2023').", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F060", "param": "date_of_journey", "type": "string", "description": "The date of the train journey in the format 'YYYY-MM-DD', such as '2023-04-15'.", "proposed": {"format": "date"}}
+{"item": "F061", "param": "appointment_date", "type": "string", "description": "The desired date for the appointment in the format 'YYYY-MM-DD' (e.g., '2023-09-01').", "proposed": {"format": "date"}}
+{"item": "F062", "param": "date", "type": "string", "description": "Filter alarms by the set date, in the format of 'YYYY-MM-DD'. If not provided, defaults to current date.", "proposed": {"format": "date"}}
+{"item": "F063", "param": "end_available_date", "type": "string", "description": "The end of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, open-ended availability is assumed.", "proposed": {"pattern": "^\\d{4}\\-\\d{2}\\-\\d{2}\\ \\d{2}:\\d{2}:\\d{2}$"}}
+{"item": "F064", "param": "include_people", "type": "boolean", "description": "To include influential people related to the religion during that time period, default is False", "proposed": {"default": false}}
+{"item": "F065", "param": "compounds_per_year", "type": "integer", "description": "The number of times the interest is compounded per year. Default is 1 (annual compounding).", "proposed": {"default": 1}}
+{"item": "F066", "param": "results_limit", "type": "integer", "description": "The maximum number of search results to return. The value must be a positive integer.", "proposed": {"minimum": 1}}
+{"item": "F067", "param": "show_date", "type": "string", "description": "The date of the movie showing, in the format of 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F068", "param": "min_humidity", "type": "integer", "description": "Minimum level of humidity (in percentage) to filter the result. Optional parameter. Default is 0.", "proposed": {"default": 0}}
+{"item": "F069", "param": "alpha", "type": "number", "description": "Significance level for the Chi-Squared test. Default is 0.05.", "proposed": {"default": 0.05}}
+{"item": "F070", "param": "email_address", "type": "string", "description": "The email address associated with Adriel.", "proposed": {"format": "email"}}
+{"item": "F071", "param": "date", "type": "string", "description": "The date of the event. Use the format 'YYYY-MM-DD'. If not specified, the current date is used.", "proposed": {"format": "date"}}
+{"item": "F072", "param": "start_date_from", "type": "string", "description": "Filter projects that started on or after this date. The date should be in the format 'YYYY-MM-DD', such as '2021-01-01'.", "proposed": {"format": "date"}}
+{"item": "F073", "param": "room_type", "type": "string", "description": "The type of the room, default is 'Standard'. Options are 'Standard', 'Deluxe', 'Suite'.", "proposed": {"enum": ["Standard", "Deluxe", "Suite"]}}
+{"item": "F074", "param": "date", "type": "string", "description": "The date of the event, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F075", "param": "get_angles", "type": "boolean", "description": "A flag to determine whether to calculate the internal angles of triangle. Default is true.", "proposed": {"default": true}}
+{"item": "F076", "param": "start_date", "type": "string", "description": "The start date for the rental period, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F077", "param": "case_type", "type": "string", "description": "The type of the case. Options include: 'civil', 'criminal', 'small_claims', etc. If not specified, search for all types. Default is 'all'", "proposed": {"default": "all"}}
+{"item": "F078", "param": "aspect_ratio_width", "type": "integer", "description": "The width component of the desired aspect ratio for the image. Must be a positive integer.", "proposed": {"minimum": 1}}
+{"item": "F079", "param": "check_in_date", "type": "string", "description": "The check-in date for the reservation in the format 'MM/DD/YYYY'.", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F080", "param": "team", "type": "string", "description": "Optional. Team where celebrity currently plays. Default is 'all'", "proposed": {"default": "all"}}
+{"item": "F081", "param": "num_passengers", "type": "integer", "description": "The number of passengers for which to book the trip. Must be an integer from 1 to 5.", "proposed": {"minimum": 1, "maximum": 5}}
+{"item": "F082", "param": "t0", "type": "string", "description": "The start of the timespan for the data, formatted as an ISO 8601 timestamp (e.g., '2023-01-01T00:00:00Z'). The maximum lookback period is 365 days and 6 hours from today.", "proposed": {"format": "date-time"}}
+{"item": "F083", "param": "format_as_ratio", "type": "boolean", "description": "When true, formats the output as a ratio instead of a decimal. Default is false.", "proposed": {"default": false}}
+{"item": "F084", "param": "new_alarm_time", "type": "string", "description": "The time to set for the new alarm, in 24-hour format (HH:MM).", "proposed": {"pattern": "^\\d{2}:\\d{2}$"}}
+{"item": "F085", "param": "case_type", "type": "string", "description": "Type of the lawsuit, e.g., 'IPR', 'Patent', 'Commercial', etc. Default is 'all'.", "proposed": {"default": "all"}}
+{"item": "F086", "param": "end_date", "type": "string", "description": "The end date of the car rental period, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F087", "param": "expiry_date", "type": "string", "description": "The expiration date for the token in the format 'YYYY-MM-DD'. If not provided, the token will have a default expiry of one year from creation.", "proposed": {"format": "date"}}
+{"item": "F088", "param": "size", "type": "integer", "description": "The desired size for the sculpture in inches. This parameter is optional. Default is 10 inches if not specified.", "proposed": {"default": 10}}
+{"item": "F089", "param": "end_date", "type": "string", "description": "The date when the car will be returned, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F090", "param": "units", "type": "string", "description": "The units in which the radius is measured (defaults to 'meters').", "proposed": {"default": "meters"}}
+{"item": "F091", "param": "limit", "type": "integer", "description": "The number of records to return per page. Maximum of 100.", "proposed": {"maximum": 100}}
+{"item": "F092", "param": "appointment_date", "type": "string", "description": "The desired date for the appointment, in the format of 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F093", "param": "return_date", "type": "string", "description": "The return date for the trip in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F094", "param": "check_out_date", "type": "string", "description": "The check-out date for the reservation in the format 'MM/DD/YYYY'.", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F095", "param": "year", "type": "integer", "description": "Optional parameter that refers to the year of discovery. It could be helpful in case an element was discovered more than once. Default is 0.", "proposed": {"default": 0}}
+{"item": "F096", "param": "system", "type": "string", "description": "The system of units to be used, 'metric' or 'imperial'. Default is 'metric'.", "proposed": {"default": "metric"}}
+{"item": "F097", "param": "units", "type": "string", "description": "Units for the output circumference measurement. Default is 'cm'.", "proposed": {"default": "cm"}}
+{"item": "F098", "param": "date", "type": "string", "description": "The date of the event. Use the format 'YYYY-MM-DD'. If not specified, the current date is used.", "proposed": {"format": "date"}}
+{"item": "F099", "param": "show_date", "type": "string", "description": "The date on which the movie is showing, in the format 'YYYY-MM-DD'.", "proposed": {"format": "date"}}
+{"item": "F100", "param": "natal_datetime", "type": "string", "description": "ISO 8601 birth datetime for the natal chart.", "proposed": {"format": "date-time"}}
+{"item": "F101", "param": "efficiencyScore", "type": "number", "description": "Efficiency score (0.0 to 1.0). Did the trace reach its conclusion without unnecessary steps? Were dead ends identified and pivoted from quickly?", "proposed": {"minimum": 0.0, "maximum": 1.0}}
+{"item": "F102", "param": "homing", "type": "boolean", "description": "Enable homing correction (default true). When enabled, the MCP server corrects stale coordinates if the target window moved since the last screenshot. Set false to disable all correction (like traction control OFF).", "proposed": {"default": true}}
+{"item": "F103", "param": "page_size", "type": "integer", "description": "How many voices to return at maximum. Can not exceed 100, defaults to 10. Page 0 may include more voices due to default voices being included.", "proposed": {"default": 10, "maximum": 100}}
+{"item": "F104", "param": "date_from", "type": "string", "description": "starting date of the time range\noptional field\nthis field indicates the date which will be used as a threshold for summary data;\nminimum value: 2019-01-30\nmaximum value shouldn’t exceed the date specified in the date_to\ndate format: \"yyyy-mm-dd\"\nexample:\n\"2021-01-01\"", "proposed": {"format": "date"}}
+{"item": "F105", "param": "pull_only", "type": "boolean", "description": "Only pull from GitHub to Core (skip push). Default: false (full sync).", "proposed": {"default": false}}
+{"item": "F106", "param": "format_type", "type": "string", "description": "Format to return transcript in. For subtitles use either 'srt' or 'webvtt', and for a full transcript use 'json'. The 'json' format is not yet supported for Dubbing Studio.", "proposed": {"enum": ["srt", "webvtt"]}}
+{"item": "F107", "param": "variant", "type": "string", "description": "Theme variant: \"light\" (light backgrounds, dark text) or \"dark\" (dark backgrounds, light text). Defaults to \"light\".", "proposed": {"default": "light"}}
+{"item": "F108", "param": "extract_links", "type": "boolean", "description": "Return link graph between pages (default: false)", "proposed": {"default": false}}
+{"item": "F109", "param": "include_warnings", "type": "boolean", "description": "Include warnings in addition to errors (default: true)", "proposed": {"default": true}}
+{"item": "F110", "param": "quality", "type": "number", "description": "Quality signal (0.0-1.0)", "proposed": {"minimum": 0.0, "maximum": 1.0}}
+{"item": "F111", "param": "pass_threshold", "type": "integer", "description": "Minimum §4.3 GS score (0–14, 7 properties × 2) required for overall pass. Used by: verify. Default: 11.", "proposed": {"default": 11}}
+{"item": "F112", "param": "caseSensitive", "type": "boolean", "description": "Case-sensitive grep. Default false.", "proposed": {"default": false}}
+{"item": "F113", "param": "date_sent", "type": "string", "description": "Filter by date (YYYY-MM-DD)", "proposed": {"format": "date"}}
+{"item": "F114", "param": "date_end", "type": "string", "description": "End date in ISO 8601 format (required).", "proposed": {"format": "date"}}
+{"item": "F115", "param": "workDayEnd", "type": "number", "description": "Work day end hour (0-23) (optional, defaults to 17)", "proposed": {"default": 17, "minimum": 0, "maximum": 23}}
+{"item": "F116", "param": "timeout_ms", "type": "number", "description": "Only relevant when `wait_for_completion=true`. Maximum wait for the audio tile to appear. Default 600 000 (10 min).", "proposed": {"default": 600}}
+{"item": "F117", "param": "status", "type": "string", "description": "Reply status — defaults to 'done'. Free-form, ≤64 chars.", "proposed": {"default": "done"}}
+{"item": "F118", "param": "save", "type": "boolean", "description": "compile_all: persist on success (default true)", "proposed": {"default": true}}
+{"item": "F119", "param": "modifications.recursive", "type": "boolean", "description": "If true, modifies all descendants. Default: false.", "proposed": {"default": false}}
+{"item": "F120", "param": "config.sortDimensions", "type": "string", "description": "Sort order for dimensions. Accepted values: asc, desc, a_to_z. Defaults to 'desc'. No effect when reading via API.", "proposed": {"default": "desc"}}
+{"item": "F121", "param": "after_date", "type": "string", "description": "ISO 8601 date to search after (e.g. '2026-01-01'). Defaults to today if omitted.", "proposed": {"format": "date"}}
+{"item": "F122", "param": "limit", "type": "number", "description": "Max results (default 10)", "proposed": {"default": 10}}
+{"item": "F123", "param": "readLimit", "type": "number", "description": "Number of web pages to ingest, optional. Defaults to 100.", "proposed": {"default": 100}}
+{"item": "F124", "param": "earliestReleaseDate", "type": "string", "description": "SCHEDULED일 때 가장 빠른 출시 시각 (ISO 8601, 예: \"2026-05-01T00:00:00Z\")", "proposed": {"format": "date-time"}}
+{"item": "F125", "param": "enable_trace", "type": "boolean", "description": "If true, returns a separate MEMORY TRACE content block with search strategy, latency breakdown, and scoring metadata for explainability. Default: false.", "proposed": {"default": false}}
+{"item": "F126", "param": "playbackSpeed", "type": "number", "description": "Playback speed multiplier. Used by: play. Default: 1.", "proposed": {"default": 1}}
+{"item": "F127", "param": "packagesRepoId", "type": "string", "description": "Packages generic repository ID, required when uploadType is packages. Default: 'flow_generic_repo'", "proposed": {"default": "flow_generic_repo"}}
+{"item": "F128", "param": "max_depth", "type": "number", "description": "How many hops to traverse from direct matches. Default: 1.", "proposed": {"default": 1}}
+{"item": "F129", "param": "date_end", "type": "string", "description": "End date in ISO 8601 format (required).", "proposed": {"format": "date"}}
+{"item": "F130", "param": "tweenInfo.delayTime", "type": "number", "description": "Delay before tween starts in seconds. Default: 0.", "proposed": {"default": 0}}
+{"item": "F131", "param": "expirationDate", "type": "string", "description": "Expiration date in ISO 8601 format", "proposed": {"format": "date"}}
+{"item": "F132", "param": "description", "type": "string", "description": "Product description - explains what the API/product does, shown in product listings and cards (max 110 characters)", "proposed": {"maxLength": 110}}
+{"item": "F133", "param": "page_size", "type": "integer", "description": "Optional page size for paginated responses (default: 20, max: 200).", "proposed": {"default": 20}}
+{"item": "F134", "param": "limit", "type": "number", "description": "Max results (default 100)", "proposed": {"default": 100}}
+{"item": "F135", "param": "limit", "type": "number", "description": "Max discovery candidates (default 6, max 10).", "proposed": {"maximum": 10}}
+{"item": "F136", "param": "graceful", "type": "boolean", "description": "Graceful shutdown (default: true)", "proposed": {"default": true}}
+{"item": "F137", "param": "verbose", "type": "boolean", "description": "Return full uncompacted response. Default false returns a compact, agent-friendly summary.", "proposed": {"default": false}}
+{"item": "F138", "param": "configPath", "type": "string", "description": "Config file path (default: \"contextlint.config.json\")", "proposed": {"default": "contextlint.config.json"}}
+{"item": "F139", "param": "startTime", "type": "string", "description": "查询开始时间，格式：`YYYY-MM-DD HH:mm:ss`，如 `2024-01-01 00:00:00`", "proposed": {"pattern": "^\\d{4}\\-\\d{2}\\-\\d{2}\\ \\d{2}:\\d{2}:\\d{2}$"}}
+{"item": "F140", "param": "chunkSize", "type": "number", "description": "Blocks per chunk (default 10, matches Alchemy free-tier).", "proposed": {"default": 10}}
+{"item": "F141", "param": "page_size", "type": "integer", "description": "Optional page size for paginated responses (default: 20, max: 200).", "proposed": {"default": 20}}
+{"item": "F142", "param": "dblClick", "type": "boolean", "description": "Set to true for double clicks. Default is false.", "proposed": {"default": false}}
+{"item": "F143", "param": "email", "type": "string", "description": "Email address", "proposed": {"format": "email"}}
+{"item": "F144", "param": "startDate", "type": "string", "description": "Start date (YYYY-MM-DD) — required when timeframe is \"custom\"", "proposed": {"format": "date"}}
+{"item": "F145", "param": "date_to", "type": "string", "description": "ending date of the time range\n            if you don’t specify this field, the today’s date will be used by default\n            date format: \"yyyy-mm-dd\"\n            example:\n            \"2019-01-15\"", "proposed": {"format": "date"}}
+{"item": "F146", "param": "explain", "type": "boolean", "description": "If true, include expanded explainability details in the response. Default: true.", "proposed": {"default": true}}
+{"item": "F147", "param": "person_a_datetime", "type": "string", "description": "Person A birth datetime (ISO 8601).", "proposed": {"format": "date-time"}}
+{"item": "F148", "param": "exclude_generated", "type": "boolean", "description": "Exclude build output and minified files: dist/**, **/*.min.js, **/*.map, etc. (default: false) Required for 'diffs' action(s).", "proposed": {"default": false}}
+{"item": "F149", "param": "usePrevSpend", "type": "boolean", "description": "Use the last period's spend as the target amount for recurring budgets. Defaults to false.", "proposed": {"default": false}}
+{"item": "F150", "param": "maxEntries", "type": "number", "description": "Maximum entries to include (default: 10)", "proposed": {"default": 10}}
+{"item": "F151", "param": "limit", "type": "number", "description": "Max results (default: 20, max: 50)", "proposed": {"default": 20, "maximum": 50}}
+{"item": "F152", "param": "visual_config.size", "type": "number", "description": "Canvas size in pixels, 200–4000. Default: 800.", "proposed": {"default": 800}}
+{"item": "F153", "param": "writeReport", "type": "boolean", "description": "Write .mandu/agent-repair.json. Defaults to false.", "proposed": {"default": false}}
+{"item": "F154", "param": "minConfidence", "type": "number", "description": "Minimum confidence threshold (0-1)", "proposed": {"minimum": 0, "maximum": 1}}
+{"item": "F155", "param": "strip_thinking", "type": "boolean", "description": "If true, removes <think>...</think> tags and their content from the response to save context tokens. Default is false.", "proposed": {"default": false}}
+{"item": "F156", "param": "maxSuggestions", "type": "number", "description": "[add|replace] Maximum number of suggested wikilinks (1-10, default: 5)", "proposed": {"default": 5}}
+{"item": "F157", "param": "variants[].schedule_at", "type": "string", "description": "ISO-8601 datetime with timezone offset for future publishing, e.g. '2026-05-21T09:00:00+01:00'. Omit for immediate publishing.", "proposed": {"format": "date-time"}}
+{"item": "F158", "param": "max_depth", "type": "number", "description": "Max recursion depth when recursive=true (default: 2, max: 5)", "proposed": {"default": 2, "maximum": 5}}
+{"item": "F159", "param": "start_date", "type": "string", "description": "Start date (YYYY-MM-DD)", "proposed": {"format": "date"}}
+{"item": "F160", "param": "push_only", "type": "boolean", "description": "Only push to GitHub (skip pull to Core). Default: false (full sync).", "proposed": {"default": false}}
+{"item": "F161", "param": "includeProperties", "type": "boolean", "description": "Include detailed properties for each instance (default: true)", "proposed": {"default": true}}
+{"item": "F162", "param": "endDate", "type": "string", "description": "ISO 8601 end date (defaults to now)", "proposed": {"format": "date"}}
+{"item": "F163", "param": "derive", "type": "boolean", "description": "Derive a new RVF child container for the replay run (default true)", "proposed": {"default": true}}
+{"item": "F164", "param": "query", "type": "string", "description": "Search query (max 400 chars, 50 words)", "proposed": {"maxLength": 400}}
+{"item": "F165", "param": "top_k", "type": "number", "description": "Number of failure predictions to return (default: 5)", "proposed": {"default": 5}}
+{"item": "F166", "param": "workDayStart", "type": "number", "description": "Work day start hour (0-23) (optional, defaults to 9)", "proposed": {"default": 9, "minimum": 0, "maximum": 23}}
+{"item": "F167", "param": "singleEvents", "type": "boolean", "description": "Expand recurring events into instances (default: true)", "proposed": {"default": true}}
+{"item": "F168", "param": "summary", "type": "boolean", "description": "Compact: status/gas/logs/assetChanges/balanceChanges only, drops trace[] and stateChanges[]. Revert fields always included on failure. Default false.", "proposed": {"default": false}}
+{"item": "F169", "param": "upsert", "type": "boolean", "description": "If true, update existing key instead of failing (default: false)", "proposed": {"default": false}}
+{"item": "F170", "param": "page_size", "type": "integer", "description": "Number of results per page. Max 50.", "proposed": {"maximum": 50}}
+{"item": "F171", "param": "useSemanticRouter", "type": "boolean", "description": "Use semantic similarity routing (default: true)", "proposed": {"default": true}}
+{"item": "F172", "param": "offset", "type": "integer", "description": "Pagination offset for stepping through ranked search results. Defaults to 0.", "proposed": {"default": 0}}
+{"item": "F173", "param": "modified_before", "type": "string", "description": "[query] Only notes modified before this date (YYYY-MM-DD)", "proposed": {"format": "date"}}
+{"item": "F174", "param": "use_llm", "type": "boolean", "description": "If true, also uses local LLM for higher-quality extraction. Default: false.", "proposed": {"default": false}}
+{"item": "F175", "param": "quality", "type": "number", "description": "Quality score (0-1)", "proposed": {"minimum": 0, "maximum": 1}}
+{"item": "F176", "param": "enrich", "type": "boolean", "description": "Set to true when user asks for: CSS/Sass/Tailwind exports, code examples, design tokens, usage information, dependencies, or any export format. Adds resolved values, dependency graphs, and usage analysis. Default: false", "proposed": {"default": false}}
+{"item": "F177", "param": "includeDefinitions", "type": "boolean", "description": "Include full procedure definitions in results (default: false)", "proposed": {"default": false}}
+{"item": "F178", "param": "min_age_days", "type": "number", "description": "Only include lessons older than N days (default: 0 = all)", "proposed": {"default": 0}}
+{"item": "F179", "param": "startDate", "type": "string", "description": "Start date in MM/DD/YYYY format", "proposed": {"pattern": "^\\d{2}/\\d{2}/\\d{4}$"}}
+{"item": "F180", "param": "tier", "type": "string", "description": "Clearing-class compatibility value. Default `platinum` maps to M3 Clearing Prime. Lockup schedule: M0 $0, M1 $500K, M2 $2M, M3 $10M (30-day lockup). The full ladder under all 4 classes is returned in `tier_ladder_im_usd` for backward-compatible clients.", "proposed": {"default": "platinum"}}
+{"item": "F181", "param": "weight", "type": "number", "description": "Animation weight (0-1) for blending. Used by: play. Default: 1.", "proposed": {"default": 1, "minimum": 0, "maximum": 1}}
+{"item": "F182", "param": "gtmKey", "type": "string", "description": "Google Tag Manager key for analytics tracking - format: GTM-XXXXXX (max 25 characters)", "proposed": {"maxLength": 25}}
+{"item": "F183", "param": "permanent", "type": "boolean", "description": "Firefox-specific: Install permanently (requires signed extension). Default: false (temporary install)", "proposed": {"default": false}}
+{"item": "F184", "param": "modified_after", "type": "string", "description": "Only notes modified after this date (YYYY-MM-DD)", "proposed": {"format": "date"}}
+{"item": "F185", "param": "token_budget", "type": "number", "description": "Max tokens to return (default: 3000)", "proposed": {"default": 3000}}
+{"item": "F186", "param": "include_metadata", "type": "boolean", "description": "Include metadata in results (default: true)", "proposed": {"default": true}}
+{"item": "F187", "param": "min_agreement", "type": "number", "description": "Minimum agreement ratio for suggested updates (default: 0.6).", "proposed": {"default": 0.6}}
+{"item": "F188", "param": "radius", "type": "number", "description": "Search radius in meters (default: 5000)", "proposed": {"default": 5000}}
+{"item": "F189", "param": "year", "type": "integer", "description": "Gregorian year (1–9999). e.g. 2025.", "proposed": {"minimum": 1, "maximum": 9999}}
+{"item": "F190", "param": "weekly_hours.sunday.start", "type": "string", "description": "HH:MM 24-hour", "proposed": {"pattern": "^\\d{2}:\\d{2}$"}}
+{"item": "F191", "param": "width", "type": "number", "description": "Viewport width in pixels (max 1072)", "proposed": {"maximum": 1072}}
+{"item": "F192", "param": "since", "type": "string", "description": "ISO 8601 timestamp lower bound", "proposed": {"format": "date-time"}}
+{"item": "F193", "param": "includeProperties", "type": "boolean", "description": "Include all properties in export. Used by: export. Default: false.", "proposed": {"default": false}}
+{"item": "F194", "param": "page_size", "type": "number", "description": "Monitors per page (max: 1000)", "proposed": {"maximum": 1000}}
+{"item": "F195", "param": "activation.iterations", "type": "integer", "description": "Number of propagation loops (default: 3).", "proposed": {"default": 3}}
+{"item": "F196", "param": "namespace", "type": "string", "description": "Target namespace (default: \"claude-memories\")", "proposed": {"default": "claude-memories"}}
+{"item": "F197", "param": "expire", "type": "number", "description": "Emergency only: expiry in seconds (max 10800)", "proposed": {"maximum": 10800}}
+{"item": "F198", "param": "value", "type": "number", "description": "Optional deal value in workspace's default currency. Defaults to 0.", "proposed": {"default": 0}}
+{"item": "F199", "param": "targetUtilization", "type": "number", "description": "Target utilization (0-1)", "proposed": {"minimum": 0, "maximum": 1}}

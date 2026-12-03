@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "first_note_frequency": {
+    "type": "integer",
+    "description": "The frequency of the first note in Hz."
+   },
+   "second_note_frequency": {
+    "type": "integer",
+    "description": "The frequency of the second note in Hz."
+   },
+   "tempo": {
+    "type": "integer",
+    "description": "The tempo of the music in beats per minute. Defaults to 120 beats per minute.",
+    "default": 120
+   }
+  },
+  "required": [
+   "first_note_frequency",
+   "second_note_frequency"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000644
+}

@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "hostId": {
+    "type": "string",
+    "description": "The unique identifier of the host where the agent is running."
+   }
+  },
+  "required": [
+   "hostId"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00049
+}

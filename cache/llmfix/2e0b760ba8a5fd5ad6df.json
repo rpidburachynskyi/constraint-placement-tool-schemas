@@ -1,0 +1,54 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "from_city",
+   "to_city",
+   "departure_date",
+   "departure_time"
+  ],
+  "properties": {
+   "from_city": {
+    "type": "string",
+    "description": "The city where the journey will start, in the format of 'City, State', such as 'Berkeley, CA' and 'New York, NY'.",
+    "pattern": "^[A-Za-z .'\\-]+, [A-Za-z]{2}$"
+   },
+   "to_city": {
+    "type": "string",
+    "description": "The destination city for the trip, in the format of 'City, State', such as 'Los Angeles, CA' and 'Chicago, IL'.",
+    "pattern": "^[A-Za-z .'\\-]+, [A-Za-z]{2}$"
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The date of departure, in the format of 'YYYY-MM-DD', such as '2023-04-15'.",
+    "format": "date",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   },
+   "departure_time": {
+    "type": "string",
+    "description": "The time of departure in 24-hour format, such as '14:00' for 2 PM.",
+    "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "num_passengers": {
+    "type": "integer",
+    "description": "The number of passengers for whom the tickets are to be purchased.",
+    "enum": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "default": 1
+   },
+   "additional_luggage": {
+    "type": "boolean",
+    "description": "Indicator of whether additional luggage will be carried on the bus.",
+    "default": false
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00177025
+}

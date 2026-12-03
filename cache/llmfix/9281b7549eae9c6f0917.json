@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "actor_name": {
+    "type": "string",
+    "description": "The name of the actor."
+   },
+   "year": {
+    "type": "integer",
+    "description": "The specific year to search in."
+   },
+   "category": {
+    "type": "string",
+    "description": "The category of the film (e.g. Drama, Comedy, etc). This parameter is optional. Default is 'all'.",
+    "default": "all"
+   }
+  },
+  "required": [
+   "actor_name",
+   "year"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00063525
+}

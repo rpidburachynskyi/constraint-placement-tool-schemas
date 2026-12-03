@@ -1,0 +1,73 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "timespan"
+  ],
+  "properties": {
+   "perPage": {
+    "type": "integer",
+    "description": "The number of entries per page returned. Must be within the range of 3 to 100.",
+    "default": 10,
+    "minimum": 3,
+    "maximum": 100
+   },
+   "startingAfter": {
+    "type": "string",
+    "description": "A server-side token that represents the start of the page, such as a timestamp in the format 'YYYY-MM-DDTHH:MM:SSZ'. This should not be manually set by the client.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   },
+   "endingBefore": {
+    "type": "string",
+    "description": "A server-side token that represents the end of the page, such as a timestamp in the format 'YYYY-MM-DDTHH:MM:SSZ'. This should not be manually set by the client.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   },
+   "networkId": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "The network IDs to filter the returned data. If omitted, data from all networks will be included.",
+    "default": []
+   },
+   "serials": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Sensor serial numbers to filter the readings by. If omitted, readings from all sensors will be included.",
+    "default": []
+   },
+   "metrics": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Types of sensor readings to retrieve, such as 'temperature', 'humidity', 'co2'. If omitted, all available types will be retrieved.",
+    "default": []
+   },
+   "timespan": {
+    "type": "integer",
+    "description": "The duration for which sensor data will be fetched, specified in seconds. Maximum value corresponds to 730 days and 12 hours.",
+    "maximum": 63115200
+   },
+   "t0": {
+    "type": "string",
+    "description": "The start of the timespan for the data, in the format 'YYYY-MM-DDTHH:MM:SSZ'. Maximum lookback is 365 days and 6 hours from today.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   },
+   "t1": {
+    "type": "string",
+    "description": "The end of the timespan for the data, in the format 'YYYY-MM-DDTHH:MM:SSZ'. 't1' can be at most 7 days after 't0'.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00264025
+}

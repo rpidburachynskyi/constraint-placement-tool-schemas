@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "saveMapPackages": {
+    "type": "boolean",
+    "description": "save_all_dirty: include map packages (default true)",
+    "default": true
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0003935
+}

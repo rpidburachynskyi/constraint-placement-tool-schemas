@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "type": {
+    "type": "string",
+    "enum": [
+     "plus",
+     "comfort",
+     "black"
+    ],
+    "description": "The type of Uber ride the user is ordering."
+   }
+  },
+  "required": [
+   "type"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00040175
+}

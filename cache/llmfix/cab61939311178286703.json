@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "city"
+  ],
+  "properties": {
+   "city": {
+    "type": "string",
+    "description": "The name of the city for which to retrieve weather data, in the format of 'City, State' or 'City, Country' if the city does not locate in the United States. Examples: 'San Francisco, CA' or 'Paris, FR'.",
+    "pattern": "^.+,\\s*[A-Za-z]{2}$"
+   },
+   "date": {
+    "type": "string",
+    "description": "The specific date for the weather query, in the format 'YYYY-MM-DD'. If omitted, defaults to the current date.",
+    "default": "2019-03-01",
+    "format": "date"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00090175
+}

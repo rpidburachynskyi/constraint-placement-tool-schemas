@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "num1": {
+    "type": "integer",
+    "description": "First number to calculate lcm for."
+   },
+   "num2": {
+    "type": "integer",
+    "description": "Second number to calculate lcm for."
+   },
+   "method": {
+    "type": "string",
+    "description": "The specific method to use in the calculation. Supported values: 'standard', 'reduced'",
+    "default": "standard",
+    "enum": [
+     "standard",
+     "reduced"
+    ]
+   }
+  },
+  "required": [
+   "num1",
+   "num2"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0005725
+}

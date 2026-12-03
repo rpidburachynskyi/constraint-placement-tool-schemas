@@ -1,0 +1,94 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "perPage",
+   "timespan"
+  ],
+  "properties": {
+   "perPage": {
+    "type": "integer",
+    "description": "The number of entries per page returned. Must be a minimum of 3 and a maximum of 100.",
+    "minimum": 3,
+    "maximum": 100
+   },
+   "startingAfter": {
+    "type": "string",
+    "description": "A server-defined token indicating the start of the page, often a timestamp or ID. Not to be manually set by clients; use HTTP Link header instead.",
+    "default": null
+   },
+   "endingBefore": {
+    "type": "string",
+    "description": "A server-defined token indicating the end of the page, often a timestamp or ID. Not to be manually set by clients; use HTTP Link header instead.",
+    "default": null
+   },
+   "networkIds": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Filters the returned data by network IDs.",
+    "default": []
+   },
+   "serials": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Filters readings by sensor serial numbers.",
+    "default": []
+   },
+   "metrics": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Specifies the types of sensor readings to retrieve. Defaults to all types if not provided.",
+    "default": []
+   },
+   "timespan": {
+    "type": "integer",
+    "description": "The duration for which data will be retrieved, in seconds. Must not exceed 730 days and 12 hours.",
+    "maximum": 63115200
+   },
+   "t0": {
+    "type": "string",
+    "description": "The start time for the data timespan, formatted as an ISO 8601 timestamp (e.g., '2023-04-05T14:48:00Z'). Maximum lookback is 730 days and 12 hours. If not provided, defaults to the current time.",
+    "default": null,
+    "format": "date-time"
+   },
+   "t1": {
+    "type": "string",
+    "description": "The end time for the data timespan, formatted as an ISO 8601 timestamp (e.g., '2023-04-12T14:48:00Z'). Must be within 730 days and 12 hours after 't0'.",
+    "default": null,
+    "format": "date-time"
+   },
+   "interval": {
+    "type": "integer",
+    "description": "The time interval, in seconds, for the returned data. Valid values are 15, 120, 300, 900, 3600, 14400, 86400, or 604800. Calculated if 't0' and 't1' are provided.",
+    "enum": [
+     15,
+     120,
+     300,
+     900,
+     3600,
+     14400,
+     86400,
+     604800
+    ],
+    "default": 86400
+   },
+   "models": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Filters readings by one or more sensor models.",
+    "default": []
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00301075
+}

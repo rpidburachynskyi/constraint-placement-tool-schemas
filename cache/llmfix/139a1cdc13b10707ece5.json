@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "capture_percentage",
+   "confidence_window_size"
+  ],
+  "properties": {
+   "capture_percentage": {
+    "type": "integer",
+    "description": "Filters beats by excluding those below a specified confidence percentile. Values range from 0 to 100 (inclusive).",
+    "minimum": 0,
+    "maximum": 100
+   },
+   "confidence_window_size": {
+    "type": "number",
+    "description": "Selects the highest confidence beat within a given time window in seconds (e.g., 0.5), to ensure distinct beats are chosen in that period."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0007895
+}

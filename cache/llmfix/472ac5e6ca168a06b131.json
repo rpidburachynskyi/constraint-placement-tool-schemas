@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "num1": {
+    "type": "integer",
+    "description": "First number to calculate gcd for."
+   },
+   "num2": {
+    "type": "integer",
+    "description": "Second number to calculate gcd for."
+   },
+   "algorithm": {
+    "type": "string",
+    "description": "The specific algorithm to use in the calculation. Supported values: 'euclidean', 'binary'. Default 'euclidean'",
+    "enum": [
+     "euclidean",
+     "binary"
+    ],
+    "default": "euclidean"
+   }
+  },
+  "required": [
+   "num1",
+   "num2"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0006515
+}

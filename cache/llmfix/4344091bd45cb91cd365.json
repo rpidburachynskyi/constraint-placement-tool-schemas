@@ -1,0 +1,38 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "rank": {
+    "type": "string",
+    "description": "Rank of the card (e.g. Ace, Two, King)."
+   },
+   "suit": {
+    "type": "string",
+    "description": "Suit of the card (e.g. Hearts, Spades, Diamonds, Clubs)."
+   },
+   "deck": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "rank": {
+       "type": "string"
+      },
+      "suit": {
+       "type": "string"
+      }
+     }
+    },
+    "description": "Deck of cards. If not provided, the deck will be default to an empty array",
+    "default": []
+   }
+  },
+  "required": [
+   "rank",
+   "suit"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00077875
+}

@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "ingredients": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "A list of ingredients you want to use in the recipe."
+   },
+   "calories": {
+    "type": "integer",
+    "description": "The maximum number of calories for the recipe."
+   },
+   "meal": {
+    "type": "string",
+    "description": "Type of the meal for the recipe, it's optional and could be breakfast, lunch or dinner. Default 'lunch'",
+    "enum": [
+     "breakfast",
+     "lunch",
+     "dinner"
+    ],
+    "default": "lunch"
+   }
+  },
+  "required": [
+   "ingredients",
+   "calories"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00077425
+}

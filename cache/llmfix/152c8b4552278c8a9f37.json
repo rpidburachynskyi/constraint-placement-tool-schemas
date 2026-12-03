@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "breadth": {
+    "type": "integer",
+    "description": "The breadth of the rectangle."
+   }
+  },
+  "required": [
+   "breadth"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0003585
+}

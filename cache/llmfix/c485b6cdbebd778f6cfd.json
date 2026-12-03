@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "operating_hours": {
+    "type": "integer",
+    "description": "Preferred latest closing time of the restaurant. E.g. if 11 is given, then restaurants that close at or after 11 PM will be considered. This is in 24 hour format. Default is 24",
+    "minimum": 0,
+    "maximum": 24,
+    "default": 24
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00064175
+}

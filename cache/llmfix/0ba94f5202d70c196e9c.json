@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "x": {
+    "type": "number",
+    "description": "X coordinate for click/scroll/drag/swipe"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000331
+}

@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "region": {
+    "type": "string",
+    "description": "The valid Azure region where the resources will be deployed. E.g. 'eastus2', 'westus', 'westeurope', etc."
+   }
+  },
+  "required": [
+   "region"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000496
+}

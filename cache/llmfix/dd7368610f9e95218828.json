@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "event": {
+    "type": "string",
+    "description": "The historical event."
+   },
+   "country": {
+    "type": "string",
+    "description": "The country the president leads (optional parameter, defaults to 'USA' if not specified).",
+    "default": "USA"
+   }
+  },
+  "required": [
+   "event"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000457
+}

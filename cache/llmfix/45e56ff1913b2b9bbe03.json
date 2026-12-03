@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "key": {
+    "type": "string",
+    "description": "The root of the scale, e.g., 'C', 'F#', 'Ab'."
+   },
+   "scale_type": {
+    "type": "string",
+    "enum": [
+     "major",
+     "minor"
+    ],
+    "description": "Type of the scale, either 'major' or 'minor'. Default is 'major'.",
+    "default": "major"
+   }
+  },
+  "required": [
+   "key"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000551
+}

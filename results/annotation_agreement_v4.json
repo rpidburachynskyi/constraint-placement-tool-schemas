@@ -1,0 +1,543 @@
+{
+ "packet_precision_v4.jsonl": {
+  "items": 200,
+  "complete": 200,
+  "majority_correct": 196,
+  "precision_majority": 0.98,
+  "wilson95": [
+   0.9497129130941735,
+   0.9921955735836505
+  ],
+  "unanimous_items": 200,
+  "fleiss_kappa": 1.0,
+  "disagreements": {},
+  "majority_incorrect": {
+   "P011": [
+    "The timestamp format is only an example ('such as') of an opaque server token.",
+    "Timestamp format is given as an example ('such as') of an opaque server token.",
+    "The timestamp format comes after 'such as', so it is an example, not a constraint."
+   ],
+   "P131": [
+    "'query' and 'topic' are parameter names in a cross-parameter rule, not allowed values of topic (a free topic id).",
+    "'query'/'topic' are names of other parameters, not allowed values of topic",
+    "The topic value is a free topic id. 'query' and 'topic' are names of parameters, not allowed values."
+   ],
+   "P147": [
+    "'One of' gives a closed enum and that part is correct, but no default is stated; ', ' is garbage.",
+    "Enum list is stated exhaustively ('One of'), but no default value is given; ', ' is garbage.",
+    "The enum list is stated and closed, but the description gives no default, and ', ' is a garbage value."
+   ],
+   "P197": [
+    "'location' and 'bbox' are parameter names in an either/or requirement, not allowed values of bbox.",
+    "'location'/'bbox' names the parameters, one of which must be supplied; they are not allowed values for bbox.",
+    "'location' and 'bbox' are parameter names in an either-or requirement, not allowed values of bbox."
+   ]
+  },
+  "bfcl": {
+   "k": 99,
+   "n": 100,
+   "wilson95": [
+    0.9455138038212946,
+    0.9982325679358593
+   ]
+  },
+  "automatelab": {
+   "k": 97,
+   "n": 100,
+   "wilson95": [
+    0.9154806357094724,
+    0.9897454759759611
+   ]
+  }
+ },
+ "packet_recall_v4.jsonl": {
+  "items": 240,
+  "fleiss_kappa_any_constraint": 0.9326145552560644,
+  "recall_estimate": {
+   "bfcl": {
+    "S2_missed": 8,
+    "S2_n": 60,
+    "S3_missed": 1,
+    "S3_n": 60,
+    "tp_est": 1010.79,
+    "fn_est": 213.08333333333331,
+    "recall_est": 0.8258942918929519,
+    "missed_types": {
+     "enum": 1,
+     "default": 4,
+     "format": 3,
+     "range": 1
+    }
+   },
+   "automatelab": {
+    "S2_missed": 15,
+    "S2_n": 60,
+    "S3_missed": 3,
+    "S3_n": 60,
+    "tp_est": 2786.81,
+    "fn_est": 2308.55,
+    "recall_est": 0.5469309332412233,
+    "missed_types": {
+     "default": 7,
+     "format": 5,
+     "required": 1,
+     "enum": 2,
+     "range": 3
+    }
+   }
+  },
+  "missed_items": {
+   "R003": {
+    "gold_types": [
+     "enum"
+    ],
+    "votes": {
+     "enum": 3
+    },
+    "description": "The card suit. Valid values include: 'spades', 'clubs', 'hearts', 'diamonds'.",
+    "constraints_A": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "spades",
+       "clubs",
+       "hearts",
+       "diamonds"
+      ]
+     }
+    ]
+   },
+   "R009": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The region e.g. United States, United Kingdom, Japan. Default United States",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   "R030": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The year the sculpture was created. This is optional and is not required for all sculptures. Default is the 2024.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2024
+     }
+    ]
+   },
+   "R037": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Start date of the date range in YYYY-MM-DD format. Default is null, representing no specific start date.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   "R040": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Duration for which the information is fetched in seconds. Do not specify if t0 and t1 are set. Maximum is 31536000 seconds (365 days).",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 31536000
+     }
+    ]
+   },
+   "R042": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 2
+    },
+    "description": "The email address to carbon copy. Default is empty if not specified.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ]
+   },
+   "R043": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The region e.g. United States, United Kingdom, Japan. Default United States",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "United States"
+     }
+    ]
+   },
+   "R054": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The desired lightness level of the resulting color in percentage. The default level is set to 50.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 50
+     }
+    ]
+   },
+   "R105": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The unique identifier (UUID) of the component involved in the violation.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   "R121": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Schema name (default: dbo)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   "R127": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Network name or chain ID (default: ethereum)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   "R133": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "End date in RFC3339 format.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R137": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The sender's primary email address. Optional but strongly recommended — pass it whenever the user has given it; it's used for display + as a default identifier when connecting a mailbox.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     }
+    ]
+   },
+   "R142": {
+    "gold_types": [
+     "required"
+    ],
+    "votes": {
+     "required": 3
+    },
+    "description": "full name of the location\nrequired field\nonly in format \"Country\" (not \"City\" or \"Region\")\nexample:\n'United Kingdom', 'United States', 'Canada'",
+    "constraints_A": [
+     {
+      "type": "required",
+      "keyword": "required",
+      "value": true
+     }
+    ]
+   },
+   "R144": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "offset in the array of returned results\noptional field\ndefault value: 0\nif you specify the 10 value, the first ten backlinks in the results array will be omitted and the data will be provided for the successive backlinks",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R146": {
+    "gold_types": [
+     "enum"
+    ],
+    "votes": {
+     "enum": 3
+    },
+    "description": "Sets the age group of the user. Allowed values: null, Minor, NotAdult, and Adult. For more information, see legal age group property definitions. Requires $select to retrieve. Supports $filter (eq, ne, not, and in).",
+    "constraints_A": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       null,
+       "Minor",
+       "NotAdult",
+       "Adult"
+      ]
+     }
+    ]
+   },
+   "R147": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Schema name (default: dbo)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   "R149": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Comma-separated relation types to include (default: 'identity').",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "identity"
+      ]
+     }
+    ]
+   },
+   "R151": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "The name of the department in which the user works. Maximum length is 64 characters. Requires $select to retrieve. Supports $filter (eq, ne, not , ge, le, in, and eq on null values).",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 64
+     }
+    ]
+   },
+   "R153": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Optional. Start of the time interval (inclusive) during which the time series data was collected.\n              Must be in RFC 3339 format.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R166": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Chart A alternative: ISO 8601 datetime. Extracts year/month/day/hour automatically.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R169": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Start date in RFC3339 format.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R170": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "offset in the results array of returned pages\noptional field\ndefault value: 0\nif you specify the 10 value, the first ten pages in the results array will be omitted and the data will be provided for the successive pages",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R177": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Source file paths the refactor touches. Min 1, max 20 — same envelope as multi_file_refactor_propose.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 20
+     }
+    ]
+   },
+   "R204": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "最大结果数（默认 10）",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   "R205": {
+    "gold_types": [
+     "enum"
+    ],
+    "votes": {
+     "enum": 3
+    },
+    "description": "Language of the code. Only 'javascript' is supported.",
+    "constraints_A": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "javascript"
+      ]
+     }
+    ]
+   },
+   "R230": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Variable names (Python identifiers, ≤80 chars) to JSON-extract from globals after run. Each becomes a workspace_state key `var.<name>`. Optional.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ]
+   }
+  }
+ }
+}

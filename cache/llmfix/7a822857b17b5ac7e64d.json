@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "id"
+  ],
+  "properties": {
+   "id": {
+    "type": "string",
+    "description": "The unique identifier of the mobile app alert configuration to be restored."
+   },
+   "created": {
+    "type": "string",
+    "description": "The creation timestamp of the alert configuration in the format 'YYYY-MM-DDTHH:MM:SSZ'.",
+    "default": "null",
+    "format": "date-time",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000926
+}

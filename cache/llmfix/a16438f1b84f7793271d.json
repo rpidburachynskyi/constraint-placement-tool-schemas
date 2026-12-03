@@ -1,0 +1,41 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "where_to"
+  ],
+  "properties": {
+   "where_to": {
+    "type": "string",
+    "description": "The location of the desired house, specified in the format 'City, State', such as 'Austin, TX' or 'San Francisco, CA'.",
+    "pattern": "^[^,]+,\\s*[A-Za-z]{2}$"
+   },
+   "has_laundry_service": {
+    "type": "string",
+    "description": "Indicates whether the house should have a laundry service available.",
+    "enum": [
+     "True",
+     "False",
+     "dontcare"
+    ],
+    "default": "dontcare"
+   },
+   "number_of_adults": {
+    "type": "integer",
+    "description": "The number of adults for the reservation. Should be a positive integer.",
+    "default": 1,
+    "minimum": 1
+   },
+   "rating": {
+    "type": "number",
+    "description": "The minimum review rating of the house, on a scale from 1.0 (lowest) to 5.0 (highest).",
+    "default": 3.0,
+    "minimum": 1.0,
+    "maximum": 5.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001129
+}

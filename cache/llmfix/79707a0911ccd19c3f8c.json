@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "snp_id": {
+    "type": "string",
+    "description": "The ID of the Single Nucleotide Polymorphism (SNP) mutation."
+   },
+   "species": {
+    "type": "string",
+    "description": "Species in which the SNP occurs, default is 'Homo sapiens' (Humans).",
+    "default": "Homo sapiens"
+   }
+  },
+  "required": [
+   "snp_id"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00049325
+}

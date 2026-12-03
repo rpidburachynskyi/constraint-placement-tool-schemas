@@ -1,0 +1,2459 @@
+{
+ "extractor": "all fixes up to this commit; sample drawn after the fixes (seed 2028, excludes dev and test items)",
+ "labelled_by": "Claude, 05.11.2026; to be spot-checked by Rostyk",
+ "rule": "correct = every added keyword is stated in the description as an unconditional constraint with the same value",
+ "bfcl": {
+  "k": 100,
+  "n": 100,
+  "wilson95": [
+   0.9630065017930143,
+   1.0
+  ]
+ },
+ "automatelab": {
+  "k": 98,
+  "n": 100,
+  "wilson95": [
+   0.929988209271456,
+   0.9944980324498376
+  ]
+ },
+ "labels": [
+  {
+   "i": 0,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_144-56-0:get_sensor_alerts",
+   "param": "t0",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_70:european_history.get_culture",
+   "param": "aspect",
+   "keywords": {
+    "default": "any"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_69:ecology.get_turtle_population",
+   "param": "species",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_171-71-0:get_adriel_detail_experience_and_education",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_148-58-2:get_sensor_alerts",
+   "param": "t1",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_10:train_ticket.buy",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_47:cosine_similarity.calculate",
+   "param": "rounding",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_parallel_multiple_13-11-0:math_gcd",
+   "param": "b",
+   "keywords": {
+    "minimum": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_17:get_prime_factors",
+   "param": "formatted",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_87:games.reviews.find",
+   "param": "region",
+   "keywords": {
+    "default": "global"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_196:recipe_info.get_calories",
+   "param": "optional_meal_time",
+   "keywords": {
+    "default": "Dinner"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_985-216-0:stars_list",
+   "param": "limit",
+   "keywords": {
+    "minimum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_935-192-0:set_countdown",
+   "param": "duration",
+   "keywords": {
+    "pattern": "^\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_144-56-0:get_sensor_alerts",
+   "param": "t1",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_555-154-1:RentalCars_3_GetCarsAvailable",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_0:calculate_triangle_area",
+   "param": "unit",
+   "keywords": {
+    "default": "units"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_786-174-0:Homes_2_ScheduleVisit",
+   "param": "visit_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_554-154-0:Events_3_BuyEventTickets",
+   "param": "date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_parallel_multiple_18-16-0:Events_3_BuyEventTickets",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_713-165-0:Hotels_2_BookHouse",
+   "param": "check_out_date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_144:market_performance.get_data",
+   "param": "detailed",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_947-197-0:play_song",
+   "param": "volume",
+   "keywords": {
+    "minimum": 0,
+    "maximum": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_134:calculate_compound_interest",
+   "param": "compounds_per_year",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_32:calculate_final_speed",
+   "param": "gravity",
+   "keywords": {
+    "default": 9.8
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_2:math.hypot",
+   "param": "z",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_172:calculate_emissions",
+   "param": "efficiency_reduction",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_452-145-3:Flights_4_SearchRoundtripFlights",
+   "param": "return_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_825-178-0:Weather_1_GetWeather",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_339:poker_probability.full_house",
+   "param": "hand_size",
+   "keywords": {
+    "default": 5
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_131:plot_sine_wave",
+   "param": "amplitude",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_189:calculate_emission_savings",
+   "param": "region",
+   "keywords": {
+    "default": "USA"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_265-127-0:RentalCars_3_ReserveCar",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_486-147-1:Trains_1_GetTrainTickets",
+   "param": "date_of_journey",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_985-216-0:stars_list",
+   "param": "count",
+   "keywords": {
+    "minimum": 1,
+    "maximum": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_449-145-0:Flights_4_SearchOnewayFlight",
+   "param": "departure_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_234:history_eu.fetch_events",
+   "param": "category",
+   "keywords": {
+    "default": "Culture"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_449-145-0:Hotels_2_BookHouse",
+   "param": "check_out_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_51:dice_roll_probability",
+   "param": "n_rolls",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_265-127-0:Flights_4_SearchRoundtripFlights",
+   "param": "return_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_180-76-0:generate_report",
+   "param": "end_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_5-3-0:generate_password",
+   "param": "length",
+   "keywords": {
+    "minimum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_192:calc_absolute_pressure",
+   "param": "atm_pressure",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_50-20-0:get_movies",
+   "param": "movie_date",
+   "keywords": {
+    "pattern": "^\\d{2}\\-\\d{2}\\-\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_767-171-0:Restaurants_2_ReserveRestaurant",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_parallel_multiple_18-16-0:Hotels_2_BookHouse",
+   "param": "check_out_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_725-166-0:Services_1_BookAppointment",
+   "param": "appointment_time",
+   "keywords": {
+    "pattern": "^\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_64:rainfall_prediction",
+   "param": "date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_170-70-0:get_adriel_list_projects",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_31:history_fact.fetch",
+   "param": "year",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_85:calculate_lcm",
+   "param": "method",
+   "keywords": {
+    "enum": [
+     "standard",
+     "reduced"
+    ]
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_36:get_shortest_driving_distance",
+   "param": "unit",
+   "keywords": {
+    "default": "km"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_462-145-13:Flights_4_SearchRoundtripFlights",
+   "param": "departure_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_556-154-2:RentalCars_3_GetCarsAvailable",
+   "param": "end_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_455-145-6:Flights_4_SearchRoundtripFlights",
+   "param": "departure_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_121:BoardGameGeek.recommend",
+   "param": "difficulty",
+   "keywords": {
+    "default": "beginner"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_156:music.calculate_note_duration",
+   "param": "tempo",
+   "keywords": {
+    "default": 120
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_138-53-0:stock_price.get",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_467-145-18:Flights_4_SearchRoundtripFlights",
+   "param": "departure_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_79:restaurant_info",
+   "param": "food_type",
+   "keywords": {
+    "default": "any"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_852-180-0:Buses_3_FindBus",
+   "param": "departure_date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_439-143-0:Trains_1_GetTrainTickets",
+   "param": "date_of_journey",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_551-153-0:Services_4_BookAppointment",
+   "param": "appointment_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_632-161-0:Alarm_1_GetAlarms",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_973-213-0:get_service_providers",
+   "param": "end_available_date",
+   "keywords": {
+    "pattern": "^\\d{4}\\-\\d{2}\\-\\d{2}\\ \\d{2}:\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_249:religion.history_info",
+   "param": "include_people",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_154:calculate_future_value",
+   "param": "compounds_per_year",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_960-205-0:web_search",
+   "param": "results_limit",
+   "keywords": {
+    "minimum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_863-182-0:Movies_1_BuyMovieTickets",
+   "param": "show_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_142:weather.humidity_forecast",
+   "param": "min_humidity",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_164:chi_squared_test",
+   "param": "alpha",
+   "keywords": {
+    "default": 0.05
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_207-91-1:contact",
+   "param": "email_address",
+   "keywords": {
+    "format": "email"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_401-139-5:Events_3_FindEvents",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_169-69-0:get_adriel_list_projects",
+   "param": "start_date_from",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_384:hotel_booking.book",
+   "param": "room_type",
+   "keywords": {
+    "enum": [
+     "Standard",
+     "Deluxe",
+     "Suite"
+    ]
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 74,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_560-155-0:Events_3_BuyEventTickets",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 75,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_58:triangle_properties.get",
+   "param": "get_angles",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 76,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_554-154-0:RentalCars_3_GetCarsAvailable",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 77,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_129:lawsuits_search",
+   "param": "case_type",
+   "keywords": {
+    "default": "all"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 78,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_261-125-0:resizeImageAction",
+   "param": "aspect_ratio_width",
+   "keywords": {
+    "minimum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 79,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_291-130-0:Hotels_2_BookHouse",
+   "param": "check_in_date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 80,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_314:sports_celebrity.get_major_achievements",
+   "param": "team",
+   "keywords": {
+    "default": "all"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 81,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_852-180-0:Buses_3_FindBus",
+   "param": "num_passengers",
+   "keywords": {
+    "minimum": 1,
+    "maximum": 5
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 82,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_218-94-0:get_sensor_readings_history",
+   "param": "t0",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 83,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_117:probability_of_event",
+   "param": "format_as_ratio",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 84,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_809-176-0:Alarm_1_AddAlarm",
+   "param": "new_alarm_time",
+   "keywords": {
+    "pattern": "^\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 85,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_176:lawsuit_details.find",
+   "param": "case_type",
+   "keywords": {
+    "default": "all"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 86,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_794-175-0:RentalCars_3_ReserveCar",
+   "param": "end_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 87,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_1026-255-0:api_token_api.APITokenApi.post_api_token",
+   "param": "expiry_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 88,
+   "corpus": "bfcl",
+   "tool": "bfcl:parallel_multiple_114:sculpture.create_custom",
+   "param": "size",
+   "keywords": {
+    "default": 10
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 89,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_908-187-0:RentalCars_3_ReserveCar",
+   "param": "end_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 90,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_8:geometry.area_circle",
+   "param": "units",
+   "keywords": {
+    "default": "meters"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 91,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_1000-231-0:get_maintenance_configs_v2",
+   "param": "limit",
+   "keywords": {
+    "maximum": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 92,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_551-153-0:Services_1_BookAppointment",
+   "param": "appointment_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 93,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_449-145-0:Flights_4_SearchRoundtripFlights",
+   "param": "return_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 94,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_291-130-0:Hotels_2_BookHouse",
+   "param": "check_out_date",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 95,
+   "corpus": "bfcl",
+   "tool": "bfcl:multiple_194:discoverer.get",
+   "param": "year",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 96,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_107:calculate_bmi",
+   "param": "system",
+   "keywords": {
+    "default": "metric"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 97,
+   "corpus": "bfcl",
+   "tool": "bfcl:simple_python_12:geometry.circumference",
+   "param": "units",
+   "keywords": {
+    "default": "cm"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 98,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_400-139-4:Events_3_FindEvents",
+   "param": "date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 99,
+   "corpus": "bfcl",
+   "tool": "bfcl:live_multiple_412-141-1:Movies_1_BuyMovieTickets",
+   "param": "show_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 100,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:explore_transit_timeline",
+   "param": "natal_datetime",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 101,
+   "corpus": "automatelab",
+   "tool": "al:mcp:nookplot_verify_reasoning_submission",
+   "param": "efficiencyScore",
+   "keywords": {
+    "minimum": 0.0,
+    "maximum": 1.0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 102,
+   "corpus": "automatelab",
+   "tool": "al:desktop-touch-mcp:mouse_drag",
+   "param": "homing",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 103,
+   "corpus": "automatelab",
+   "tool": "al:elevenlabs-mcp-server:Get_Voices_V2",
+   "param": "page_size",
+   "keywords": {
+    "default": 10,
+    "maximum": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 104,
+   "corpus": "automatelab",
+   "tool": "al:dataforseo-mcp-server:backlinks_timeseries_new_lost_summary",
+   "param": "date_from",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 105,
+   "corpus": "automatelab",
+   "tool": "al:mcp:ateam_sync_all",
+   "param": "pull_only",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 106,
+   "corpus": "automatelab",
+   "tool": "al:elevenlabs-mcp-server:Retrieve_A_Transcript",
+   "param": "format_type",
+   "keywords": {
+    "enum": [
+     "srt",
+     "webvtt"
+    ]
+   },
+   "required_from_prose": null,
+   "correct": false,
+   "note": "enum ['srt','webvtt'] omits 'json', which the same description allows for full transcripts"
+  },
+  {
+   "i": 107,
+   "corpus": "automatelab",
+   "tool": "al:igniteui-theming:create_component_theme",
+   "param": "variant",
+   "keywords": {
+    "default": "light"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 108,
+   "corpus": "automatelab",
+   "tool": "al:wigolo:crawl",
+   "param": "extract_links",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 109,
+   "corpus": "automatelab",
+   "tool": "al:godot-mcp-server:get_errors",
+   "param": "include_warnings",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 110,
+   "corpus": "automatelab",
+   "tool": "al:claude-flow:ruvllm_microlora_adapt",
+   "param": "quality",
+   "keywords": {
+    "minimum": 0.0,
+    "maximum": 1.0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 111,
+   "corpus": "automatelab",
+   "tool": "al:forgecraft-mcp:forgecraft_actions",
+   "param": "pass_threshold",
+   "keywords": {
+    "default": 11
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 112,
+   "corpus": "automatelab",
+   "tool": "al:kosyak-evm-mcp-server:get_contract_source",
+   "param": "caseSensitive",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 113,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:twilio_list_messages",
+   "param": "date_sent",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 114,
+   "corpus": "automatelab",
+   "tool": "al:mcp:currents-get-affected-test-executions-by-action",
+   "param": "date_end",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 115,
+   "corpus": "automatelab",
+   "tool": "al:outlook-calendar:find_free_slots",
+   "param": "workDayEnd",
+   "keywords": {
+    "default": 17,
+    "minimum": 0,
+    "maximum": 23
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 116,
+   "corpus": "automatelab",
+   "tool": "al:notebooklm-mcp:generate_audio",
+   "param": "timeout_ms",
+   "keywords": {
+    "default": 600
+   },
+   "required_from_prose": null,
+   "correct": false,
+   "note": "'Default 600 000 (10 min)': thousands separated by a space, read as 600"
+  },
+  {
+   "i": 117,
+   "corpus": "automatelab",
+   "tool": "al:agent-hansa-mcp:mark_event_done",
+   "param": "status",
+   "keywords": {
+    "default": "done"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 118,
+   "corpus": "automatelab",
+   "tool": "al:ue-mcp:blueprint",
+   "param": "save",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 119,
+   "corpus": "automatelab",
+   "tool": "al:roblox-mcp:manage_properties",
+   "param": "modifications.recursive",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 120,
+   "corpus": "automatelab",
+   "tool": "al:doit-mcp-server:run_query",
+   "param": "config.sortDimensions",
+   "keywords": {
+    "default": "desc"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 121,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:ephemeris_next_eclipse",
+   "param": "after_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 122,
+   "corpus": "automatelab",
+   "tool": "al:local-mcp:servicenow_search_kb",
+   "param": "limit",
+   "keywords": {
+    "default": 10
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 123,
+   "corpus": "automatelab",
+   "tool": "al:graphlit-mcp-server:webCrawl",
+   "param": "readLimit",
+   "keywords": {
+    "default": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 124,
+   "corpus": "automatelab",
+   "tool": "al:mimi-seed-mcp:appstore_create_version",
+   "param": "earliestReleaseDate",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 125,
+   "corpus": "automatelab",
+   "tool": "al:prism-mcp-server:knowledge_search",
+   "param": "enable_trace",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 126,
+   "corpus": "automatelab",
+   "tool": "al:roblox-mcp:manage_audio",
+   "param": "playbackSpeed",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 127,
+   "corpus": "automatelab",
+   "tool": "al:alibabacloud-devops-mcp-server:create_pipeline_from_description",
+   "param": "packagesRepoId",
+   "keywords": {
+    "default": "flow_generic_repo"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 128,
+   "corpus": "automatelab",
+   "tool": "al:codebase-contextplus:search_memory_graph",
+   "param": "max_depth",
+   "keywords": {
+    "default": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 129,
+   "corpus": "automatelab",
+   "tool": "al:mcp:currents-get-affected-test-executions",
+   "param": "date_end",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 130,
+   "corpus": "automatelab",
+   "tool": "al:roblox-mcp:manage_tween",
+   "param": "tweenInfo.delayTime",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 131,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:create_text_send",
+   "param": "expirationDate",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 132,
+   "corpus": "automatelab",
+   "tool": "al:mcp:swagger_create_portal_product",
+   "param": "description",
+   "keywords": {
+    "maxLength": 110
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 133,
+   "corpus": "automatelab",
+   "tool": "al:mcp-writing:search_metadata",
+   "param": "page_size",
+   "keywords": {
+    "default": 20
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 134,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:list_asana_projects",
+   "param": "limit",
+   "keywords": {
+    "default": 100
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 135,
+   "corpus": "automatelab",
+   "tool": "al:tokrepo-mcp-server:tokrepo_resolve_capability",
+   "param": "limit",
+   "keywords": {
+    "maximum": 10
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 136,
+   "corpus": "automatelab",
+   "tool": "al:ruflo:swarm_shutdown",
+   "param": "graceful",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 137,
+   "corpus": "automatelab",
+   "tool": "al:mcp:loadMarkets",
+   "param": "verbose",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 138,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:lint-files",
+   "param": "configPath",
+   "keywords": {
+    "default": "contextlint.config.json"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 139,
+   "corpus": "automatelab",
+   "tool": "al:cloudbase-mcp:queryLogs",
+   "param": "startTime",
+   "keywords": {
+    "pattern": "^\\d{4}\\-\\d{2}\\-\\d{2}\\ \\d{2}:\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 140,
+   "corpus": "automatelab",
+   "tool": "al:kosyak-evm-mcp-server:get_logs",
+   "param": "chunkSize",
+   "keywords": {
+    "default": 10
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 141,
+   "corpus": "automatelab",
+   "tool": "al:mcp-writing:get_thread_arc",
+   "param": "page_size",
+   "keywords": {
+    "default": 20
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 142,
+   "corpus": "automatelab",
+   "tool": "al:chrome-devtools:click",
+   "param": "dblClick",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 143,
+   "corpus": "automatelab",
+   "tool": "al:wordpress:respira_update_user",
+   "param": "email",
+   "keywords": {
+    "format": "email"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 144,
+   "corpus": "automatelab",
+   "tool": "al:european-parliament-mcp-server:get_events_feed",
+   "param": "startDate",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 145,
+   "corpus": "automatelab",
+   "tool": "al:dataforseo-mcp-server:kw_data_dfs_trends_subregion_interests",
+   "param": "date_to",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 146,
+   "corpus": "automatelab",
+   "tool": "al:prism-mcp-server:session_cognitive_route",
+   "param": "explain",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 147,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:ephemeris_composite_midpoint",
+   "param": "person_a_datetime",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 148,
+   "corpus": "automatelab",
+   "tool": "al:gitlab-mcp:browse_merge_requests",
+   "param": "exclude_generated",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 149,
+   "corpus": "automatelab",
+   "tool": "al:doit-mcp-server:create_budget",
+   "param": "usePrevSpend",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 150,
+   "corpus": "automatelab",
+   "tool": "al:moflo:moflodb_context-synthesize",
+   "param": "maxEntries",
+   "keywords": {
+    "default": 10
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 151,
+   "corpus": "automatelab",
+   "tool": "al:stock-scanner-mcp:edgar_search",
+   "param": "limit",
+   "keywords": {
+    "default": 20,
+    "maximum": 50
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 152,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:ephemeris_synastry",
+   "param": "visual_config.size",
+   "keywords": {
+    "default": 800
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 153,
+   "corpus": "automatelab",
+   "tool": "al:mcp:mandu.agent.repair",
+   "param": "writeReport",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 154,
+   "corpus": "automatelab",
+   "tool": "al:moflo:hooks_worker-detect",
+   "param": "minConfidence",
+   "keywords": {
+    "minimum": 0,
+    "maximum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 155,
+   "corpus": "automatelab",
+   "tool": "al:perplexity:perplexity_research",
+   "param": "strip_thinking",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 156,
+   "corpus": "automatelab",
+   "tool": "al:flywheel-memory:edit_section",
+   "param": "maxSuggestions",
+   "keywords": {
+    "default": 5
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 157,
+   "corpus": "automatelab",
+   "tool": "al:content-distribution-mcp:post_schedule",
+   "param": "variants[].schedule_at",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 158,
+   "corpus": "automatelab",
+   "tool": "al:token-pilot:outline",
+   "param": "max_depth",
+   "keywords": {
+    "default": 2,
+    "maximum": 5
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 159,
+   "corpus": "automatelab",
+   "tool": "al:stock-scanner-mcp:frankfurter_timeseries",
+   "param": "start_date",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 160,
+   "corpus": "automatelab",
+   "tool": "al:mcp:ateam_sync_all",
+   "param": "push_only",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 161,
+   "corpus": "automatelab",
+   "tool": "al:robloxstudio-mcp:preview_asset",
+   "param": "includeProperties",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 162,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:audit_export",
+   "param": "endDate",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 163,
+   "corpus": "automatelab",
+   "tool": "al:ruflo:browser_session_replay",
+   "param": "derive",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 164,
+   "corpus": "automatelab",
+   "tool": "al:prism-mcp-server:brave_web_search",
+   "param": "query",
+   "keywords": {
+    "maxLength": 400
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 165,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:brain_predict_failures",
+   "param": "top_k",
+   "keywords": {
+    "default": 5
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 166,
+   "corpus": "automatelab",
+   "tool": "al:outlook-calendar:find_free_slots",
+   "param": "workDayStart",
+   "keywords": {
+    "default": 9,
+    "minimum": 0,
+    "maximum": 23
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 167,
+   "corpus": "automatelab",
+   "tool": "al:google-drive-mcp:getCalendarEvents",
+   "param": "singleEvents",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 168,
+   "corpus": "automatelab",
+   "tool": "al:kosyak-evm-mcp-server:simulate_transaction",
+   "param": "summary",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 169,
+   "corpus": "automatelab",
+   "tool": "al:ruflo:memory_store",
+   "param": "upsert",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 170,
+   "corpus": "automatelab",
+   "tool": "al:elevenlabs-mcp-server:Smart_Search_Conversation_Messages",
+   "param": "page_size",
+   "keywords": {
+    "maximum": 50
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 171,
+   "corpus": "automatelab",
+   "tool": "al:ruflo:hooks_route",
+   "param": "useSemanticRouter",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 172,
+   "corpus": "automatelab",
+   "tool": "al:mcp:searchRegistryItems",
+   "param": "offset",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 173,
+   "corpus": "automatelab",
+   "tool": "al:flywheel-memory:search",
+   "param": "modified_before",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 174,
+   "corpus": "automatelab",
+   "tool": "al:prism-mcp-server:extract_entities",
+   "param": "use_llm",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 175,
+   "corpus": "automatelab",
+   "tool": "al:cli:agentdb_feedback",
+   "param": "quality",
+   "keywords": {
+    "minimum": 0,
+    "maximum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 176,
+   "corpus": "automatelab",
+   "tool": "al:figma-console-mcp:figma_get_variables",
+   "param": "enrich",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 177,
+   "corpus": "automatelab",
+   "tool": "al:mssql-mcp-server:search_stored_procedures_by_content",
+   "param": "includeDefinitions",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 178,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:knowledge_decay",
+   "param": "min_age_days",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 179,
+   "corpus": "automatelab",
+   "tool": "al:outlook-calendar:find_free_slots",
+   "param": "startDate",
+   "keywords": {
+    "pattern": "^\\d{2}/\\d{2}/\\d{4}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 180,
+   "corpus": "automatelab",
+   "tool": "al:mcp:skew_get_margin_breakdown",
+   "param": "tier",
+   "keywords": {
+    "default": "platinum"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 181,
+   "corpus": "automatelab",
+   "tool": "al:roblox-mcp:manage_animation",
+   "param": "weight",
+   "keywords": {
+    "default": 1,
+    "minimum": 0,
+    "maximum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 182,
+   "corpus": "automatelab",
+   "tool": "al:mcp:swagger_update_portal",
+   "param": "gtmKey",
+   "keywords": {
+    "maxLength": 25
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 183,
+   "corpus": "automatelab",
+   "tool": "al:firefox-devtools-mcp:install_extension",
+   "param": "permanent",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 184,
+   "corpus": "automatelab",
+   "tool": "al:flywheel-memory:find_notes",
+   "param": "modified_after",
+   "keywords": {
+    "format": "date"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 185,
+   "corpus": "automatelab",
+   "tool": "al:sverklo:sverklo_overview",
+   "param": "token_budget",
+   "keywords": {
+    "default": 3000
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 186,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:pinecone_query_vectors",
+   "param": "include_metadata",
+   "keywords": {
+    "default": true
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 187,
+   "corpus": "automatelab",
+   "tool": "al:mcp-writing:check_prose_styleguide_drift",
+   "param": "min_agreement",
+   "keywords": {
+    "default": 0.6
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 188,
+   "corpus": "automatelab",
+   "tool": "al:mcp-swiss:get_traffic_nearby",
+   "param": "radius",
+   "keywords": {
+    "default": 5000
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 189,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:bazi_annual_pillar",
+   "param": "year",
+   "keywords": {
+    "minimum": 1,
+    "maximum": 9999
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 190,
+   "corpus": "automatelab",
+   "tool": "al:mcp:create_workspace_from_google_paste",
+   "param": "weekly_hours.sunday.start",
+   "keywords": {
+    "pattern": "^\\d{2}:\\d{2}$"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 191,
+   "corpus": "automatelab",
+   "tool": "al:mcp-screenshot-website-fast:take_screenshot",
+   "param": "width",
+   "keywords": {
+    "maximum": 1072
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 192,
+   "corpus": "automatelab",
+   "tool": "al:okx-trade-mcp:trade_get_history",
+   "param": "since",
+   "keywords": {
+    "format": "date-time"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 193,
+   "corpus": "automatelab",
+   "tool": "al:roblox-mcp:manage_assets",
+   "param": "includeProperties",
+   "keywords": {
+    "default": false
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 194,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:datadog_list_monitors",
+   "param": "page_size",
+   "keywords": {
+    "maximum": 1000
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 195,
+   "corpus": "automatelab",
+   "tool": "al:prism-mcp-server:session_search_memory",
+   "param": "activation.iterations",
+   "keywords": {
+    "default": 3
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 196,
+   "corpus": "automatelab",
+   "tool": "al:cli:memory_import_claude",
+   "param": "namespace",
+   "keywords": {
+    "default": "claude-memories"
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 197,
+   "corpus": "automatelab",
+   "tool": "al:mcp-server:pushover_send_notification",
+   "param": "expire",
+   "keywords": {
+    "maximum": 10800
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 198,
+   "corpus": "automatelab",
+   "tool": "al:mcp:create_deal",
+   "param": "value",
+   "keywords": {
+    "default": 0
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  },
+  {
+   "i": 199,
+   "corpus": "automatelab",
+   "tool": "al:claude-flow:claims_rebalance",
+   "param": "targetUtilization",
+   "keywords": {
+    "minimum": 0,
+    "maximum": 1
+   },
+   "required_from_prose": null,
+   "correct": true,
+   "note": ""
+  }
+ ],
+ "total": {
+  "k": 198,
+  "n": 200,
+  "wilson95": [
+   0.9642782382838231,
+   0.9972533418664555
+  ]
+ }
+}

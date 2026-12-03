@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "valid_until": {
+    "type": "string",
+    "description": "ISO 8601 expiration (mandatory, max 180 days)",
+    "format": "date-time"
+   }
+  },
+  "required": [
+   "valid_until"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00118625
+}

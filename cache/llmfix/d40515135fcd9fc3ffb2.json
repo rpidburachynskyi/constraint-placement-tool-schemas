@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "outputFormat": {
+    "type": "string",
+    "enum": [
+     "toon",
+     "json"
+    ],
+    "default": "toon",
+    "description": "Output format: \"toon\" (default, 30-60% fewer tokens) or \"json\". TOON is optimized for LLMs with tabular arrays and minimal syntax."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00051775
+}

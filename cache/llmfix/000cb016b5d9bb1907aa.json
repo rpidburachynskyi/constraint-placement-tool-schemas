@@ -1,0 +1,20 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "verbosity": {
+    "type": "string",
+    "enum": [
+     "compact",
+     "verbose",
+     "ultra"
+    ],
+    "default": "compact",
+    "description": "Choose response size. compact (default): target item plus caller/callee nodes, snippets, call ranges, pagination, and semantic/fallback mode; use for normal work and follow-up line hints. ultra: edge counts and a compact A -> B edge list; node content and call arrays are dropped; use first for broad/large probes when counts or top locations are enough. verbose: currently same as compact; skip it unless future docs say it adds detail. Drill-back from ultra: re-call with verbosity:\"compact\" for full per-node context."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00062275
+}

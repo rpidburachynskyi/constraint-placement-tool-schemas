@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "forecast_period": {
+    "type": "integer",
+    "optional": true,
+    "description": "The number of years to forecast the prices. Default 1",
+    "default": 1
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00059125
+}

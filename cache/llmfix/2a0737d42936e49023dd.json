@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "religion_name": {
+    "type": "string",
+    "description": "The name of the religion."
+   },
+   "detail_level": {
+    "type": "string",
+    "description": "Level of detail for the returned information, either 'summary' or 'full'.",
+    "default": "summary",
+    "enum": [
+     "summary",
+     "full"
+    ]
+   }
+  },
+  "required": [
+   "religion_name",
+   "detail_level"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00052925
+}

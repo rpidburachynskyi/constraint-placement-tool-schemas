@@ -1,0 +1,62 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "origin_airport",
+   "destination_airport",
+   "departure_date"
+  ],
+  "properties": {
+   "origin_airport": {
+    "type": "string",
+    "description": "The IATA code or the name of the airport to depart from."
+   },
+   "destination_airport": {
+    "type": "string",
+    "description": "The IATA code or the name of the airport to arrive at."
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The start date of the trip in the format of 'YYYY-MM-DD'.",
+    "format": "date"
+   },
+   "seating_class": {
+    "type": "string",
+    "description": "The cabin seat class for the flight.",
+    "enum": [
+     "Economy",
+     "Premium Economy",
+     "Business"
+    ],
+    "default": "Economy"
+   },
+   "number_of_tickets": {
+    "type": "integer",
+    "description": "The number of flight tickets required for the trip.",
+    "default": 1
+   },
+   "airlines": {
+    "type": "string",
+    "description": "Preferred airline for the flight. Use 'dontcare' for no preference.",
+    "enum": [
+     "United Airlines",
+     "American Airlines",
+     "Delta Airlines",
+     "Southwest Airlines",
+     "Alaska Airlines",
+     "British Airways",
+     "Air Canada",
+     "Air France",
+     "South African Airways",
+     "LOT Polish Airlines",
+     "LATAM Brasil",
+     "dontcare"
+    ],
+    "default": "dontcare"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0013105
+}

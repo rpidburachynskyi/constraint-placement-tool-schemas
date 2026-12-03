@@ -1,0 +1,30 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "progression": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "The chord progression in Roman numerals. Eg: ['I', 'V', 'vi', 'IV']."
+   },
+   "returnAllPossibleKeys": {
+    "type": "boolean",
+    "description": "Flag indicating if the function should return all possible key signatures that fit the chord progression. If false, the function will return the first valid key it finds. Default is false.",
+    "default": false
+   },
+   "assumeMajor": {
+    "type": "boolean",
+    "description": "Assumption if the key signature is Major. If true, the function will assume the key signature to be major and otherwise minor. Default is true.",
+    "default": true
+   }
+  },
+  "required": [
+   "progression"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00087125
+}

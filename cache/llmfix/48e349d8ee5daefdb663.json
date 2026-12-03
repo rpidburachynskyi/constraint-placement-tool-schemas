@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "company": {
+    "type": "string",
+    "description": "Name of the company to get data for"
+   },
+   "days": {
+    "type": "integer",
+    "description": "Number of past days to calculate average closing price for"
+   },
+   "data_source": {
+    "type": "string",
+    "description": "Source to fetch the stock data. default is 'yahoo finance'",
+    "default": "yahoo finance"
+   }
+  },
+  "required": [
+   "company",
+   "days"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00054375
+}

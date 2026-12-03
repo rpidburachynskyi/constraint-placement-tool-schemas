@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "initial_velocity": {
+    "type": "integer",
+    "description": "The initial velocity of the object."
+   },
+   "height": {
+    "type": "integer",
+    "description": "The height from which the object is dropped."
+   },
+   "gravity": {
+    "type": "number",
+    "description": "The gravitational acceleration. Default is 9.8 m/s^2.",
+    "default": 9.8
+   }
+  },
+  "required": [
+   "initial_velocity",
+   "height"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00056725
+}

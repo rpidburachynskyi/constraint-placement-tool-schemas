@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "waitForNavigation": {
+    "type": "boolean",
+    "description": "Whether to wait for additional navigation after initial page load (useful for sites with anti-bot verification), default is false",
+    "default": false
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000419
+}

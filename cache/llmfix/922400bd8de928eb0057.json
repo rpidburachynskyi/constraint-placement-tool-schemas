@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "team_name": {
+    "type": "string",
+    "description": "The name of the soccer team."
+   },
+   "year": {
+    "type": "integer",
+    "description": "The year for which the ranking is to be retrieved."
+   },
+   "gender": {
+    "type": "string",
+    "description": "The gender of the team. It can be either 'men' or 'women'. Default is 'men'.",
+    "enum": [
+     "men",
+     "women"
+    ],
+    "default": "men"
+   }
+  },
+  "required": [
+   "team_name",
+   "year"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00062375
+}

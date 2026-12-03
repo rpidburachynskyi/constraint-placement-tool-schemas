@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "format": {
+    "type": "string",
+    "enum": [
+     "json",
+     "summary"
+    ],
+    "default": "summary",
+    "description": "Output format (default: summary)"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00041775
+}

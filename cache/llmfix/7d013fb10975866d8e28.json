@@ -1,0 +1,65 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "origin_airport",
+   "destination_airport",
+   "departure_date"
+  ],
+  "properties": {
+   "origin_airport": {
+    "type": "string",
+    "description": "The IATA airport code depart from, such as 'JFK' for John F. Kennedy International Airport",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "destination_airport": {
+    "type": "string",
+    "description": "The IATA airport code to arrive at, such as 'LAX' for Los Angeles International Airport",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The start date of the trip in the format 'YYYY-MM-DD', such as '2023-04-15'.",
+    "format": "date"
+   },
+   "seating_class": {
+    "type": "string",
+    "description": "The cabin class option for the flight.",
+    "enum": [
+     "Economy",
+     "Premium Economy",
+     "Business"
+    ],
+    "default": "Economy"
+   },
+   "number_of_tickets": {
+    "type": "integer",
+    "description": "The number of flight tickets required for the trip.",
+    "default": 1,
+    "minimum": 1
+   },
+   "airlines": {
+    "type": "string",
+    "description": "The preferred airline for the flight. Use 'dontcare' to include all available airlines.",
+    "enum": [
+     "United Airlines",
+     "American Airlines",
+     "Delta Airlines",
+     "Southwest Airlines",
+     "Alaska Airlines",
+     "British Airways",
+     "Air Canada",
+     "Air France",
+     "South African Airways",
+     "LOT Polish Airlines",
+     "LATAM Brasil",
+     "dontcare"
+    ],
+    "default": "dontcare"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00133925
+}

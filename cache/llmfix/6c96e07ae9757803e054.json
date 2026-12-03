@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "minAge": {
+    "type": "number",
+    "description": "Minimum age in hours since store (optional)"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00044275
+}

@@ -1,0 +1,38 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "location": {
+    "type": "string",
+    "description": "The city and state where you want to book the hotel, e.g. Los Angeles, CA"
+   },
+   "room_type": {
+    "type": "string",
+    "description": "Preferred type of room in the hotel, e.g. king size, queen size, deluxe, suite etc."
+   },
+   "check_in_date": {
+    "type": "string",
+    "description": "Check-in date for the hotel. Format - DD-MM-YYYY.",
+    "pattern": "^\\d{2}-\\d{2}-\\d{4}$"
+   },
+   "no_of_nights": {
+    "type": "integer",
+    "description": "Number of nights for the stay."
+   },
+   "no_of_rooms": {
+    "type": "integer",
+    "description": "Number of rooms to book. Default is 1.",
+    "default": 1
+   }
+  },
+  "required": [
+   "location",
+   "room_type",
+   "check_in_date",
+   "no_of_nights"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00120425
+}

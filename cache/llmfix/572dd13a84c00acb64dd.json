@@ -1,0 +1,29 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "origin": {
+    "type": "string",
+    "description": "Starting point of the journey. You should format it as city name like Boston.",
+    "pattern": "^[A-Za-z ]+$"
+   },
+   "destination": {
+    "type": "string",
+    "description": "End point of the journey. You should format it as city name like Boston.",
+    "pattern": "^[A-Za-z ]+$"
+   },
+   "unit": {
+    "type": "string",
+    "description": "Preferred unit of distance (optional, default is 'km').",
+    "default": "km"
+   }
+  },
+  "required": [
+   "origin",
+   "destination"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00084425
+}

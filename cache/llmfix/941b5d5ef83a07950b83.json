@@ -1,0 +1,20 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "sortDimensions": {
+    "type": "string",
+    "enum": [
+     "asc",
+     "desc",
+     "a_to_z"
+    ],
+    "default": "desc",
+    "description": "Sort order for dimensions. Accepted values: asc, desc, a_to_z. Defaults to 'desc'. No effect when reading via API."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00053275
+}

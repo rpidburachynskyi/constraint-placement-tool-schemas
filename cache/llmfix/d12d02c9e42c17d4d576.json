@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "allowNewTimeProposals": {
+    "type": [
+     "boolean",
+     "null"
+    ],
+    "description": "true if the meeting organizer allows invitees to propose a new time when responding; otherwise, false. Optional. The default is true.",
+    "default": true
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000424
+}

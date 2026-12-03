@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "type": {
+    "type": "string",
+    "description": "Type of the artwork. E.g., painting, sculpture, installation."
+   },
+   "location": {
+    "type": "string",
+    "description": "Location or city where the artwork is."
+   },
+   "era": {
+    "type": "string",
+    "description": "Time period of the artwork, can be 'contemporary', 'modern', 'renaissance', etc. Default 'contemporary'",
+    "default": "contemporary"
+   }
+  },
+  "required": [
+   "type",
+   "location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00071075
+}

@@ -1,0 +1,36 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "distance": {
+    "type": "integer",
+    "description": "The distance travelled in miles.",
+    "minimum": 0
+   },
+   "fuel_type": {
+    "type": "string",
+    "description": "Type of fuel used by the vehicle."
+   },
+   "fuel_efficiency": {
+    "type": "integer",
+    "description": "The vehicle's fuel efficiency in miles per gallon.",
+    "minimum": 1
+   },
+   "efficiency_reduction": {
+    "type": "number",
+    "description": "The percentage decrease in fuel efficiency per year (optional). Default is 0",
+    "default": 0,
+    "minimum": 0,
+    "maximum": 100
+   }
+  },
+  "required": [
+   "distance",
+   "fuel_type",
+   "fuel_efficiency"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.001167
+}

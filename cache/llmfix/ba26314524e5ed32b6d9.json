@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "DNA_id": {
+    "type": "string",
+    "description": "Unique ID of the DNA molecule in the database."
+   },
+   "format": {
+    "type": "string",
+    "description": "Optional parameter to get sequence in specific format (default to 'fasta').",
+    "default": "fasta"
+   },
+   "upstream": {
+    "type": "integer",
+    "description": "Optional parameter to include certain number of base pairs upstream the DNA sequence (default to 0).",
+    "default": 0
+   }
+  },
+  "required": [
+   "DNA_id"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00092025
+}

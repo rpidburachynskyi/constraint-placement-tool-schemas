@@ -1,0 +1,43 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "product_id"
+  ],
+  "properties": {
+   "product_id": {
+    "type": "string",
+    "description": "Unique identifier of the product for which the inventory is being queried."
+   },
+   "sizes": {
+    "type": "array",
+    "items": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "number"
+      }
+     ]
+    },
+    "description": "List of sizes to check for stock updates, such as ['S', 'M', 'L', 'XL'] or a number like 35.",
+    "default": []
+   },
+   "color": {
+    "type": "string",
+    "description": "Color of the product to check for stock updates. Expected format is a color name, such as 'red' or 'blue'.",
+    "default": "any"
+   },
+   "quantity": {
+    "type": "integer",
+    "description": "Quantity of the product for bulk availability checks. Must be a non-negative number.",
+    "minimum": 0,
+    "default": 1
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001161
+}

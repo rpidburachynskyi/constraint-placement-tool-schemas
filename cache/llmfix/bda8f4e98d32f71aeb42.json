@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "section": {
+    "type": "string",
+    "default": "overview",
+    "description": "The section of the topic where the user requires more information. Optional, and if not provided, the entire topic guide is presented."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0005165
+}

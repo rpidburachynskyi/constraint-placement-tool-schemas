@@ -1,0 +1,56 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "perPage"
+  ],
+  "properties": {
+   "perPage": {
+    "type": "integer",
+    "description": "Specifies the number of entries per page returned. Value must be between 3 and 100. If user doesn't specify, please use 100.",
+    "minimum": 3,
+    "maximum": 100,
+    "default": 100
+   },
+   "startingAfter": {
+    "type": "string",
+    "description": "Token indicating the start of the page, typically a timestamp in the format 'YYYY-MM-DDTHH:MM:SSZ', such as '2023-04-01T00:00:00Z'.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   },
+   "endingBefore": {
+    "type": "string",
+    "description": "Token indicating the end of the page, typically a timestamp in the format 'YYYY-MM-DDTHH:MM:SSZ', such as '2023-04-01T23:59:59Z'.",
+    "default": null,
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   },
+   "networkId": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "List of network IDs to filter the returned sensor data. If omitted, data from all networks are retrieved.",
+    "default": []
+   },
+   "serials": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "List of sensor serial numbers to filter readings. If omitted, readings from all sensors are retrieved.",
+    "default": []
+   },
+   "metrics": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Sensor reading types to retrieve, such as 'temperature', 'humidity', 'co2'. If omitted, all available types are retrieved.",
+    "default": []
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00183125
+}

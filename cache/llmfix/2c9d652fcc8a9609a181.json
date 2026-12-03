@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "year": {
+    "type": "integer",
+    "description": "The year for which president or vice president information is needed."
+   },
+   "position": {
+    "type": "string",
+    "description": "The position: either 'president' or 'vice president'.",
+    "enum": [
+     "president",
+     "vice president"
+    ]
+   }
+  },
+  "required": [
+   "year",
+   "position"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00051475
+}

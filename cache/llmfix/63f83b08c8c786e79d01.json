@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "volume"
+  ],
+  "properties": {
+   "volume": {
+    "type": "integer",
+    "description": "The volume level as a percentage from 0 (silent) to 100 (full volume).",
+    "minimum": 0,
+    "maximum": 100
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0003875
+}

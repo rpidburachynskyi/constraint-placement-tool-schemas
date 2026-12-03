@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "date": {
+    "type": "string",
+    "default": "dontcare",
+    "pattern": "^(?:dontcare|\\d{4}-\\d{2}-\\d{2})$",
+    "description": "The date of the event in the format 'YYYY-MM-DD'. If 'dontcare' is specified, any date will be considered. The default value 'dontcare' represents no specific date preference."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00054425
+}

@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "duration": {
+    "type": "number",
+    "optional": true,
+    "description": "Duration of the audio signal in seconds. Default is 1 second if not specified.",
+    "default": 1
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000552
+}

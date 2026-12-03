@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "species": {
+    "type": "string",
+    "description": "The species that the evolution rate will be predicted for."
+   },
+   "years": {
+    "type": "integer",
+    "description": "Number of years for the prediction."
+   },
+   "model": {
+    "type": "string",
+    "description": "The model used to make the prediction, options: 'Darwin', 'Lamarck', default is 'Darwin'.",
+    "enum": [
+     "Darwin",
+     "Lamarck"
+    ],
+    "default": "Darwin"
+   }
+  },
+  "required": [
+   "species",
+   "years"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000676
+}

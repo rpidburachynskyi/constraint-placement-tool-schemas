@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "url": {
+    "type": "string",
+    "description": "The URL to which the GET request is sent. It should follow the format 'https://{ip}/sedgeapi/v1/cisco-nir/api/api/v1/anomalies/summary', where {ip} is the actual IP address.",
+    "pattern": "^https://(?:(?:25[0-5]|2[0-4]\\d|1?\\d?\\d)\\.){3}(?:25[0-5]|2[0-4]\\d|1?\\d?\\d)/sedgeapi/v1/cisco-nir/api/api/v1/anomalies/summary$"
+   }
+  },
+  "required": [
+   "url"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000999
+}

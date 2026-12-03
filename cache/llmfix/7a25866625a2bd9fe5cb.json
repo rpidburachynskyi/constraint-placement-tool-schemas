@@ -1,0 +1,47 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "participant_count"
+  ],
+  "properties": {
+   "participant_count": {
+    "type": "integer",
+    "description": "The number of participants for the activity."
+   },
+   "activity_type": {
+    "type": "string",
+    "description": "The type of the activity to filter by.",
+    "enum": [
+     "education",
+     "recreational",
+     "social",
+     "diy",
+     "charity",
+     "cooking",
+     "relaxation",
+     "music",
+     "busywork"
+    ],
+    "default": "recreational"
+   },
+   "price": {
+    "type": "number",
+    "description": "The maximum budget for the activity, where 0.0 means free and 1.0 represents no budget limit.",
+    "default": 0.0,
+    "minimum": 0.0,
+    "maximum": 1.0
+   },
+   "accessibility": {
+    "type": "number",
+    "description": "Accessibility rating of the activity, from 0.0 (easily accessible) to 1.0 (less accessible).",
+    "default": 0.0,
+    "minimum": 0.0,
+    "maximum": 1.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001116
+}

@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "workspaceFolder": {
+    "type": "string",
+    "description": "The full path of the workspace folder. Use '/' as path separator.",
+    "pattern": "^/(?!.*\\\\).*$"
+   }
+  },
+  "required": [
+   "workspaceFolder"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0008165
+}

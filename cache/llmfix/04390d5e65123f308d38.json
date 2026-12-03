@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "query": {
+    "type": "string",
+    "description": "The search term used to query the archival memory. This should be a clear and concise representation of the search intent."
+   }
+  },
+  "required": [
+   "query"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00043625
+}

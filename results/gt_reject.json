@@ -1,0 +1,86 @@
+{
+ "deterministic": {
+  "params": 1541,
+  "blocked": 1,
+  "examples": [
+   {
+    "task": "live_multiple_905-186-2",
+    "param": "journey_start_time",
+    "gt": [
+     "dontcare"
+    ],
+    "added": {
+     "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+    }
+   }
+  ]
+ },
+ "llm": {
+  "params": 1527,
+  "blocked": 6,
+  "examples": [
+   {
+    "task": "live_multiple_1047-274-0",
+    "param": "where_to",
+    "gt": [
+     "Cape Town"
+    ],
+    "added": {
+     "pattern": "^[A-Za-z .'-]+, [A-Za-z .'-]+$"
+    }
+   },
+   {
+    "task": "live_multiple_525-151-1",
+    "param": "city",
+    "gt": [
+     "Toronto, Canada"
+    ],
+    "added": {
+     "pattern": "^[A-Za-z .'-]+, [A-Za-z]{2}$"
+    }
+   },
+   {
+    "task": "live_multiple_905-186-2",
+    "param": "journey_start_time",
+    "gt": [
+     "dontcare"
+    ],
+    "added": {
+     "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+    }
+   },
+   {
+    "task": "simple_python_168",
+    "param": "start_date",
+    "gt": [
+     "01-01-2021",
+     "January 1, 2021"
+    ],
+    "added": {
+     "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])-[0-9]{3}$"
+    }
+   },
+   {
+    "task": "simple_python_36",
+    "param": "destination",
+    "gt": [
+     "Washington D.C."
+    ],
+    "added": {
+     "pattern": "^[A-Za-z ]+$"
+    }
+   },
+   {
+    "task": "simple_python_99",
+    "param": "end_range",
+    "gt": [
+     6.2832
+    ],
+    "added": {
+     "multipleOf": 0.0001
+    }
+   }
+  ],
+  "unusable_rewrites": 5
+ }
+}

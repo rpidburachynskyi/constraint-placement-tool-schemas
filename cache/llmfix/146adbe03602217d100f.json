@@ -1,0 +1,54 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "_from",
+   "to",
+   "date_of_journey",
+   "journey_start_time"
+  ],
+  "properties": {
+   "_from": {
+    "type": "string",
+    "description": "The departure city for the train journey, such as 'New York, NY'."
+   },
+   "to": {
+    "type": "string",
+    "description": "The destination city for the train journey, such as 'Los Angeles, CA'."
+   },
+   "date_of_journey": {
+    "type": "string",
+    "description": "The date of the train journey, in the format 'MM/DD/YYYY'.",
+    "pattern": "^(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])/\\d{4}$"
+   },
+   "journey_start_time": {
+    "type": "string",
+    "description": "The departure time of the train, in 24-hour format 'HH:MM'.",
+    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "number_of_adults": {
+    "type": "integer",
+    "description": "The number of adult passengers to reserve train tickets for.",
+    "default": 1
+   },
+   "trip_protection": {
+    "type": "boolean",
+    "description": "Indicates whether to add trip protection to the reservation, which incurs an additional fee.",
+    "default": false
+   },
+   "_class": {
+    "type": "string",
+    "description": "The fare class for the train reservation.",
+    "enum": [
+     "Value",
+     "Flexible",
+     "Business"
+    ],
+    "default": "Value"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001624
+}

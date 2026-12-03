@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "artist": {
+    "type": "string",
+    "description": "Name of the artist/band who's performing."
+   },
+   "location": {
+    "type": "string",
+    "description": "City where the concert is taking place."
+   },
+   "date": {
+    "type": "string",
+    "description": "Date of the concert in 'mm-yyyy' format. Default is the current month if not specified.",
+    "pattern": "^(0[1-9]|1[0-2])-[0-9]{4}$",
+    "default": "current month"
+   }
+  },
+  "required": [
+   "artist",
+   "location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00091825
+}

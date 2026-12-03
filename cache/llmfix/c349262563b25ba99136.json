@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "desired_number": {
+    "type": "integer",
+    "description": "The number you want to roll."
+   },
+   "number_of_rolls": {
+    "type": "integer",
+    "description": "How many times you want to roll that number in a row."
+   },
+   "die_sides": {
+    "type": "integer",
+    "description": "The number of sides on the die (optional; default is 6).",
+    "default": 6
+   }
+  },
+  "required": [
+   "desired_number",
+   "number_of_rolls"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0006605
+}

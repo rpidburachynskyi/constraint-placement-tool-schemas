@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "clientSecret": {
+    "type": "string",
+    "description": "Intlayer OAuth2 client secret. Falls back to INTLAYER_CLIENT_SECRET env var."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000367
+}

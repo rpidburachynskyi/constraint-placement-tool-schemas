@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "since": {
+    "type": "string",
+    "description": "Only comments updated at or after this time in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00061675
+}

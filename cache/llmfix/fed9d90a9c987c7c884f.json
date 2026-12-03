@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "city": {
+    "type": "string",
+    "description": "The city to locate supermarkets in."
+   },
+   "state": {
+    "type": "string",
+    "description": "The state to further narrow down the search."
+   },
+   "openNow": {
+    "type": "boolean",
+    "description": "If true, returns only supermarkets that are currently open. Default to true",
+    "default": true
+   }
+  },
+  "required": [
+   "city",
+   "state"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000531
+}

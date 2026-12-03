@@ -1,0 +1,38 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "sort"
+  ],
+  "properties": {
+   "sort": {
+    "type": "string",
+    "description": "Determines the order of the returned locations list. Use 'asc' for ascending or 'desc' for descending order.",
+    "enum": [
+     "asc",
+     "desc"
+    ]
+   },
+   "offset": {
+    "type": "integer",
+    "description": "The starting point from where to return the locations, useful for pagination. Zero-based index.",
+    "default": 0,
+    "minimum": 0
+   },
+   "limit": {
+    "type": "integer",
+    "description": "Limits the number of locations to be returned. Must be a positive integer.",
+    "default": 50,
+    "minimum": 1
+   },
+   "filter": {
+    "type": "string",
+    "description": "A query string to filter the locations based on specific criteria, such as location name or status.",
+    "default": ""
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00084825
+}

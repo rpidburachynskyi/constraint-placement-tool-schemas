@@ -1,0 +1,22 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "color_name": {
+    "type": "string",
+    "description": "Name of the color."
+   },
+   "standard": {
+    "type": "string",
+    "description": "The color standard (e.g. basic, pantone). Default is 'basic'",
+    "default": "basic"
+   }
+  },
+  "required": [
+   "color_name"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00050925
+}

@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "timeoutMs": {
+    "type": "integer",
+    "exclusiveMinimum": 0,
+    "description": "Wait for element, ms. Default 10000.",
+    "default": 10000
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00045925
+}

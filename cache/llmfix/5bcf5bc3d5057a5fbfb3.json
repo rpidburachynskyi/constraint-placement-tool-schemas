@@ -1,0 +1,19 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "file_path": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "^(?:/|[A-Za-z]:\\\\|[A-Za-z]:/).*$",
+    "description": "Absolute file path this content is associated with. Validated against the manifest's allowed-roots policy even if no file exists there."
+   }
+  },
+  "required": [
+   "file_path"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0010155
+}

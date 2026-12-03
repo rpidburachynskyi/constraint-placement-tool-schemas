@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "weight": {
+    "type": "integer",
+    "description": "The weight of the person in kilograms."
+   },
+   "activity_level": {
+    "type": "string",
+    "description": "The level of physical activity of the person. Default is 'moderate'.",
+    "default": "moderate"
+   },
+   "climate": {
+    "type": "string",
+    "description": "The climate of the area where the person lives. Default is 'temperate'.",
+    "default": "temperate"
+   }
+  },
+  "required": [
+   "weight"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00067275
+}

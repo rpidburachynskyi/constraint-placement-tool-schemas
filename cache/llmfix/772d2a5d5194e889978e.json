@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "toBlock": {
+    "type": "string",
+    "description": "Ending block number (as string) or 'latest'. Defaults to 'latest'.",
+    "pattern": "^(?:latest|[0-9]+)$",
+    "default": "latest"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00047475
+}

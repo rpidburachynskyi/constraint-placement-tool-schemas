@@ -1,0 +1,50 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "movie_name",
+   "number_of_tickets",
+   "location"
+  ],
+  "properties": {
+   "movie_name": {
+    "type": "string",
+    "description": "The title of the movie for which tickets are being purchased."
+   },
+   "number_of_tickets": {
+    "type": "integer",
+    "description": "The total number of tickets to be bought."
+   },
+   "show_date": {
+    "type": "string",
+    "description": "The date on which the movie is showing, in the format 'YYYY-MM-DD'.",
+    "default": "null",
+    "format": "date"
+   },
+   "location": {
+    "type": "string",
+    "description": "The city in which the movie theater is located, in the format of 'City, State', such as 'Los Angeles, CA'. State names must be abbreviated",
+    "pattern": "^[A-Za-z .'-]+,\\s?[A-Z]{2}$"
+   },
+   "show_time": {
+    "type": "string",
+    "description": "The start time of the movie showing, in 24-hour format 'HH:MM'.",
+    "default": "20:00",
+    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "show_type": {
+    "type": "string",
+    "description": "The format of the movie showing.",
+    "enum": [
+     "regular",
+     "3d",
+     "imax"
+    ],
+    "default": "regular"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00139425
+}

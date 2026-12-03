@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "participant_name": {
+    "type": "string",
+    "description": "Optional custom participant name. If not provided, user ID will be used"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00041825
+}

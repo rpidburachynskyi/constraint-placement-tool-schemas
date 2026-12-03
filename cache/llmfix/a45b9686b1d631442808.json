@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "maxDepth": {
+    "type": "number",
+    "description": "Maximum tree depth to traverse (default: 10)",
+    "default": 10
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00042925
+}

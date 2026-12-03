@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "notebook_id": {
+    "type": "string",
+    "description": "Library notebook id (from `list_notebooks` / `search_notebooks`). Defaults to the active notebook (see `select_notebook`) when omitted."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0007025
+}

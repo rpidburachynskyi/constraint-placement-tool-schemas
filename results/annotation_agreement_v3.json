@@ -1,0 +1,605 @@
+{
+ "packet_precision_v3.jsonl": {
+  "items": 200,
+  "complete": 200,
+  "majority_correct": 193,
+  "precision_majority": 0.965,
+  "wilson95": [
+   0.9295293884777092,
+   0.9829444579914328
+  ],
+  "unanimous_items": 200,
+  "fleiss_kappa": 1.0,
+  "disagreements": {},
+  "majority_incorrect": {
+   "P062": [
+    "The schema enum [1..9] already encodes the 1-9 range.",
+    "The schema enum [1..9] already encodes the 1-9 range.",
+    "The schema enum 1-9 already encodes the 1-to-9 range."
+   ],
+   "P109": [
+    "The default is 'list', not 'get'.",
+    "The description says the default is 'list'; 'get' was proposed.",
+    "Description says default is 'list', not 'get'."
+   ],
+   "P120": [
+    "YYYYMMDD is also allowed, so format: date is too narrow.",
+    "The description also allows YYYYMMDD, which format date rejects.",
+    "Accepts YYYYMMDD or YYYY-MM-DD; format date rejects YYYYMMDD."
+   ],
+   "P144": [
+    "Default AFTER is conditional on the create operation.",
+    "Default AFTER applies only to the create operation (conditional).",
+    "Default AFTER only for create operation; conditional."
+   ],
+   "P173": [
+    "Only 'ISO 8601' for a datetime parameter; it does not specify the date-only format.",
+    "Only 'ISO 8601' stated for a datetime param; format 'date' is not the stated exact format (could be date-time).",
+    "Only 'ISO 8601' for a target_datetime; no date-only template stated, so format date is not justified."
+   ],
+   "P188": [
+    "Required only for create/update, so it is conditional.",
+    "Required only for create/update actions (conditional).",
+    "Required only for create/update; conditional."
+   ],
+   "P194": [
+    "Default is '16:9', not '16'.",
+    "Stated default is '16:9', not '16'.",
+    "Stated default is '16:9', not '16'."
+   ]
+  },
+  "bfcl": {
+   "k": 99,
+   "n": 100,
+   "wilson95": [
+    0.9455138038212946,
+    0.9982325679358593
+   ]
+  },
+  "automatelab": {
+   "k": 94,
+   "n": 100,
+   "wilson95": [
+    0.8752318455410406,
+    0.9722138760368118
+   ]
+  }
+ },
+ "packet_recall_v3.jsonl": {
+  "items": 240,
+  "fleiss_kappa_any_constraint": 0.9750761561894208,
+  "recall_estimate": {
+   "bfcl": {
+    "S2_missed": 11,
+    "S2_n": 60,
+    "S3_missed": 0,
+    "S3_n": 60,
+    "tp_est": 960.3,
+    "fn_est": 179.29999999999998,
+    "recall_est": 0.8426640926640927,
+    "missed_types": {
+     "format": 6,
+     "default": 5
+    }
+   },
+   "automatelab": {
+    "S2_missed": 19,
+    "S2_n": 60,
+    "S3_missed": 0,
+    "S3_n": 60,
+    "tp_est": 2653.62,
+    "fn_est": 1103.8999999999999,
+    "recall_est": 0.7062158019118994,
+    "missed_types": {
+     "format": 3,
+     "default": 14,
+     "range": 3
+    }
+   }
+  },
+  "missed_items": {
+   "R000": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The desired time for the reservation in 24-hour format (e.g., '18:30' for 6:30 PM).",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R010": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The price range you are willing to pay for the board game. E.g. $10-$20, $20-$30 etc. This is an optional parameter. Default ''",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   "R011": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Acceleration due to gravity. Default value is approximately 9.81 m/s^2, earth's gravity.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 9.81
+     }
+    ]
+   },
+   "R015": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The time at which the appointment is scheduled, in 24-hour format (e.g., '14:00').",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R025": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The total dividends paid by the company. Optional. If not given, assumes it's 0 as default.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R028": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The date range for the news search, formatted as 'YYYY-MM-DD to YYYY-MM-DD'.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{2}-\\d{2} to \\d{4}-\\d{2}-\\d{2}$"
+     }
+    ]
+   },
+   "R029": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The relative permittivity of the medium in which the charges are present. Default is 8.854e-12 (Vacuum Permittivity).",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 8.854e-12
+     }
+    ]
+   },
+   "R038": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The tentative time for the reservation in 24-hour format, such as '18:00' for 6 PM.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R040": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The time to set for the new alarm in 24-hour format (e.g., '14:30' for 2:30 PM).",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R043": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "The maximum amount of time (in minutes) the preparation should take. Default is 60 minutes.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 60
+     }
+    ]
+   },
+   "R048": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "The time of departure in 24-hour format, such as '14:00' for 2 PM.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   "R124": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Alternative to year/month/day: ISO 8601 datetime (e.g. '1987-07-15T14:00:00'). year/month/day/hour are extracted automatically. Use this OR the individual fields.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R126": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "JavaScript rendering mode (default: auto)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "auto"
+     }
+    ]
+   },
+   "R129": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Quorum threshold preset (default: majority)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "majority"
+     }
+    ]
+   },
+   "R132": {
+    "gold_types": [
+     "default",
+     "range"
+    ],
+    "votes": {
+     "default": 3,
+     "range": 3
+    },
+    "description": "Base sleep between pages when fetching > 1 page. Actual delay is randomized ±33% around this value. Default 1500ms (effective range 1000–2000ms — looks human-paced, stays clear of Cloudflare). Max 10000ms.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1500
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 10000
+     }
+    ]
+   },
+   "R138": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Sort enum, e.g. UPDATED_DESC (default), CREATED_DESC, TITLE_ASC",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "UPDATED_DESC"
+     }
+    ]
+   },
+   "R142": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "offset in the results array of the returned backlinks\noptional field\ndefault value: 0\nif you specify the 10 value, the first ten backlinks in the results array will be omitted and the data will be provided for the successive backlinks",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R144": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Array of cross-aspects from the bi-wheel payload (up to 30, sorted by orb)",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 30
+     }
+    ]
+   },
+   "R147": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "Earliest timestamp, ISO-8601",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R150": {
+    "gold_types": [
+     "format"
+    ],
+    "votes": {
+     "format": 3
+    },
+    "description": "ISO 8601 natal birth date/time.",
+    "constraints_A": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   "R153": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Output format (default: summary)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "summary"
+     }
+    ]
+   },
+   "R154": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Model ID (default: mistral-small-latest)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "mistral-small-latest"
+     }
+    ]
+   },
+   "R159": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Comma-separated relation types to include (default: 'identity').",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "identity"
+      ]
+     }
+    ]
+   },
+   "R160": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Vertical offset for ground position. Used by: find_ground. Default: 0.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   "R162": {
+    "gold_types": [
+     "range"
+    ],
+    "votes": {
+     "range": 3
+    },
+    "description": "Kaplan-Meier step-summary data points (LEGACY approximation; use event_data when patient-level data is available). At least 3 required. Extract from published KM curves or trial reports.",
+    "constraints_A": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 3
+     }
+    ]
+   },
+   "R163": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Optional list of banned words. Defaults to: delve, tapestry, landscape, robust, leverage, harness, empower, revolutionize, seamlessly, utilize, facilitate, synergy.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": [
+       "delve",
+       "tapestry",
+       "landscape",
+       "robust",
+       "leverage",
+       "harness",
+       "empower",
+       "revolutionize",
+       "seamlessly",
+       "utilize",
+       "facilitate",
+       "synergy"
+      ]
+     }
+    ]
+   },
+   "R165": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Quorum threshold preset (default: majority)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "majority"
+     }
+    ]
+   },
+   "R168": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Export format (default json)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "json"
+     }
+    ]
+   },
+   "R169": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Filter by search type (default: web)",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "web"
+     }
+    ]
+   },
+   "R179": {
+    "gold_types": [
+     "default"
+    ],
+    "votes": {
+     "default": 3
+    },
+    "description": "Number of particles to emit in a burst. Used by: emit. Default: 16.",
+    "constraints_A": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 16
+     }
+    ]
+   }
+  }
+ }
+}

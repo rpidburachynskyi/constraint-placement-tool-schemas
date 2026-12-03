@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "pageSize": {
+    "type": "number",
+    "default": 50,
+    "description": "Optional. A positive number that is the maximum number of results to return.",
+    "exclusiveMinimum": 0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000468
+}

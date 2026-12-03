@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "description": {
+    "type": "string",
+    "description": "Optional feature description (when provided, format as HTML)",
+    "pattern": ".*<[^>]+>.*"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000783
+}

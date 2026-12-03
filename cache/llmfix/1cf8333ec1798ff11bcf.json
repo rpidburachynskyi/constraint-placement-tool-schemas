@@ -1,0 +1,56 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "_from",
+   "to",
+   "date_of_journey",
+   "journey_start_time",
+   "number_of_adults",
+   "trip_protection"
+  ],
+  "properties": {
+   "_from": {
+    "type": "string",
+    "description": "The departure city for the train journey, in the format of 'City, State' (e.g., 'New York, NY'). State names must be abbreviated",
+    "pattern": "^[A-Za-z .'-]+, [A-Z]{2}$"
+   },
+   "to": {
+    "type": "string",
+    "description": "The arrival city for the train journey, in the format of 'City, State' (e.g., 'Los Angeles, CA'). State names must be abbreviated",
+    "pattern": "^[A-Za-z .'-]+, [A-Z]{2}$"
+   },
+   "date_of_journey": {
+    "type": "string",
+    "description": "The date of the train journey, in the format 'MM/DD/YYYY' (e.g., '04/23/2023').",
+    "pattern": "^(0[1-9]|1[0-2])/(0[1-9]|[12][0-9]|3[01])/\\d{4}$"
+   },
+   "journey_start_time": {
+    "type": "string",
+    "description": "The starting time of the train journey, in 24-hour format 'HH:MM' (e.g., '13:45' for 1:45 PM).",
+    "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+   },
+   "number_of_adults": {
+    "type": "integer",
+    "description": "The number of adults to reserve train tickets for."
+   },
+   "trip_protection": {
+    "type": "boolean",
+    "description": "Indicates whether to add trip protection to the reservation, for an additional fee."
+   },
+   "_class": {
+    "type": "string",
+    "description": "The fare class for the train reservation.",
+    "enum": [
+     "Value",
+     "Flexible",
+     "Business"
+    ],
+    "default": "Value"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00179675
+}

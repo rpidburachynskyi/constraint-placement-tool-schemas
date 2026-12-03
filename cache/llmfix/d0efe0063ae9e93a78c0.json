@@ -1,0 +1,96 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "target": {
+    "type": "array",
+    "items": {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "domain": {
+         "type": "string",
+         "description": "Target domain to search for LLM mentions"
+        },
+        "search_filter": {
+         "type": "string",
+         "enum": [
+          "include",
+          "exclude"
+         ],
+         "description": "Search filter to apply (include or exclude)"
+        },
+        "search_scope": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "any",
+           "question",
+           "answer"
+          ]
+         },
+         "description": "Target search scope for LLM mentions"
+        }
+       },
+       "required": [
+        "domain"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "keyword": {
+         "type": "string",
+         "description": "Target keyword to search for LLM mentions"
+        },
+        "match_type": {
+         "type": "string",
+         "enum": [
+          "word_match",
+          "partial_match"
+         ],
+         "description": "Match type for the keyword"
+        },
+        "search_filter": {
+         "type": "string",
+         "enum": [
+          "include",
+          "exclude"
+         ],
+         "description": "Search filter to apply (include or exclude)"
+        },
+        "search_scope": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "any",
+           "question",
+           "answer"
+          ]
+         },
+         "description": "Target search scope for LLM mentions"
+        }
+       },
+       "required": [
+        "keyword"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    "description": "Array of target objects to search for LLM mentions. Each object must contain either 'domain' or 'keyword'. Maximum number of targets: 1000",
+    "maxItems": 1000
+   }
+  },
+  "required": [
+   "target"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0014595
+}

@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "key": {
+    "type": "string",
+    "description": "The key of the melody. E.g., 'C' for C major."
+   },
+   "start_note": {
+    "type": "string",
+    "description": "The first note of the melody, specified in scientific pitch notation. E.g., 'C4'.",
+    "pattern": "^[A-G](?:#|b)?-?\\d+$"
+   },
+   "length": {
+    "type": "integer",
+    "description": "The number of measures in the melody.",
+    "minimum": 1
+   },
+   "tempo": {
+    "type": "integer",
+    "description": "The tempo of the melody, in beats per minute. Optional parameter. If not specified, defaults to 120.",
+    "default": 120,
+    "minimum": 1
+   }
+  },
+  "required": [
+   "key",
+   "start_note",
+   "length"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00118425
+}

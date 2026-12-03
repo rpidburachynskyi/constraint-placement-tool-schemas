@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "movie_format": {
+    "type": "string",
+    "enum": [
+     "2D",
+     "3D",
+     "4DX",
+     "2D Screen X",
+     "ICE",
+     "IMAX 2D"
+    ],
+    "default": "2D",
+    "description": "The format in which the movie is available, such as '2D', '3D', '4DX', '2D Screen X', 'ICE', or 'IMAX 2D'."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000553
+}

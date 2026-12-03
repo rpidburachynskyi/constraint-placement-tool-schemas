@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "country": {
+    "type": "string",
+    "description": "Country name."
+   },
+   "century": {
+    "type": "integer",
+    "description": "Century as an integer. For example, for the 1700s, input '18'."
+   },
+   "event_type": {
+    "type": "string",
+    "description": "Type of the event such as 'war', 'invention', 'revolution' etc. This field is optional. Default to 'war'.",
+    "default": "war"
+   }
+  },
+  "required": [
+   "country",
+   "century"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000701
+}

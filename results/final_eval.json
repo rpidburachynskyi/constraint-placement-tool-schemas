@@ -1,0 +1,147 @@
+{
+ "items": 280,
+ "annotators": [
+  "J",
+  "K",
+  "L"
+ ],
+ "fleiss_kappa_any_constraint": 0.9857,
+ "llm_statuses": {
+  "ok": 277,
+  "invalid: SchemaError": 3
+ },
+ "systems": {
+  "deterministic v5": {
+   "bfcl": {
+    "precision_est": 1.0,
+    "recall_est": 0.4942,
+    "raw": {
+     "tp": 60,
+     "fp": 0,
+     "fn": 12
+    },
+    "by_type": {
+     "format": {
+      "precision_est": 1.0,
+      "recall_est": 0.6612
+     },
+     "range": {
+      "precision_est": 1.0,
+      "recall_est": 0.1468
+     },
+     "default": {
+      "precision_est": 1.0,
+      "recall_est": 0.7786
+     },
+     "enum": {
+      "precision_est": 1.0,
+      "recall_est": 1.0
+     }
+    }
+   },
+   "automatelab": {
+    "precision_est": 0.9697,
+    "recall_est": 0.4278,
+    "raw": {
+     "tp": 64,
+     "fp": 2,
+     "fn": 19
+    },
+    "by_type": {
+     "default": {
+      "precision_est": 0.9783,
+      "recall_est": 0.7872
+     },
+     "format": {
+      "precision_est": 1.0,
+      "recall_est": 0.121
+     },
+     "range": {
+      "precision_est": 1.0,
+      "recall_est": 0.5887
+     },
+     "enum": {
+      "precision_est": 0.0,
+      "recall_est": 0.0
+     }
+    }
+   },
+   "sample_precision": {
+    "k": 124,
+    "n": 126,
+    "wilson95": [
+     0.944,
+     0.9956
+    ]
+   }
+  },
+  "LLM rewriter (openai/gpt-5-mini)": {
+   "bfcl": {
+    "precision_est": 0.6364,
+    "recall_est": 0.9797,
+    "raw": {
+     "tp": 71,
+     "fp": 22,
+     "fn": 1
+    },
+    "by_type": {
+     "format": {
+      "precision_est": 0.468,
+      "recall_est": 0.9373
+     },
+     "range": {
+      "precision_est": 0.6787,
+      "recall_est": 1.0
+     },
+     "default": {
+      "precision_est": 1.0,
+      "recall_est": 1.0
+     },
+     "enum": {
+      "precision_est": 0.224,
+      "recall_est": 1.0
+     }
+    }
+   },
+   "automatelab": {
+    "precision_est": 0.6243,
+    "recall_est": 0.8611,
+    "raw": {
+     "tp": 81,
+     "fp": 14,
+     "fn": 2
+    },
+    "by_type": {
+     "default": {
+      "precision_est": 0.8011,
+      "recall_est": 1.0
+     },
+     "format": {
+      "precision_est": 0.4088,
+      "recall_est": 0.6218
+     },
+     "range": {
+      "precision_est": 1.0,
+      "recall_est": 0.9082
+     },
+     "required": {
+      "precision_est": 0.0,
+      "recall_est": null
+     },
+     "enum": {
+      "precision_est": 1.0,
+      "recall_est": 1.0
+     }
+    }
+   },
+   "sample_precision": {
+    "k": 152,
+    "n": 188,
+    "wilson95": [
+     0.7463,
+     0.8584
+    ]
+   }
+  }
+ }
+}

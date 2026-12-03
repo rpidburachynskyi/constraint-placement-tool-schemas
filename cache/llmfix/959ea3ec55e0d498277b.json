@@ -1,0 +1,40 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "restaurant_name",
+   "location",
+   "time",
+   "date"
+  ],
+  "properties": {
+   "restaurant_name": {
+    "type": "string",
+    "description": "The name of the restaurant where the table reservation will be made."
+   },
+   "location": {
+    "type": "string",
+    "description": "The city where the restaurant is located, in the format of 'City, State' (e.g., 'New York, NY').",
+    "pattern": "^[A-Za-z .'\\-]+,\\s*[A-Za-z]{2}$"
+   },
+   "time": {
+    "type": "string",
+    "description": "The tentative time for the restaurant reservation, in 24-hour format 'HH:MM' (e.g., '19:00' for 7 PM).",
+    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+   },
+   "number_of_seats": {
+    "type": "integer",
+    "description": "The number of seats to reserve at the restaurant.",
+    "default": 2
+   },
+   "date": {
+    "type": "string",
+    "description": "The tentative date for the restaurant reservation in ISO format 'YYYY-MM-DD' (e.g., '2021-08-15').",
+    "format": "date"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0014135
+}

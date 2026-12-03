@@ -1,0 +1,20 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "taxonomy": {
+    "type": "string",
+    "enum": [
+     "audioset-yamnet-521",
+     "audioset-panns-527",
+     "species"
+    ],
+    "default": "audioset-yamnet-521",
+    "description": "Taxonomy to query. Defaults to audioset-yamnet-521."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00045225
+}

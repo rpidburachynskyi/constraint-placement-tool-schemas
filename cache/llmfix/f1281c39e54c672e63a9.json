@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "xi-api-key": {
+    "type": "string",
+    "description": "Your API key. This is required by most endpoints to access our API programmatically. You can view your xi-api-key using the 'Profile' tab on the website."
+   }
+  },
+  "required": [
+   "xi-api-key"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00045925
+}

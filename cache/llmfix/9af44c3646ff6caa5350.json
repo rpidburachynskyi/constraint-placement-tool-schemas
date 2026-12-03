@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "version": {
+    "type": "string",
+    "description": "The release version of the project in semantic versioning format, such as '1.0.0'.",
+    "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+   }
+  },
+  "required": [
+   "version"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000764
+}

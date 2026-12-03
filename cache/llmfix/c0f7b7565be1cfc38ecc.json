@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "packageName": {
+    "type": "string",
+    "description": "The package name of the app to launch"
+   }
+  },
+  "required": [
+   "packageName"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00035925
+}

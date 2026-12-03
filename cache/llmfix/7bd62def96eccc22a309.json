@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "function": {
+    "type": "string",
+    "description": "The function to calculate the derivative of."
+   },
+   "value": {
+    "type": "integer",
+    "description": "The value where the derivative needs to be calculated at."
+   },
+   "function_variable": {
+    "type": "string",
+    "description": "The variable present in the function, for instance x or y, etc. Default is 'x'.",
+    "default": "x"
+   }
+  },
+  "required": [
+   "function",
+   "value"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00058125
+}

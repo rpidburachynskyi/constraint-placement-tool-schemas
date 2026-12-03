@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "key": {
+    "type": "string",
+    "description": "The key of the piece, e.g., C Major."
+   },
+   "tempo": {
+    "type": "integer",
+    "description": "Tempo of the piece in beats per minute."
+   },
+   "time_signature": {
+    "type": "string",
+    "description": "Time signature of the piece, e.g., 4/4. Default '4/4'",
+    "default": "4/4"
+   }
+  },
+  "required": [
+   "key",
+   "tempo"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000929
+}

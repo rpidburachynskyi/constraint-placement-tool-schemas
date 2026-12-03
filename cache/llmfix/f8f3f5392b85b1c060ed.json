@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "priceRange": {
+    "type": "string",
+    "description": "The price range you are willing to pay for the board game. E.g. $10-$20, $20-$30 etc. This is an optional parameter. Default to '$10-$20' if not specified.",
+    "default": "$10-$20"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0004635
+}

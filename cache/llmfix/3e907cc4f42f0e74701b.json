@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "page": {
+    "type": "integer",
+    "default": 1,
+    "minimum": 1,
+    "description": "The page number of the search results to return. Starts from 1."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00047375
+}

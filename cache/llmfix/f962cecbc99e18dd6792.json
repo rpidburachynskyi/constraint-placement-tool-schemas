@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "origin": {
+    "type": "string",
+    "description": "The departure full name of the city."
+   },
+   "destination": {
+    "type": "string",
+    "description": "The destination city."
+   },
+   "date": {
+    "type": "string",
+    "description": "The date when the journey should be, in the format of yyyy-mm-dd.",
+    "format": "date"
+   }
+  },
+  "required": [
+   "origin",
+   "destination",
+   "date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000603
+}

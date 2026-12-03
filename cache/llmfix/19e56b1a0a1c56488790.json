@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "title": {
+    "type": "string",
+    "description": "The map title should not exceed 16 characters. The content should be consistent with the information the map wants to convey and should be accurate, rich, creative, and attractive.",
+    "maxLength": 16
+   }
+  },
+  "required": [
+   "title"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00043125
+}

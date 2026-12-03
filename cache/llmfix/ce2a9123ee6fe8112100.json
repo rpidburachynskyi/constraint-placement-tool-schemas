@@ -1,0 +1,29 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "copyright_content",
+   "copyright_holder",
+   "confidence_score"
+  ],
+  "properties": {
+   "copyright_content": {
+    "type": "string",
+    "description": "The specific content that is claimed to be copyrighted."
+   },
+   "copyright_holder": {
+    "type": "string",
+    "description": "The name of the individual or organization that holds the copyright."
+   },
+   "confidence_score": {
+    "type": "number",
+    "description": "A decimal value representing the confidence score as a percentage, ranging from 0.0 to 100.0.",
+    "minimum": 0.0,
+    "maximum": 100.0
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00063275
+}

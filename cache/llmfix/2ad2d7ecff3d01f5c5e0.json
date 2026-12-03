@@ -1,0 +1,46 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "province_id"
+  ],
+  "properties": {
+   "avg_rating": {
+    "type": "number",
+    "description": "The average rating of the service provider's review score, ranging from 1.0 (very bad) to 5.0 (excellent) in increments of 0.5.",
+    "default": 3.0,
+    "minimum": 1.0,
+    "maximum": 5.0,
+    "multipleOf": 0.5
+   },
+   "province_id": {
+    "type": "integer",
+    "description": "The unique identifier for a province. For example, 1 represents Bangkok, 2 for Chiang Mai, 3 for Chonburi."
+   },
+   "districts_name": {
+    "description": "The name of the district in the format of 'District, Province'. If not specified, the search will include all districts within the province.",
+    "default": "All districts",
+    "anyOf": [
+     {
+      "type": "string",
+      "pattern": "^[^,]+,\\s*[^,]+$"
+     },
+     {
+      "const": "All districts"
+     }
+    ]
+   },
+   "service_id": {
+    "type": [
+     "integer",
+     "null"
+    ],
+    "description": "The unique identifier for the type of service being offered. For example, 1 for cleaning service, 2 for ironing service, 3 for deep cleaning service.",
+    "default": null
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00162775
+}

@@ -1,0 +1,6596 @@
+[
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 56,
+  "annotator": "J",
+  "items": [
+   {
+    "item": "F000",
+    "constraints": []
+   },
+   {
+    "item": "F001",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F002",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "'Use this OR the individual fields' is about which fields to send, not the value format, so the ISO 8601 format still applies to every call."
+   },
+   {
+    "item": "F003",
+    "constraints": []
+   },
+   {
+    "item": "F004",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F005",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F006",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     }
+    ],
+    "doubt": "The 'For get: <=0 defaults to 200' default is conditional, so I left it out. 'Max 200' is stated with no condition."
+   },
+   {
+    "item": "F007",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F008",
+    "constraints": [],
+    "doubt": "'required by most endpoints' is conditional, so it is not a required constraint."
+   },
+   {
+    "item": "F009",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+     }
+    ]
+   },
+   {
+    "item": "F010",
+    "constraints": [],
+    "doubt": "'valid JSON string' is excluded by the guidelines."
+   },
+   {
+    "item": "F011",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 3600
+     }
+    ]
+   },
+   {
+    "item": "F012",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F013",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     },
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F014",
+    "constraints": []
+   },
+   {
+    "item": "F015",
+    "constraints": [],
+    "doubt": "The 'Country Name' format cannot be checked by machine."
+   },
+   {
+    "item": "F016",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}:\\d{2}$"
+     }
+    ],
+    "doubt": "'Used by: time' limits which action uses the field, but the HH:MM:SS format applies whenever a value is given."
+   },
+   {
+    "item": "F017",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "The 'http://user:password@host:port' template is a URI, but it is close to a composite free-text format."
+   },
+   {
+    "item": "F018",
+    "constraints": []
+   },
+   {
+    "item": "F019",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "miles"
+     }
+    ],
+    "doubt": "The schema marks the field as required, yet the description gives a default."
+   },
+   {
+    "item": "F020",
+    "constraints": []
+   },
+   {
+    "item": "F021",
+    "constraints": []
+   },
+   {
+    "item": "F022",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "'Required for search action' is conditional, so I left it out. 'ISO 8601' could also mean date-time."
+   },
+   {
+    "item": "F023",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "'LinkedIn profile URL' implies a URI. The URL itself is only an example."
+   },
+   {
+    "item": "F024",
+    "constraints": [],
+    "doubt": "The list is non-exhaustive ('etc.')."
+   },
+   {
+    "item": "F025",
+    "constraints": []
+   },
+   {
+    "item": "F026",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F027",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "air"
+     }
+    ]
+   },
+   {
+    "item": "F028",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "exclusiveMinimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F029",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "USD"
+     }
+    ]
+   },
+   {
+    "item": "F030",
+    "constraints": []
+   },
+   {
+    "item": "F031",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.05
+     }
+    ]
+   },
+   {
+    "item": "F032",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10000
+     }
+    ]
+   },
+   {
+    "item": "F033",
+    "constraints": [],
+    "doubt": "The default is descriptive (user ID) with no literal value."
+   },
+   {
+    "item": "F034",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F035",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F036",
+    "constraints": []
+   },
+   {
+    "item": "F037",
+    "constraints": [],
+    "doubt": "The default is descriptive (current directory) with no literal value."
+   },
+   {
+    "item": "F038",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "compact"
+     }
+    ]
+   },
+   {
+    "item": "F039",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}$"
+     }
+    ]
+   },
+   {
+    "item": "F040",
+    "constraints": []
+   },
+   {
+    "item": "F041",
+    "constraints": []
+   },
+   {
+    "item": "F042",
+    "constraints": []
+   },
+   {
+    "item": "F043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F044",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F045",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F046",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F047",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F048",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F049",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F050",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "F051",
+    "constraints": [],
+    "doubt": "The 'dontcare' sentinel breaks the YYYY-MM-DD format, and the schema already encodes the default."
+   },
+   {
+    "item": "F052",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format."
+   },
+   {
+    "item": "F053",
+    "constraints": []
+   },
+   {
+    "item": "F054",
+    "constraints": []
+   },
+   {
+    "item": "F055",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 56,
+  "annotator": "K",
+  "items": [
+   {
+    "item": "F000",
+    "constraints": []
+   },
+   {
+    "item": "F001",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ],
+    "doubt": "Prefix 'save_all_dirty:' names the action the flag belongs to; default itself is stated unconditionally."
+   },
+   {
+    "item": "F002",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F003",
+    "constraints": []
+   },
+   {
+    "item": "F004",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F005",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F006",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     }
+    ],
+    "doubt": "'<=0 defaults to 200' is conditional on get; not listed."
+   },
+   {
+    "item": "F007",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F008",
+    "constraints": [],
+    "doubt": "'required by most endpoints' is not unconditional."
+   },
+   {
+    "item": "F009",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F010",
+    "constraints": [],
+    "doubt": "'valid JSON string' excluded by guidelines."
+   },
+   {
+    "item": "F011",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 3600
+     }
+    ]
+   },
+   {
+    "item": "F012",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F013",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     },
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F014",
+    "constraints": []
+   },
+   {
+    "item": "F015",
+    "constraints": []
+   },
+   {
+    "item": "F016",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}:\\d{2}$"
+     }
+    ],
+    "doubt": "'Used by: time' limits when the parameter is used, but the format holds whenever it is supplied."
+   },
+   {
+    "item": "F017",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ]
+   },
+   {
+    "item": "F018",
+    "constraints": []
+   },
+   {
+    "item": "F019",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "miles"
+     }
+    ],
+    "doubt": "Parameter is required in the schema, yet the description gives a concrete default."
+   },
+   {
+    "item": "F020",
+    "constraints": []
+   },
+   {
+    "item": "F021",
+    "constraints": []
+   },
+   {
+    "item": "F022",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "'Required for search action' is conditional, not listed; ISO 8601 'date' could also be date-time."
+   },
+   {
+    "item": "F023",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ]
+   },
+   {
+    "item": "F024",
+    "constraints": []
+   },
+   {
+    "item": "F025",
+    "constraints": []
+   },
+   {
+    "item": "F026",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F027",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "air"
+     }
+    ]
+   },
+   {
+    "item": "F028",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "exclusiveMinimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F029",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "USD"
+     }
+    ]
+   },
+   {
+    "item": "F030",
+    "constraints": []
+   },
+   {
+    "item": "F031",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.05
+     }
+    ]
+   },
+   {
+    "item": "F032",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10000
+     }
+    ]
+   },
+   {
+    "item": "F033",
+    "constraints": []
+   },
+   {
+    "item": "F034",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F035",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F036",
+    "constraints": []
+   },
+   {
+    "item": "F037",
+    "constraints": []
+   },
+   {
+    "item": "F038",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "compact"
+     }
+    ]
+   },
+   {
+    "item": "F039",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}$"
+     }
+    ]
+   },
+   {
+    "item": "F040",
+    "constraints": []
+   },
+   {
+    "item": "F041",
+    "constraints": []
+   },
+   {
+    "item": "F042",
+    "constraints": []
+   },
+   {
+    "item": "F043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F044",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F045",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F046",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F047",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F048",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F049",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F050",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "F051",
+    "constraints": [],
+    "doubt": "The YYYY-MM-DD format is broken by the sentinel 'dontcare' (same reasoning as the sentinel rule for ranges); the default is already in the schema."
+   },
+   {
+    "item": "F052",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format, excluded."
+   },
+   {
+    "item": "F053",
+    "constraints": []
+   },
+   {
+    "item": "F054",
+    "constraints": []
+   },
+   {
+    "item": "F055",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 1,
+  "to": 56,
+  "annotator": "L",
+  "items": [
+   {
+    "item": "F000",
+    "constraints": []
+   },
+   {
+    "item": "F001",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ],
+    "doubt": "Prefix 'save_all_dirty:' names the action it is used by; the default itself is stated without condition."
+   },
+   {
+    "item": "F002",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "'Use this OR the individual fields' is a conditional requirement, so it is not listed."
+   },
+   {
+    "item": "F003",
+    "constraints": []
+   },
+   {
+    "item": "F004",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F005",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F006",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     }
+    ],
+    "doubt": "The per-action rules (list: 0 omits; get: <=0 defaults to 200) are conditional and left out."
+   },
+   {
+    "item": "F007",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F008",
+    "constraints": [],
+    "doubt": "'required by most endpoints' does not hold for every call."
+   },
+   {
+    "item": "F009",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+     }
+    ]
+   },
+   {
+    "item": "F010",
+    "constraints": [],
+    "doubt": "'valid JSON string' is excluded by the guidelines."
+   },
+   {
+    "item": "F011",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 3600
+     }
+    ]
+   },
+   {
+    "item": "F012",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F013",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     },
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F014",
+    "constraints": []
+   },
+   {
+    "item": "F015",
+    "constraints": [],
+    "doubt": "'Country Name' is free text, not a checkable format."
+   },
+   {
+    "item": "F016",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}:\\d{2}$"
+     }
+    ],
+    "doubt": "'Used by: time' and 'OR clockTime' affect only whether the value is required; the format applies whenever the value is given."
+   },
+   {
+    "item": "F017",
+    "constraints": [],
+    "doubt": "The proxy template 'http://user:password@host:port' is a composite format; it could count as format uri, but it is left out to stay strict."
+   },
+   {
+    "item": "F018",
+    "constraints": []
+   },
+   {
+    "item": "F019",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "miles"
+     }
+    ]
+   },
+   {
+    "item": "F020",
+    "constraints": []
+   },
+   {
+    "item": "F021",
+    "constraints": []
+   },
+   {
+    "item": "F022",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "'Required for search action' is conditional and left out. ISO 8601 could also mean date-time."
+   },
+   {
+    "item": "F023",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "'Pass this OR apollo_id' is conditional and left out."
+   },
+   {
+    "item": "F024",
+    "constraints": [],
+    "doubt": "The list of units ends in 'etc.', so it is not exhaustive."
+   },
+   {
+    "item": "F025",
+    "constraints": []
+   },
+   {
+    "item": "F026",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F027",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "air"
+     }
+    ]
+   },
+   {
+    "item": "F028",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "exclusiveMinimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F029",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "USD"
+     }
+    ]
+   },
+   {
+    "item": "F030",
+    "constraints": []
+   },
+   {
+    "item": "F031",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.05
+     }
+    ]
+   },
+   {
+    "item": "F032",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10000
+     }
+    ]
+   },
+   {
+    "item": "F033",
+    "constraints": []
+   },
+   {
+    "item": "F034",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 7
+     }
+    ]
+   },
+   {
+    "item": "F035",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F036",
+    "constraints": []
+   },
+   {
+    "item": "F037",
+    "constraints": [],
+    "doubt": "'current directory' is a descriptive default, not a literal value."
+   },
+   {
+    "item": "F038",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "compact"
+     }
+    ]
+   },
+   {
+    "item": "F039",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}:\\d{2}$"
+     }
+    ]
+   },
+   {
+    "item": "F040",
+    "constraints": []
+   },
+   {
+    "item": "F041",
+    "constraints": []
+   },
+   {
+    "item": "F042",
+    "constraints": []
+   },
+   {
+    "item": "F043",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F044",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F045",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F046",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F047",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F048",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F049",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F050",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "ethereum"
+     }
+    ]
+   },
+   {
+    "item": "F051",
+    "constraints": [],
+    "doubt": "The 'YYYY-MM-DD' format is broken by the sentinel value 'dontcare', so it is left out; the default is already in the schema."
+   },
+   {
+    "item": "F052",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format, which the guidelines exclude."
+   },
+   {
+    "item": "F053",
+    "constraints": []
+   },
+   {
+    "item": "F054",
+    "constraints": []
+   },
+   {
+    "item": "F055",
+    "constraints": []
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 57,
+  "to": 112,
+  "annotator": "J",
+  "items": [
+   {
+    "item": "F056",
+    "constraints": []
+   },
+   {
+    "item": "F057",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ],
+    "doubt": "Schema type is string, so a numeric maximum would not be enforced as written; the description still says 'Can not exceed 100' with no condition."
+   },
+   {
+    "item": "F058",
+    "constraints": [],
+    "doubt": "'typically in the format major.minor.patch' is soft advice."
+   },
+   {
+    "item": "F059",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": -9.81
+     }
+    ]
+   },
+   {
+    "item": "F060",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F061",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "The default is descriptive (current date), so it is not listed."
+   },
+   {
+    "item": "F062",
+    "constraints": []
+   },
+   {
+    "item": "F063",
+    "constraints": []
+   },
+   {
+    "item": "F064",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format."
+   },
+   {
+    "item": "F065",
+    "constraints": [],
+    "doubt": "The schema already has a default; the description gives no literal default."
+   },
+   {
+    "item": "F066",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 24
+     }
+    ],
+    "doubt": "'24 hour format' gives no explicit numeric bounds, so no range is listed."
+   },
+   {
+    "item": "F067",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F068",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "ISO 8601 could also mean date. 'max 180 days' is a relative bound that cannot be checked from the value alone. Required is already in the schema."
+   },
+   {
+    "item": "F069",
+    "constraints": [],
+    "doubt": "Only an example is given."
+   },
+   {
+    "item": "F070",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F071",
+    "constraints": []
+   },
+   {
+    "item": "F072",
+    "constraints": [],
+    "doubt": "The enum is already in the schema."
+   },
+   {
+    "item": "F073",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F074",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "The template is 'https://{hostname}/path'; listed as uri. A pattern ^https:// is also possible."
+   },
+   {
+    "item": "F075",
+    "constraints": []
+   },
+   {
+    "item": "F076",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "summary"
+     }
+    ]
+   },
+   {
+    "item": "F077",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F078",
+    "constraints": [],
+    "doubt": "The fallback is descriptive and the schema already encodes the structure."
+   },
+   {
+    "item": "F079",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "F080",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Yearly"
+     }
+    ]
+   },
+   {
+    "item": "F081",
+    "constraints": []
+   },
+   {
+    "item": "F082",
+    "constraints": [],
+    "doubt": "The enum and the default 'dontcare' are already in the schema."
+   },
+   {
+    "item": "F083",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F084",
+    "constraints": []
+   },
+   {
+    "item": "F085",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F086",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "vacuum"
+     }
+    ]
+   },
+   {
+    "item": "F087",
+    "constraints": [],
+    "doubt": "Only examples are given ('E.g.', 'etc.')."
+   },
+   {
+    "item": "F088",
+    "constraints": [],
+    "doubt": "This implies a choice between thinking and feeling, but gives no exact literal values."
+   },
+   {
+    "item": "F089",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ],
+    "doubt": "The email format is implied by 'The email address' rather than stated as a format, and it conflicts with the quoted empty default."
+   },
+   {
+    "item": "F090",
+    "constraints": []
+   },
+   {
+    "item": "F091",
+    "constraints": []
+   },
+   {
+    "item": "F092",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       8453,
+       130,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F093",
+    "constraints": [],
+    "doubt": "'City, Country' is a composite free-text format; 'in English' cannot be checked."
+   },
+   {
+    "item": "F094",
+    "constraints": [],
+    "doubt": "A clock face implies 1-12, but no bounds are stated."
+   },
+   {
+    "item": "F095",
+    "constraints": []
+   },
+   {
+    "item": "F096",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F097",
+    "constraints": []
+   },
+   {
+    "item": "F098",
+    "constraints": [],
+    "doubt": "Required only for car loans (conditional); 2023 is an example."
+   },
+   {
+    "item": "F099",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F100",
+    "constraints": [],
+    "doubt": "The default '24h' is in a different unit than ms (it would be 86400000); left out to stay strict."
+   },
+   {
+    "item": "F101",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F102",
+    "constraints": []
+   },
+   {
+    "item": "F103",
+    "constraints": []
+   },
+   {
+    "item": "F104",
+    "constraints": []
+   },
+   {
+    "item": "F105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F106",
+    "constraints": [],
+    "doubt": "'default database' describes the role of the value, not a default for the parameter."
+   },
+   {
+    "item": "F107",
+    "constraints": [],
+    "doubt": "Required is already in the schema."
+   },
+   {
+    "item": "F108",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F109",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "{}"
+     }
+    ]
+   },
+   {
+    "item": "F110",
+    "constraints": []
+   },
+   {
+    "item": "F111",
+    "constraints": [],
+    "doubt": "The values are examples; the default is descriptive and the schema already has default []."
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 57,
+  "to": 112,
+  "annotator": "K",
+  "items": [
+   {
+    "item": "F056",
+    "constraints": []
+   },
+   {
+    "item": "F057",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ],
+    "doubt": "Schema type is string but the description gives a numeric cap; 'returns all secrets' is a descriptive default, not a literal value"
+   },
+   {
+    "item": "F058",
+    "constraints": [],
+    "doubt": "'typically' format, so it is soft"
+   },
+   {
+    "item": "F059",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": -9.81
+     }
+    ]
+   },
+   {
+    "item": "F060",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F061",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "The default 'current date' is descriptive, so it is not listed"
+   },
+   {
+    "item": "F062",
+    "constraints": []
+   },
+   {
+    "item": "F063",
+    "constraints": []
+   },
+   {
+    "item": "F064",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format"
+   },
+   {
+    "item": "F065",
+    "constraints": []
+   },
+   {
+    "item": "F066",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 24
+     }
+    ]
+   },
+   {
+    "item": "F067",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F068",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "'mandatory' is already required in the schema; 'max 180 days' is a relative bound in a different unit"
+   },
+   {
+    "item": "F069",
+    "constraints": []
+   },
+   {
+    "item": "F070",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F071",
+    "constraints": []
+   },
+   {
+    "item": "F072",
+    "constraints": [],
+    "doubt": "The enum is already encoded in the schema"
+   },
+   {
+    "item": "F073",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F074",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "The 'https://{hostname}/path' template implies a URI; borderline"
+   },
+   {
+    "item": "F075",
+    "constraints": []
+   },
+   {
+    "item": "F076",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "summary"
+     }
+    ]
+   },
+   {
+    "item": "F077",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F078",
+    "constraints": []
+   },
+   {
+    "item": "F079",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "F080",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Yearly"
+     }
+    ]
+   },
+   {
+    "item": "F081",
+    "constraints": []
+   },
+   {
+    "item": "F082",
+    "constraints": []
+   },
+   {
+    "item": "F083",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 10
+     }
+    ],
+    "doubt": "'up to 10 domain and/or keyword entities' per target, read as maxItems on this array"
+   },
+   {
+    "item": "F084",
+    "constraints": []
+   },
+   {
+    "item": "F085",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F086",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "vacuum"
+     }
+    ]
+   },
+   {
+    "item": "F087",
+    "constraints": [],
+    "doubt": "Only example regions are given"
+   },
+   {
+    "item": "F088",
+    "constraints": [],
+    "doubt": "'between thinking and feeling' may imply an enum, but no closed literal value list is given"
+   },
+   {
+    "item": "F089",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F090",
+    "constraints": []
+   },
+   {
+    "item": "F091",
+    "constraints": []
+   },
+   {
+    "item": "F092",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       8453,
+       130,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F093",
+    "constraints": [],
+    "doubt": "'City, Country' is a composite free-text format; 'must be in English' cannot be checked"
+   },
+   {
+    "item": "F094",
+    "constraints": [],
+    "doubt": "'Clock face' implies 1-12 but no bound is stated"
+   },
+   {
+    "item": "F095",
+    "constraints": []
+   },
+   {
+    "item": "F096",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F097",
+    "constraints": []
+   },
+   {
+    "item": "F098",
+    "constraints": [],
+    "doubt": "Conditionally required (auto credit only); 2023 is an example"
+   },
+   {
+    "item": "F099",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F100",
+    "constraints": [],
+    "doubt": "Default '24h' is in a different unit than ms; 86400000 is not stated literally"
+   },
+   {
+    "item": "F101",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F102",
+    "constraints": []
+   },
+   {
+    "item": "F103",
+    "constraints": []
+   },
+   {
+    "item": "F104",
+    "constraints": []
+   },
+   {
+    "item": "F105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F106",
+    "constraints": [],
+    "doubt": "'default database' is semantic, not a default value"
+   },
+   {
+    "item": "F107",
+    "constraints": [],
+    "doubt": "Required is already in the schema"
+   },
+   {
+    "item": "F108",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F109",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "{}"
+     }
+    ]
+   },
+   {
+    "item": "F110",
+    "constraints": []
+   },
+   {
+    "item": "F111",
+    "constraints": [],
+    "doubt": "'Defaults to all available types' is descriptive, and the schema already has default []"
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 57,
+  "to": 112,
+  "annotator": "L",
+  "items": [
+   {
+    "item": "F056",
+    "constraints": []
+   },
+   {
+    "item": "F057",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ],
+    "doubt": "Schema type is string while the bound is numeric; 'returns all if not provided' is not a literal default."
+   },
+   {
+    "item": "F058",
+    "constraints": [],
+    "doubt": "'typically in the format major.minor.patch' is soft."
+   },
+   {
+    "item": "F059",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": -9.81
+     }
+    ]
+   },
+   {
+    "item": "F060",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F061",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "Default 'current date' is descriptive, not a literal value."
+   },
+   {
+    "item": "F062",
+    "constraints": []
+   },
+   {
+    "item": "F063",
+    "constraints": []
+   },
+   {
+    "item": "F064",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format."
+   },
+   {
+    "item": "F065",
+    "constraints": []
+   },
+   {
+    "item": "F066",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 24
+     }
+    ],
+    "doubt": "'24 hour format' implies 0-24 but states no explicit bounds."
+   },
+   {
+    "item": "F067",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F068",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ],
+    "doubt": "'max 180 days' is relative to the current time, so it is not a static bound. Required is already in the schema."
+   },
+   {
+    "item": "F069",
+    "constraints": []
+   },
+   {
+    "item": "F070",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F071",
+    "constraints": []
+   },
+   {
+    "item": "F072",
+    "constraints": []
+   },
+   {
+    "item": "F073",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F074",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uri"
+     }
+    ],
+    "doubt": "The 'https://{hostname}/path' template is stated with 'should'."
+   },
+   {
+    "item": "F075",
+    "constraints": []
+   },
+   {
+    "item": "F076",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "summary"
+     }
+    ]
+   },
+   {
+    "item": "F077",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F078",
+    "constraints": []
+   },
+   {
+    "item": "F079",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "dbo"
+     }
+    ]
+   },
+   {
+    "item": "F080",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Yearly"
+     }
+    ]
+   },
+   {
+    "item": "F081",
+    "constraints": []
+   },
+   {
+    "item": "F082",
+    "constraints": []
+   },
+   {
+    "item": "F083",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F084",
+    "constraints": []
+   },
+   {
+    "item": "F085",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F086",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "vacuum"
+     }
+    ]
+   },
+   {
+    "item": "F087",
+    "constraints": []
+   },
+   {
+    "item": "F088",
+    "constraints": [],
+    "doubt": "'between thinking and feeling' does not explicitly give a closed list of values."
+   },
+   {
+    "item": "F089",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "email"
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F090",
+    "constraints": []
+   },
+   {
+    "item": "F091",
+    "constraints": []
+   },
+   {
+    "item": "F092",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       8453,
+       130,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F093",
+    "constraints": [],
+    "doubt": "'City, Country' is a composite format; 'in English' is not checkable."
+   },
+   {
+    "item": "F094",
+    "constraints": []
+   },
+   {
+    "item": "F095",
+    "constraints": []
+   },
+   {
+    "item": "F096",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F097",
+    "constraints": []
+   },
+   {
+    "item": "F098",
+    "constraints": []
+   },
+   {
+    "item": "F099",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F100",
+    "constraints": [],
+    "doubt": "The default '24h' is in a different unit than ms (it would be 86400000). Left out."
+   },
+   {
+    "item": "F101",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F102",
+    "constraints": []
+   },
+   {
+    "item": "F103",
+    "constraints": []
+   },
+   {
+    "item": "F104",
+    "constraints": []
+   },
+   {
+    "item": "F105",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F106",
+    "constraints": []
+   },
+   {
+    "item": "F107",
+    "constraints": []
+   },
+   {
+    "item": "F108",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F109",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "{}"
+     }
+    ]
+   },
+   {
+    "item": "F110",
+    "constraints": []
+   },
+   {
+    "item": "F111",
+    "constraints": [],
+    "doubt": "'all available types' is a descriptive default, and the schema already has default []."
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 113,
+  "to": 168,
+  "annotator": "J",
+  "items": [
+   {
+    "item": "F112",
+    "constraints": []
+   },
+   {
+    "item": "F113",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F114",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F115",
+    "constraints": []
+   },
+   {
+    "item": "F116",
+    "constraints": [],
+    "doubt": "'City, State' composite free-text format; two-letter state rule applies only to the State variant"
+   },
+   {
+    "item": "F117",
+    "constraints": []
+   },
+   {
+    "item": "F118",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F119",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F120",
+    "constraints": []
+   },
+   {
+    "item": "F121",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F122",
+    "constraints": []
+   },
+   {
+    "item": "F123",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F124",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F125",
+    "constraints": []
+   },
+   {
+    "item": "F126",
+    "constraints": [],
+    "doubt": "'City, State' composite free-text format"
+   },
+   {
+    "item": "F127",
+    "constraints": []
+   },
+   {
+    "item": "F128",
+    "constraints": []
+   },
+   {
+    "item": "F129",
+    "constraints": [],
+    "doubt": "'hex or decimal' could be a pattern, but the hex notation is unspecified"
+   },
+   {
+    "item": "F130",
+    "constraints": []
+   },
+   {
+    "item": "F131",
+    "constraints": []
+   },
+   {
+    "item": "F132",
+    "constraints": []
+   },
+   {
+    "item": "F133",
+    "constraints": []
+   },
+   {
+    "item": "F134",
+    "constraints": []
+   },
+   {
+    "item": "F135",
+    "constraints": []
+   },
+   {
+    "item": "F136",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F137",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 2
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F138",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.5
+     }
+    ],
+    "doubt": "probability implies 0..1 but bounds not stated explicitly"
+   },
+   {
+    "item": "F139",
+    "constraints": []
+   },
+   {
+    "item": "F140",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F141",
+    "constraints": [],
+    "doubt": "examples allow 'Name <email>' form, so plain email format would not hold"
+   },
+   {
+    "item": "F142",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 50
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F143",
+    "constraints": []
+   },
+   {
+    "item": "F144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "audioset-yamnet-521"
+     }
+    ]
+   },
+   {
+    "item": "F145",
+    "constraints": []
+   },
+   {
+    "item": "F146",
+    "constraints": []
+   },
+   {
+    "item": "F147",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F148",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F149",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F150",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ],
+    "doubt": "literal empty string quoted as default, though not in the enum"
+   },
+   {
+    "item": "F151",
+    "constraints": []
+   },
+   {
+    "item": "F152",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F154",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "latest"
+     }
+    ]
+   },
+   {
+    "item": "F155",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "black"
+     }
+    ]
+   },
+   {
+    "item": "F156",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F157",
+    "constraints": []
+   },
+   {
+    "item": "F158",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F159",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F160",
+    "constraints": []
+   },
+   {
+    "item": "F161",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^https://[^/]+/sedgeapi/v1/cisco-nir/api/api/v1/anomalies/summary$"
+     }
+    ],
+    "doubt": "worded as 'should follow'; template with {ip} placeholder"
+   },
+   {
+    "item": "F162",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "main"
+     }
+    ]
+   },
+   {
+    "item": "F163",
+    "constraints": []
+   },
+   {
+    "item": "F164",
+    "constraints": [],
+    "doubt": "'Used by: modify_children. Default: false.' scoped to one action, treated as conditional"
+   },
+   {
+    "item": "F165",
+    "constraints": [],
+    "doubt": "'City, State' composite free-text format"
+   },
+   {
+    "item": "F166",
+    "constraints": [],
+    "doubt": "hostname-or-IP is a composite format given only by examples"
+   },
+   {
+    "item": "F167",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 113,
+  "to": 168,
+  "annotator": "K",
+  "items": [
+   {
+    "item": "F112",
+    "constraints": []
+   },
+   {
+    "item": "F113",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F114",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F115",
+    "constraints": []
+   },
+   {
+    "item": "F116",
+    "constraints": [],
+    "doubt": "'City, State' / 'City, Country' is a composite free-text format; two-letter state abbreviation needs judgement"
+   },
+   {
+    "item": "F117",
+    "constraints": []
+   },
+   {
+    "item": "F118",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F119",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F120",
+    "constraints": []
+   },
+   {
+    "item": "F121",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F122",
+    "constraints": []
+   },
+   {
+    "item": "F123",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F124",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F125",
+    "constraints": []
+   },
+   {
+    "item": "F126",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format"
+   },
+   {
+    "item": "F127",
+    "constraints": []
+   },
+   {
+    "item": "F128",
+    "constraints": []
+   },
+   {
+    "item": "F129",
+    "constraints": [],
+    "doubt": "'hex or decimal' is two alternative formats; not a single fixed format"
+   },
+   {
+    "item": "F130",
+    "constraints": []
+   },
+   {
+    "item": "F131",
+    "constraints": []
+   },
+   {
+    "item": "F132",
+    "constraints": []
+   },
+   {
+    "item": "F133",
+    "constraints": []
+   },
+   {
+    "item": "F134",
+    "constraints": []
+   },
+   {
+    "item": "F135",
+    "constraints": []
+   },
+   {
+    "item": "F136",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F137",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 2
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F138",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.5
+     }
+    ]
+   },
+   {
+    "item": "F139",
+    "constraints": []
+   },
+   {
+    "item": "F140",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F141",
+    "constraints": [],
+    "doubt": "Only examples; also allows 'Name <email>' form, so not plain email format"
+   },
+   {
+    "item": "F142",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 50
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F143",
+    "constraints": []
+   },
+   {
+    "item": "F144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "audioset-yamnet-521"
+     }
+    ]
+   },
+   {
+    "item": "F145",
+    "constraints": []
+   },
+   {
+    "item": "F146",
+    "constraints": []
+   },
+   {
+    "item": "F147",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F148",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F149",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F150",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ],
+    "doubt": "Literal '' quoted as default, though '' is not in the schema enum"
+   },
+   {
+    "item": "F151",
+    "constraints": []
+   },
+   {
+    "item": "F152",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F154",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "latest"
+     }
+    ]
+   },
+   {
+    "item": "F155",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "black"
+     }
+    ]
+   },
+   {
+    "item": "F156",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F157",
+    "constraints": []
+   },
+   {
+    "item": "F158",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F159",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F160",
+    "constraints": []
+   },
+   {
+    "item": "F161",
+    "constraints": [],
+    "doubt": "URL template with {ip} placeholder stated with 'should'; could be a pattern but is soft-worded, left out"
+   },
+   {
+    "item": "F162",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "main"
+     }
+    ]
+   },
+   {
+    "item": "F163",
+    "constraints": []
+   },
+   {
+    "item": "F164",
+    "constraints": [],
+    "doubt": "'Used by: modify_children. Default: false' is tied to one action, treated as conditional"
+   },
+   {
+    "item": "F165",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format"
+   },
+   {
+    "item": "F166",
+    "constraints": [],
+    "doubt": "hostname or IP: two alternatives, not one fixed format"
+   },
+   {
+    "item": "F167",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 113,
+  "to": 168,
+  "annotator": "L",
+  "items": [
+   {
+    "item": "F112",
+    "constraints": []
+   },
+   {
+    "item": "F113",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "item": "F114",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Monday"
+     }
+    ]
+   },
+   {
+    "item": "F115",
+    "constraints": []
+   },
+   {
+    "item": "F116",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format; the two-letter state rule covers only part of the value"
+   },
+   {
+    "item": "F117",
+    "constraints": []
+   },
+   {
+    "item": "F118",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F119",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F120",
+    "constraints": []
+   },
+   {
+    "item": "F121",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F122",
+    "constraints": []
+   },
+   {
+    "item": "F123",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F124",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F125",
+    "constraints": []
+   },
+   {
+    "item": "F126",
+    "constraints": []
+   },
+   {
+    "item": "F127",
+    "constraints": []
+   },
+   {
+    "item": "F128",
+    "constraints": []
+   },
+   {
+    "item": "F129",
+    "constraints": []
+   },
+   {
+    "item": "F130",
+    "constraints": []
+   },
+   {
+    "item": "F131",
+    "constraints": []
+   },
+   {
+    "item": "F132",
+    "constraints": []
+   },
+   {
+    "item": "F133",
+    "constraints": []
+   },
+   {
+    "item": "F134",
+    "constraints": []
+   },
+   {
+    "item": "F135",
+    "constraints": []
+   },
+   {
+    "item": "F136",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F137",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minItems",
+      "value": 2
+     },
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F138",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.5
+     }
+    ]
+   },
+   {
+    "item": "F139",
+    "constraints": []
+   },
+   {
+    "item": "F140",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F141",
+    "constraints": [],
+    "doubt": "the examples include a 'Name <email>' form, so a strict email format is not stated"
+   },
+   {
+    "item": "F142",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 50
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F143",
+    "constraints": []
+   },
+   {
+    "item": "F144",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "audioset-yamnet-521"
+     }
+    ]
+   },
+   {
+    "item": "F145",
+    "constraints": []
+   },
+   {
+    "item": "F146",
+    "constraints": []
+   },
+   {
+    "item": "F147",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F148",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F149",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F150",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ],
+    "doubt": "the default '' is quoted literally but is not in the schema enum"
+   },
+   {
+    "item": "F151",
+    "constraints": []
+   },
+   {
+    "item": "F152",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F153",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F154",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "latest"
+     }
+    ]
+   },
+   {
+    "item": "F155",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "black"
+     }
+    ]
+   },
+   {
+    "item": "F156",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F157",
+    "constraints": []
+   },
+   {
+    "item": "F158",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "item": "F159",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F160",
+    "constraints": []
+   },
+   {
+    "item": "F161",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^https://[^/]+/sedgeapi/v1/cisco-nir/api/api/v1/anomalies/summary$"
+     }
+    ],
+    "doubt": "it says 'should follow the format', which is close to soft wording, but the template is fixed and checkable"
+   },
+   {
+    "item": "F162",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "main"
+     }
+    ]
+   },
+   {
+    "item": "F163",
+    "constraints": []
+   },
+   {
+    "item": "F164",
+    "constraints": [],
+    "doubt": "'Used by: modify_children' ties the parameter, and so its default false, to one operation, which makes it conditional"
+   },
+   {
+    "item": "F165",
+    "constraints": []
+   },
+   {
+    "item": "F166",
+    "constraints": [],
+    "doubt": "'hostname or IP address' is a mix of two formats, and hostname is not one of the listed formats"
+   },
+   {
+    "item": "F167",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 169,
+  "to": 224,
+  "annotator": "J",
+  "items": [
+   {
+    "item": "F168",
+    "constraints": [],
+    "doubt": "ISO 639-1 two-letter code is a code list, not one of the listed date/time/email/uuid/uri formats; left out"
+   },
+   {
+    "item": "F169",
+    "constraints": []
+   },
+   {
+    "item": "F170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F171",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F172",
+    "constraints": []
+   },
+   {
+    "item": "F173",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F174",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F175",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "static"
+     }
+    ],
+    "doubt": "'static' or 'dynamic' given with e.g., so not an enum"
+   },
+   {
+    "item": "F176",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F177",
+    "constraints": []
+   },
+   {
+    "item": "F178",
+    "constraints": []
+   },
+   {
+    "item": "F179",
+    "constraints": []
+   },
+   {
+    "item": "F180",
+    "constraints": [],
+    "doubt": "100-page cap is about behaviour, not the boolean value"
+   },
+   {
+    "item": "F181",
+    "constraints": []
+   },
+   {
+    "item": "F182",
+    "constraints": []
+   },
+   {
+    "item": "F183",
+    "constraints": []
+   },
+   {
+    "item": "F184",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "desc"
+     }
+    ]
+   },
+   {
+    "item": "F185",
+    "constraints": []
+   },
+   {
+    "item": "F186",
+    "constraints": [],
+    "doubt": "default true is scoped to the save_dirty action, so it is conditional"
+   },
+   {
+    "item": "F187",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "default"
+     }
+    ]
+   },
+   {
+    "item": "F188",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F189",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 700
+     },
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "max 10 words per phrase is not expressible as a standard keyword; required already in schema"
+   },
+   {
+    "item": "F190",
+    "constraints": []
+   },
+   {
+    "item": "F191",
+    "constraints": []
+   },
+   {
+    "item": "F192",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F193",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F194",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F195",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 1000
+     }
+    ]
+   },
+   {
+    "item": "F196",
+    "constraints": []
+   },
+   {
+    "item": "F197",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "index"
+     }
+    ]
+   },
+   {
+    "item": "F198",
+    "constraints": []
+   },
+   {
+    "item": "F199",
+    "constraints": [],
+    "doubt": "0..1 bound is implied by 'probability' but never stated"
+   },
+   {
+    "item": "F200",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F201",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Piano"
+     }
+    ]
+   },
+   {
+    "item": "F202",
+    "constraints": []
+   },
+   {
+    "item": "F203",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F204",
+    "constraints": [],
+    "doubt": "UNIX timestamp is not one of the listed formats"
+   },
+   {
+    "item": "F205",
+    "constraints": []
+   },
+   {
+    "item": "F206",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "items.format",
+      "value": "email"
+     }
+    ]
+   },
+   {
+    "item": "F207",
+    "constraints": []
+   },
+   {
+    "item": "F208",
+    "constraints": []
+   },
+   {
+    "item": "F209",
+    "constraints": []
+   },
+   {
+    "item": "F210",
+    "constraints": []
+   },
+   {
+    "item": "F211",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F212",
+    "constraints": [],
+    "doubt": "'default: pattern' is unquoted; unclear whether 'pattern' is a literal value"
+   },
+   {
+    "item": "F213",
+    "constraints": []
+   },
+   {
+    "item": "F214",
+    "constraints": []
+   },
+   {
+    "item": "F215",
+    "constraints": []
+   },
+   {
+    "item": "F216",
+    "constraints": []
+   },
+   {
+    "item": "F217",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F218",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F219",
+    "constraints": []
+   },
+   {
+    "item": "F220",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 180000
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 600000
+     }
+    ]
+   },
+   {
+    "item": "F221",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F222",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "get"
+     }
+    ]
+   },
+   {
+    "item": "F223",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 169,
+  "to": 224,
+  "annotator": "K",
+  "items": [
+   {
+    "item": "F168",
+    "constraints": [],
+    "doubt": "ISO 639-1 two-letter code is checkable (^[a-z]{2}$) but is not one of the listed date/time/email/uuid/uri formats; left out under strictness"
+   },
+   {
+    "item": "F169",
+    "constraints": []
+   },
+   {
+    "item": "F170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F171",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F172",
+    "constraints": []
+   },
+   {
+    "item": "F173",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F174",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F175",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "static"
+     }
+    ],
+    "doubt": "values 'static'/'dynamic' are given with e.g., so not an enum"
+   },
+   {
+    "item": "F176",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F177",
+    "constraints": []
+   },
+   {
+    "item": "F178",
+    "constraints": []
+   },
+   {
+    "item": "F179",
+    "constraints": []
+   },
+   {
+    "item": "F180",
+    "constraints": []
+   },
+   {
+    "item": "F181",
+    "constraints": []
+   },
+   {
+    "item": "F182",
+    "constraints": []
+   },
+   {
+    "item": "F183",
+    "constraints": []
+   },
+   {
+    "item": "F184",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "desc"
+     }
+    ]
+   },
+   {
+    "item": "F185",
+    "constraints": []
+   },
+   {
+    "item": "F186",
+    "constraints": [],
+    "doubt": "'default true' is scoped to the save_dirty action ('save_dirty: ...'), so treated as conditional"
+   },
+   {
+    "item": "F187",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "default"
+     }
+    ]
+   },
+   {
+    "item": "F188",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F189",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 700
+     },
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "required is already in schema; the 10-words-per-phrase limit has no JSON Schema keyword"
+   },
+   {
+    "item": "F190",
+    "constraints": []
+   },
+   {
+    "item": "F191",
+    "constraints": []
+   },
+   {
+    "item": "F192",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F193",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F194",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F195",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 1000
+     }
+    ]
+   },
+   {
+    "item": "F196",
+    "constraints": []
+   },
+   {
+    "item": "F197",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "index"
+     }
+    ]
+   },
+   {
+    "item": "F198",
+    "constraints": []
+   },
+   {
+    "item": "F199",
+    "constraints": []
+   },
+   {
+    "item": "F200",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F201",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Piano"
+     }
+    ]
+   },
+   {
+    "item": "F202",
+    "constraints": []
+   },
+   {
+    "item": "F203",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F204",
+    "constraints": []
+   },
+   {
+    "item": "F205",
+    "constraints": []
+   },
+   {
+    "item": "F206",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "items.format",
+      "value": "email"
+     }
+    ]
+   },
+   {
+    "item": "F207",
+    "constraints": []
+   },
+   {
+    "item": "F208",
+    "constraints": []
+   },
+   {
+    "item": "F209",
+    "constraints": []
+   },
+   {
+    "item": "F210",
+    "constraints": []
+   },
+   {
+    "item": "F211",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F212",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "pattern"
+     }
+    ],
+    "doubt": "'pattern' is unquoted; read as a literal namespace name rather than a descriptive default"
+   },
+   {
+    "item": "F213",
+    "constraints": [],
+    "doubt": "default depends on the tool (sass for theme generators, css for layout setters), so it is conditional"
+   },
+   {
+    "item": "F214",
+    "constraints": []
+   },
+   {
+    "item": "F215",
+    "constraints": []
+   },
+   {
+    "item": "F216",
+    "constraints": []
+   },
+   {
+    "item": "F217",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F218",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F219",
+    "constraints": []
+   },
+   {
+    "item": "F220",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 180000
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 600000
+     }
+    ]
+   },
+   {
+    "item": "F221",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F222",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "get"
+     }
+    ]
+   },
+   {
+    "item": "F223",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 169,
+  "to": 224,
+  "annotator": "L",
+  "items": [
+   {
+    "item": "F168",
+    "constraints": [],
+    "doubt": "ISO 639-1 two-letter code is a fixed format (could be pattern ^[a-z]{2}$) but is not among the guideline's listed format kinds; left out under the strict rule"
+   },
+   {
+    "item": "F169",
+    "constraints": []
+   },
+   {
+    "item": "F170",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F171",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F172",
+    "constraints": []
+   },
+   {
+    "item": "F173",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F174",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F175",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "static"
+     }
+    ],
+    "doubt": "values are given only as e.g., so no enum"
+   },
+   {
+    "item": "F176",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 200
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F177",
+    "constraints": []
+   },
+   {
+    "item": "F178",
+    "constraints": []
+   },
+   {
+    "item": "F179",
+    "constraints": []
+   },
+   {
+    "item": "F180",
+    "constraints": [],
+    "doubt": "the 100-page limit is about pages fetched, not about this boolean's value"
+   },
+   {
+    "item": "F181",
+    "constraints": []
+   },
+   {
+    "item": "F182",
+    "constraints": []
+   },
+   {
+    "item": "F183",
+    "constraints": []
+   },
+   {
+    "item": "F184",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "desc"
+     }
+    ]
+   },
+   {
+    "item": "F185",
+    "constraints": []
+   },
+   {
+    "item": "F186",
+    "constraints": [],
+    "doubt": "default true is tied to the save_dirty action (the 'save_dirty:' prefix), so it is conditional"
+   },
+   {
+    "item": "F187",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "default"
+     }
+    ]
+   },
+   {
+    "item": "F188",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F189",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 700
+     },
+     {
+      "type": "range",
+      "keyword": "items.maxLength",
+      "value": 80
+     }
+    ],
+    "doubt": "the max of 10 words per phrase can't be checked by a JSON Schema keyword; required is already in the schema"
+   },
+   {
+    "item": "F190",
+    "constraints": []
+   },
+   {
+    "item": "F191",
+    "constraints": []
+   },
+   {
+    "item": "F192",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F193",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F194",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F195",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxItems",
+      "value": 1000
+     }
+    ]
+   },
+   {
+    "item": "F196",
+    "constraints": []
+   },
+   {
+    "item": "F197",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "index"
+     }
+    ]
+   },
+   {
+    "item": "F198",
+    "constraints": []
+   },
+   {
+    "item": "F199",
+    "constraints": [],
+    "doubt": "a probability implies 0-1, but no bounds are stated"
+   },
+   {
+    "item": "F200",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F201",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "Piano"
+     }
+    ]
+   },
+   {
+    "item": "F202",
+    "constraints": []
+   },
+   {
+    "item": "F203",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F204",
+    "constraints": []
+   },
+   {
+    "item": "F205",
+    "constraints": []
+   },
+   {
+    "item": "F206",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "items.format",
+      "value": "email"
+     }
+    ]
+   },
+   {
+    "item": "F207",
+    "constraints": []
+   },
+   {
+    "item": "F208",
+    "constraints": []
+   },
+   {
+    "item": "F209",
+    "constraints": []
+   },
+   {
+    "item": "F210",
+    "constraints": []
+   },
+   {
+    "item": "F211",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "item": "F212",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "pattern"
+     }
+    ],
+    "doubt": "'pattern' is unquoted; it may be a literal namespace name or a description of where the default comes from"
+   },
+   {
+    "item": "F213",
+    "constraints": [],
+    "doubt": "the default depends on the tool (conditional)"
+   },
+   {
+    "item": "F214",
+    "constraints": []
+   },
+   {
+    "item": "F215",
+    "constraints": []
+   },
+   {
+    "item": "F216",
+    "constraints": []
+   },
+   {
+    "item": "F217",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{2}/\\d{2}/\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F218",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F219",
+    "constraints": []
+   },
+   {
+    "item": "F220",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 180000
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 600000
+     }
+    ],
+    "doubt": "'capped at' may mean the value is clamped rather than rejected"
+   },
+   {
+    "item": "F221",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F222",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "get"
+     }
+    ]
+   },
+   {
+    "item": "F223",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "maxLength",
+      "value": 16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 225,
+  "to": 280,
+  "annotator": "J",
+  "items": [
+   {
+    "item": "F224",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F225",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F226",
+    "constraints": [],
+    "doubt": "default 150 already in schema"
+   },
+   {
+    "item": "F227",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F228",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F229",
+    "constraints": []
+   },
+   {
+    "item": "F230",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "toon"
+     }
+    ]
+   },
+   {
+    "item": "F231",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F232",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 8990000000
+     }
+    ]
+   },
+   {
+    "item": "F233",
+    "constraints": []
+   },
+   {
+    "item": "F234",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F235",
+    "constraints": []
+   },
+   {
+    "item": "F236",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   {
+    "item": "F237",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F238",
+    "constraints": []
+   },
+   {
+    "item": "F239",
+    "constraints": []
+   },
+   {
+    "item": "F240",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "fast"
+     }
+    ]
+   },
+   {
+    "item": "F241",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F242",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F243",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F244",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "euclidean",
+       "binary"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F245",
+    "constraints": [],
+    "doubt": "enum and default already in schema"
+   },
+   {
+    "item": "F246",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F247",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F248",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F249",
+    "constraints": []
+   },
+   {
+    "item": "F250",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "usd"
+     }
+    ],
+    "doubt": "supported list ends with 'etc.', not an enum"
+   },
+   {
+    "item": "F251",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F252",
+    "constraints": [],
+    "doubt": "'First Last' is composite free text"
+   },
+   {
+    "item": "F253",
+    "constraints": [],
+    "doubt": "HTML is conditional/free text"
+   },
+   {
+    "item": "F254",
+    "constraints": []
+   },
+   {
+    "item": "F255",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F256",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F257",
+    "constraints": [],
+    "doubt": "absolute file path is free-text format"
+   },
+   {
+    "item": "F258",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F259",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 18
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F260",
+    "constraints": []
+   },
+   {
+    "item": "F261",
+    "constraints": []
+   },
+   {
+    "item": "F262",
+    "constraints": [],
+    "doubt": "'City, State' composite free text"
+   },
+   {
+    "item": "F263",
+    "constraints": []
+   },
+   {
+    "item": "F264",
+    "constraints": []
+   },
+   {
+    "item": "F265",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 3
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F266",
+    "constraints": []
+   },
+   {
+    "item": "F267",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "$10-$20"
+     }
+    ]
+   },
+   {
+    "item": "F268",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F269",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.82
+     }
+    ]
+   },
+   {
+    "item": "F270",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F271",
+    "constraints": []
+   },
+   {
+    "item": "F272",
+    "constraints": [],
+    "doubt": "semantic versioning not among listed checkable formats; left out"
+   },
+   {
+    "item": "F273",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F274",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "Enabled",
+       "Warning",
+       "Suspended",
+       "Deleted",
+       "LockedOut"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F275",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F276",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F277",
+    "constraints": []
+   },
+   {
+    "item": "F278",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F279",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "January"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 225,
+  "to": 280,
+  "annotator": "K",
+  "items": [
+   {
+    "item": "F224",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F225",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F226",
+    "constraints": []
+   },
+   {
+    "item": "F227",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ],
+    "doubt": "'positive integer' read as minimum 1; 'larger' is relational to b and not listed."
+   },
+   {
+    "item": "F228",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F229",
+    "constraints": [],
+    "doubt": "Only conditional/behavioural statements; pattern already in schema."
+   },
+   {
+    "item": "F230",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "toon"
+     }
+    ]
+   },
+   {
+    "item": "F231",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F232",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 8990000000
+     }
+    ]
+   },
+   {
+    "item": "F233",
+    "constraints": [],
+    "doubt": "Refers to external Prospeo enums without listing them."
+   },
+   {
+    "item": "F234",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F235",
+    "constraints": []
+   },
+   {
+    "item": "F236",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "HH:MM"
+     }
+    ]
+   },
+   {
+    "item": "F237",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F238",
+    "constraints": []
+   },
+   {
+    "item": "F239",
+    "constraints": []
+   },
+   {
+    "item": "F240",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "fast"
+     }
+    ]
+   },
+   {
+    "item": "F241",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{4}$"
+     }
+    ],
+    "doubt": "'YYYY-YYYY' treated as a date template; borderline since it is a season span rather than a date."
+   },
+   {
+    "item": "F242",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F243",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F244",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "euclidean",
+       "binary"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F245",
+    "constraints": []
+   },
+   {
+    "item": "F246",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F247",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ],
+    "doubt": "'Starts from 1' read as minimum 1."
+   },
+   {
+    "item": "F248",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F249",
+    "constraints": []
+   },
+   {
+    "item": "F250",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "usd"
+     }
+    ],
+    "doubt": "Supported list ends with 'etc.', so no enum."
+   },
+   {
+    "item": "F251",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F252",
+    "constraints": [],
+    "doubt": "'First Last' is composite free text."
+   },
+   {
+    "item": "F253",
+    "constraints": [],
+    "doubt": "HTML format is conditional and not a checkable format."
+   },
+   {
+    "item": "F254",
+    "constraints": []
+   },
+   {
+    "item": "F255",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F256",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F257",
+    "constraints": []
+   },
+   {
+    "item": "F258",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F259",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 18
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F260",
+    "constraints": []
+   },
+   {
+    "item": "F261",
+    "constraints": []
+   },
+   {
+    "item": "F262",
+    "constraints": [],
+    "doubt": "'City, State' composite format excluded by guidelines."
+   },
+   {
+    "item": "F263",
+    "constraints": []
+   },
+   {
+    "item": "F264",
+    "constraints": []
+   },
+   {
+    "item": "F265",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 3
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F266",
+    "constraints": []
+   },
+   {
+    "item": "F267",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "$10-$20"
+     }
+    ]
+   },
+   {
+    "item": "F268",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ],
+    "doubt": "'expire in 1 year by default' is descriptive, not a literal default."
+   },
+   {
+    "item": "F269",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.82
+     }
+    ]
+   },
+   {
+    "item": "F270",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F271",
+    "constraints": []
+   },
+   {
+    "item": "F272",
+    "constraints": [],
+    "doubt": "Semantic versioning is not among the listed format types."
+   },
+   {
+    "item": "F273",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F274",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "Enabled",
+       "Warning",
+       "Suspended",
+       "Deleted",
+       "LockedOut"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F275",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F276",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F277",
+    "constraints": []
+   },
+   {
+    "item": "F278",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F279",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "January"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "packet_final.jsonl",
+  "task": "R",
+  "from": 225,
+  "to": 280,
+  "annotator": "L",
+  "items": [
+   {
+    "item": "F224",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F225",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F226",
+    "constraints": []
+   },
+   {
+    "item": "F227",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "exclusiveMinimum",
+      "value": 0
+     }
+    ],
+    "doubt": "'larger' is relative to the other argument, so it is not listed"
+   },
+   {
+    "item": "F228",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F229",
+    "constraints": []
+   },
+   {
+    "item": "F230",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "toon"
+     }
+    ]
+   },
+   {
+    "item": "F231",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F232",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 8990000000
+     }
+    ]
+   },
+   {
+    "item": "F233",
+    "constraints": [],
+    "doubt": "Prospeo enums are referenced but never listed"
+   },
+   {
+    "item": "F234",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "exclusiveMinimum",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "item": "F235",
+    "constraints": []
+   },
+   {
+    "item": "F236",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^([01]\\d|2[0-3]):[0-5]\\d$"
+     }
+    ]
+   },
+   {
+    "item": "F237",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F238",
+    "constraints": []
+   },
+   {
+    "item": "F239",
+    "constraints": []
+   },
+   {
+    "item": "F240",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "fast"
+     }
+    ]
+   },
+   {
+    "item": "F241",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "pattern",
+      "value": "^\\d{4}-\\d{4}$"
+     }
+    ]
+   },
+   {
+    "item": "F242",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F243",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F244",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "euclidean",
+       "binary"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F245",
+    "constraints": []
+   },
+   {
+    "item": "F246",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F247",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F248",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 2
+     }
+    ]
+   },
+   {
+    "item": "F249",
+    "constraints": []
+   },
+   {
+    "item": "F250",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "usd"
+     }
+    ],
+    "doubt": "the supported list ends with 'etc.', so it is not an enum"
+   },
+   {
+    "item": "F251",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F252",
+    "constraints": [],
+    "doubt": "'First Last' is a free-text composite format"
+   },
+   {
+    "item": "F253",
+    "constraints": [],
+    "doubt": "the HTML format applies only when the value is provided, and is not machine-checkable"
+   },
+   {
+    "item": "F254",
+    "constraints": []
+   },
+   {
+    "item": "F255",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F256",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": true
+     }
+    ]
+   },
+   {
+    "item": "F257",
+    "constraints": []
+   },
+   {
+    "item": "F258",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F259",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 18
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 30
+     }
+    ]
+   },
+   {
+    "item": "F260",
+    "constraints": []
+   },
+   {
+    "item": "F261",
+    "constraints": []
+   },
+   {
+    "item": "F262",
+    "constraints": [],
+    "doubt": "'City, State' is a composite free-text format and is excluded"
+   },
+   {
+    "item": "F263",
+    "constraints": []
+   },
+   {
+    "item": "F264",
+    "constraints": []
+   },
+   {
+    "item": "F265",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 3
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 100
+     }
+    ]
+   },
+   {
+    "item": "F266",
+    "constraints": []
+   },
+   {
+    "item": "F267",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "$10-$20"
+     }
+    ]
+   },
+   {
+    "item": "F268",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date"
+     }
+    ]
+   },
+   {
+    "item": "F269",
+    "constraints": [
+     {
+      "type": "range",
+      "keyword": "minimum",
+      "value": 0
+     },
+     {
+      "type": "range",
+      "keyword": "maximum",
+      "value": 1
+     },
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 0.82
+     }
+    ]
+   },
+   {
+    "item": "F270",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "uuid"
+     }
+    ]
+   },
+   {
+    "item": "F271",
+    "constraints": []
+   },
+   {
+    "item": "F272",
+    "constraints": [],
+    "doubt": "semantic versioning is not one of the format types the guidelines allow, and '1.0.0' is only an example"
+   },
+   {
+    "item": "F273",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F274",
+    "constraints": [
+     {
+      "type": "enum",
+      "keyword": "enum",
+      "value": [
+       "Enabled",
+       "Warning",
+       "Suspended",
+       "Deleted",
+       "LockedOut"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "F275",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": false
+     }
+    ]
+   },
+   {
+    "item": "F276",
+    "constraints": [
+     {
+      "type": "format",
+      "keyword": "format",
+      "value": "date-time"
+     }
+    ]
+   },
+   {
+    "item": "F277",
+    "constraints": []
+   },
+   {
+    "item": "F278",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": 1
+     }
+    ]
+   },
+   {
+    "item": "F279",
+    "constraints": [
+     {
+      "type": "default",
+      "keyword": "default",
+      "value": "January"
+     }
+    ]
+   }
+  ]
+ }
+]

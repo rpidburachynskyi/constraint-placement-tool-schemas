@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "older_than_days": {
+    "type": "integer",
+    "description": "Only purge entries older than this many days. Default: 30. Minimum: 7 (enforced). Entries younger than this threshold keep full float32 precision for Tier-1 native vector search.",
+    "default": 30,
+    "minimum": 7
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00047275
+}

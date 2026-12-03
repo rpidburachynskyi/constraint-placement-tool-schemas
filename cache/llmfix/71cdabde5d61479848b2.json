@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "trials": {
+    "type": "integer",
+    "description": "The number of independent experiments."
+   },
+   "successes": {
+    "type": "integer",
+    "description": "The number of success events."
+   },
+   "p": {
+    "type": "number",
+    "description": "The probability of success on any given trial, defaults to 0.5",
+    "default": 0.5
+   }
+  },
+  "required": [
+   "trials",
+   "successes"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000737
+}

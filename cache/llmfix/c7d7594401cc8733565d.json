@@ -1,0 +1,70 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "origin_airport",
+   "destination_airport"
+  ],
+  "properties": {
+   "origin_airport": {
+    "type": "string",
+    "description": "The IATA airport code to depart from, such as 'JFK' for John F. Kennedy International Airport.",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "destination_airport": {
+    "type": "string",
+    "description": "The IATA airport code to arrive at, such as 'LAX' for Los Angeles International Airport.",
+    "pattern": "^[A-Z]{3}$"
+   },
+   "departure_date": {
+    "type": "string",
+    "description": "The departure date for the trip in the format 'YYYY-MM-DD'.",
+    "format": "date",
+    "default": null
+   },
+   "return_date": {
+    "type": "string",
+    "description": "The return date for the trip in the format 'YYYY-MM-DD'.",
+    "format": "date",
+    "default": null
+   },
+   "seating_class": {
+    "type": "string",
+    "description": "The class of the cabin seat for the flight.",
+    "enum": [
+     "Economy",
+     "Premium Economy",
+     "Business"
+    ],
+    "default": "Economy"
+   },
+   "number_of_tickets": {
+    "type": "integer",
+    "description": "The number of flight tickets required for the trip.",
+    "default": 1
+   },
+   "airlines": {
+    "type": "string",
+    "description": "Preferred airline for the flight. If no preference, 'dontcare' can be specified.",
+    "enum": [
+     "United Airlines",
+     "American Airlines",
+     "Delta Airlines",
+     "Southwest Airlines",
+     "Alaska Airlines",
+     "British Airways",
+     "Air Canada",
+     "Air France",
+     "South African Airways",
+     "LOT Polish Airlines",
+     "LATAM Brasil",
+     "dontcare"
+    ],
+    "default": "dontcare"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.001638
+}

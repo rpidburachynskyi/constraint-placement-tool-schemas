@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "input": {
+    "type": "string",
+    "description": "Input text or data"
+   }
+  },
+  "required": [
+   "input"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00032175
+}

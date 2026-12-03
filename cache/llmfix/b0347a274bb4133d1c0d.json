@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "game": {
+    "type": "string",
+    "description": "The name of the online game."
+   },
+   "platform": {
+    "type": "string",
+    "description": "The platform where the game is played, e.g. PC, Xbox, Playstation"
+   },
+   "region": {
+    "type": "string",
+    "description": "The geographic region of the player. Defaults to 'Global'",
+    "default": "Global"
+   }
+  },
+  "required": [
+   "game",
+   "platform"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000574
+}

@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "full_name": {
+    "type": "string",
+    "description": "The full name of the individual."
+   },
+   "birth_date": {
+    "type": "string",
+    "description": "The birth date of the individual. Must be in MM-DD-YYYY format.",
+    "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])-[0-9]{4}$"
+   },
+   "state": {
+    "type": "string",
+    "description": "The state to search the criminal record in. Default to 'None', which the function will search across all states.",
+    "default": "None"
+   }
+  },
+  "required": [
+   "full_name",
+   "birth_date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.0008395
+}

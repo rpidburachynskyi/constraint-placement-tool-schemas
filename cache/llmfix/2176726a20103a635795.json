@@ -1,0 +1,15 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "max_pages": {
+    "type": "number",
+    "description": "Maximum pages to read (default: 20)",
+    "default": 20
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000383
+}

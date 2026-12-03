@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "page_size": {
+    "type": "integer",
+    "description": "How many documents to return at maximum. Can not exceed 100, defaults to 30.",
+    "maximum": 100,
+    "default": 30
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00049925
+}

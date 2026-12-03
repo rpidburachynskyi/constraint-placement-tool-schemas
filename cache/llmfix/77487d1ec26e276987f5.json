@@ -1,0 +1,102 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "perPage"
+  ],
+  "properties": {
+   "perPage": {
+    "type": "integer",
+    "description": "The number of entries per page returned. Acceptable range is 3 - 100.",
+    "minimum": 3,
+    "maximum": 100
+   },
+   "startingAfter": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "A server-generated token indicating the start of the page, such as a timestamp or an ID.",
+    "default": null
+   },
+   "endingBefore": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "A server-generated token indicating the end of the page, such as a timestamp or an ID.",
+    "default": null
+   },
+   "t0": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The start of the timespan for the data, formatted as an ISO 8601 timestamp (e.g., '2023-01-01T00:00:00Z'). The maximum lookback period is 365 days from today.",
+    "format": "date-time",
+    "default": null
+   },
+   "t1": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The end of the timespan for the data, formatted as an ISO 8601 timestamp (e.g., '2023-12-31T23:59:59Z'). t1 can be a maximum of 365 days after t0.",
+    "format": "date-time",
+    "default": null
+   },
+   "networkId": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "A list of network IDs to filter the returned data.",
+    "default": []
+   },
+   "timespan": {
+    "type": "integer",
+    "description": "The timespan for which the information will be fetched in seconds. Do not specify if t0 and t1 are provided. Must be less than or equal to 31,536,000 seconds (365 days).",
+    "maximum": 31536000,
+    "default": 31536000
+   },
+   "sensorSerial": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "The sensor serial number to filter the returned data.",
+    "default": null
+   },
+   "triggerMetric": {
+    "type": [
+     "string",
+     "null"
+    ],
+    "description": "Filter alerts triggered by a specific metric.",
+    "enum": [
+     "apparentPower",
+     "co2",
+     "current",
+     "door",
+     "frequency",
+     "humidity",
+     "indoorAirQuality",
+     "noise",
+     "pm25",
+     "powerFactor",
+     "realPower",
+     "temperature",
+     "tvoc",
+     "upstreamPower",
+     "voltage",
+     "water",
+     null
+    ],
+    "default": null
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00218325
+}

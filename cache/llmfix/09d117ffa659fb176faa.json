@@ -1,0 +1,42 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "required": [
+   "offset",
+   "pageSize"
+  ],
+  "properties": {
+   "offset": {
+    "type": "integer",
+    "description": "The starting point from which to return results, used for pagination. It specifies the offset of the first log entry to return.",
+    "minimum": 0
+   },
+   "query": {
+    "type": "string",
+    "description": "A query string to filter the access logs based on specific criteria, such as 'user_id:1001' to filter logs for user ID 1001 or 'action:login' for login events.",
+    "default": ""
+   },
+   "pageSize": {
+    "type": "integer",
+    "description": "The number of log entries to return in one call. Values must be between 1 and 100, inclusive.",
+    "minimum": 1,
+    "maximum": 100
+   },
+   "startDate": {
+    "type": "string",
+    "description": "The start date from which to retrieve access logs, in the format of 'YYYY-MM-DD'. Logs will be fetched starting from 00:00:00 of this date.",
+    "format": "date",
+    "default": null
+   },
+   "endDate": {
+    "type": "string",
+    "description": "The end date until which to retrieve access logs, in the format of 'YYYY-MM-DD'. Logs will be fetched up to 23:59:59 of this date.",
+    "format": "date",
+    "default": null
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.0012555
+}

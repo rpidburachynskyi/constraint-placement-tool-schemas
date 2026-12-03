@@ -1,0 +1,301 @@
+[
+ {
+  "id": "live_multiple_263-126-0",
+  "func": "EventQuery",
+  "param": "start_date",
+  "kind": "all_rejected",
+  "values": [
+   "null"
+  ],
+  "description": "The start date for the range of events to search, in the format 'YYYY-MM-DD'.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT uses string \"null\" for an absent date; not documented",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_263-126-0",
+  "func": "EventQuery",
+  "param": "end_date",
+  "kind": "all_rejected",
+  "values": [
+   "null"
+  ],
+  "description": "The end date for the range of events to search, in the format 'YYYY-MM-DD'.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT uses string \"null\" for an absent date; not documented",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_495-148-5",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "null"
+  ],
+  "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT uses string \"null\" for an absent date; not documented",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_500-148-10",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "null"
+  ],
+  "description": "The date of the event in the format 'YYYY-MM-DD'. If not specified, the current date is assumed.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT uses string \"null\" for an absent date; not documented",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_524-151-0",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_528-151-4",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_531-151-7",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_532-151-8",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_533-151-9",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_535-151-11",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_537-151-13",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The date of the event, formatted as 'MM/DD/YYYY'. If not specified, the search will include events for all upcoming dates.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_560-155-0",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "any"
+  ],
+  "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"any\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_561-155-1",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "any"
+  ],
+  "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"any\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_562-155-2",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "any"
+  ],
+  "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"any\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_566-155-6",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "any"
+  ],
+  "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"any\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_570-155-10",
+  "func": "Events_3_FindEvents",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "any"
+  ],
+  "description": "The date of the event, formatted as 'YYYY-MM-DD'. If not specified, any date is considered.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"any\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_678-163-3",
+  "func": "Weather_1_GetWeather",
+  "param": "date",
+  "kind": "all_rejected",
+  "values": [
+   "20023-04-2"
+  ],
+  "description": "The date for which to retrieve the weather, in the format 'YYYY-MM-DD'. If not provided, the current date is used.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT typo (5-digit year)",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_862-181-3",
+  "func": "Trains_1_FindTrains",
+  "param": "date_of_journey",
+  "kind": "all_rejected",
+  "values": [
+   "05/15/2023"
+  ],
+  "description": "Date of the train journey, in the format 'YYYY-MM-DD', such as '2023-04-15'.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT value in a different format than the description states",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_905-186-2",
+  "func": "Trains_1_GetTrainTickets",
+  "param": "journey_start_time",
+  "kind": "all_rejected",
+  "values": [
+   "dontcare"
+  ],
+  "description": "The start time of the train journey, in 24-hour format 'HH:MM'.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"dontcare\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_973-213-0",
+  "func": "get_service_providers",
+  "param": "start_available_date",
+  "kind": "all_rejected",
+  "values": [
+   "now"
+  ],
+  "description": "The start of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, immediate availability is assumed.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"now\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_973-213-0",
+  "func": "get_service_providers",
+  "param": "end_available_date",
+  "kind": "all_rejected",
+  "values": [
+   "indefinite"
+  ],
+  "description": "The end of the availability period for the service provider in the format of 'YYYY-MM-DD HH:mm:ss'. If unspecified, open-ended availability is assumed.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT sentinel \"indefinite\" not documented in the description",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_1007-236-0",
+  "func": "software_versions",
+  "param": "time",
+  "kind": "all_rejected",
+  "values": [
+   "null"
+  ],
+  "description": "The time at which the software details were retrieved, in the format 'YYYY-MM-DD HH:MM:SS'.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT uses string \"null\" for an absent date; not documented",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ },
+ {
+  "id": "live_multiple_1030-258-0",
+  "func": "get_website_geo_mapping_rules",
+  "param": "websiteId",
+  "kind": "all_rejected",
+  "values": [
+   "larry_rotter"
+  ],
+  "description": "The unique identifier of the website ... The identifier should be in UUID format.",
+  "manual_label": "gt_contradicts_documented_contract",
+  "why": "GT value is not a UUID although the description requires UUID format",
+  "labelled_by": "Claude, 05.11.2026 (to be checked by Rostyk)"
+ }
+]

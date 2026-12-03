@@ -1,0 +1,36 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "museum": {
+    "type": "string",
+    "description": "The name of the museum."
+   },
+   "location": {
+    "type": "string",
+    "description": "The location of the museum."
+   },
+   "day": {
+    "type": "string",
+    "description": "Specific day of the week. Default is 'Monday'",
+    "enum": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ],
+    "default": "Monday"
+   }
+  },
+  "required": [
+   "museum",
+   "location"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00064875
+}

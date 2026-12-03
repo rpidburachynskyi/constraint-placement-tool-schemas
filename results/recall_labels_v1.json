@@ -1,0 +1,2185 @@
+{
+ "unit": "parameter (has at least one missed machine-checkable unconditional constraint)",
+ "labelled_by": "Claude, 05.11.2026",
+ "caveat": "S1 params can also hold a second, missed constraint; not counted, so recall is an upper estimate",
+ "estimate": {
+  "bfcl": {
+   "S2_missed": 16,
+   "S3_missed": 0,
+   "n_per_stratum": 60,
+   "tp_est": 882.0,
+   "fn_est": 282.1333333333333,
+   "recall_est": 0.7576451723742985
+  },
+  "automatelab": {
+   "S2_missed": 20,
+   "S3_missed": 1,
+   "n_per_stratum": 60,
+   "tp_est": 2633.26,
+   "fn_est": 1744.3833333333332,
+   "recall_est": 0.601524564586882
+  }
+ },
+ "labels": [
+  {
+   "i": 0,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_1037-264-0:open_times_query",
+   "param": "when",
+   "missed": true,
+   "note": "format: 'YYYY-MM-DD HH:MM to YYYY-MM-DD HH:MM' (derivable pattern)"
+  },
+  {
+   "i": 1,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_1008-237-0:ApplicationAnalyzeApi.get_correlated_traces",
+   "param": "correlationId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_20-4-0:change_food",
+   "param": "modification_request",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_2-2-0:uber.ride",
+   "param": "loc",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_713-165-0:Hotels_2_SearchHouse",
+   "param": "where_to",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:parallel_multiple_16:generate_prime",
+   "param": "end",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_185-80-0:get_activity_by_type",
+   "param": "min_accessibility",
+   "missed": true,
+   "note": "range 0.0..1.0 with parentheticals"
+  },
+  {
+   "i": 7,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_277-128-0:Restaurants_2_ReserveRestaurant",
+   "param": "time",
+   "missed": true,
+   "note": "format HH:MM from '24-hour format, such as 18:00'"
+  },
+  {
+   "i": 8,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_600-158-6:Hotels_4_SearchHotel",
+   "param": "number_of_rooms",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_973-213-0:get_service_providers",
+   "param": "min_age",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_594-158-0:Hotels_4_SearchHotel",
+   "param": "number_of_rooms",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_parallel_0-0-0:get_current_weather",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_46-18-1:inventory_management",
+   "param": "color",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_128-50-0:generate_human_image",
+   "param": "image_format",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_224:social_media_analytics.most_followed",
+   "param": "sub_topics",
+   "missed": true,
+   "note": "default [] (array)"
+  },
+  {
+   "i": 15,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_parallel_multiple_19-16-1:Events_3_FindEvents",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_141:route.estimate_time",
+   "param": "stops",
+   "missed": true,
+   "note": "default [] (array)"
+  },
+  {
+   "i": 17,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_1051-278-0:set_countdown",
+   "param": "duration",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_78-39-0:send_email",
+   "param": "to_address",
+   "missed": true,
+   "note": "format email (param name lacks 'email')"
+  },
+  {
+   "i": 19,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_118-74-0:get_temperature",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_235:get_event_date",
+   "param": "location",
+   "missed": true,
+   "note": "default 'global' (unquoted)"
+  },
+  {
+   "i": 21,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_74-34-0:get_current_weather",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_110:predict_house_price",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_150:calculate_electrostatic_potential",
+   "param": "distance",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_574-156-0:Movies_1_FindMovies",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_180-76-0:user_registration.create_account",
+   "param": "phone_number",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_127-49-0:generate_image",
+   "param": "image_format",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_197-89-0:get_current_weather",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_69:MBTI.analyse",
+   "param": "introverted_vs_extroverted",
+   "missed": true,
+   "note": "enum introverted/extroverted"
+  },
+  {
+   "i": 29,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_69:MBTI.analyse",
+   "param": "judging_vs_perceiving",
+   "missed": true,
+   "note": "enum judging/perceiving"
+  },
+  {
+   "i": 30,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_154:find_card_in_deck",
+   "param": "deck",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_66-27-0:get_current_weather",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_25-6-0:http_request",
+   "param": "payload_json",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_223-97-0:uber.ride",
+   "param": "time",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_794-175-0:Weather_1_GetWeather",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_1037-264-0:calendar_event_edit",
+   "param": "new_rrule",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_490-148-0:Events_3_FindEvents",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_512-150-0:Movies_1_GetTimesForMovie",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_277-128-0:Restaurants_2_ReserveRestaurant",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_987-218-0:bom_api.BomApi.export_project_as_cyclone_dx",
+   "param": "variant",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_138-91-0:reschedule",
+   "param": "dateOrTime",
+   "missed": true,
+   "note": "format pattern 'YYYY-MM-DDTHH:MM:SSZ' (token + Z)"
+  },
+  {
+   "i": 41,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_109:find_exhibition",
+   "param": "month",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_985-216-0:users_conversations",
+   "param": "limit",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_227:get_personality_traits",
+   "param": "traits",
+   "missed": true,
+   "note": "default ['strengths'] (array)"
+  },
+  {
+   "i": 44,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_938-194-0:play_spotify_song",
+   "param": "volume",
+   "missed": true,
+   "note": "range 0..100 with parentheticals"
+  },
+  {
+   "i": 45,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_83:team_stats.get_top_scorer",
+   "param": "competition",
+   "missed": true,
+   "note": "default '' (empty string)"
+  },
+  {
+   "i": 46,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_973-213-0:get_service_providers",
+   "param": "max_age",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:multiple_103:court_case.search",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:parallel_multiple_147:find_instrument",
+   "param": "make",
+   "missed": true,
+   "note": "default 'all' (unquoted)"
+  },
+  {
+   "i": 49,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_485-147-0:Trains_1_GetTrainTickets",
+   "param": "to",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_400-139-4:Events_3_FindEvents",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_995-226-0:events_api.EventsApi.get_events",
+   "param": "to",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_970-211-0:fmp.income_statement",
+   "param": "limit",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_178:get_lawsuit_details",
+   "param": "additional_details",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_86:city_distance.find_shortest",
+   "param": "start_city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_simple_235-124-0:play_spotify_song",
+   "param": "query",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:simple_python_80:find_restaurants",
+   "param": "dietary_requirements",
+   "missed": true,
+   "note": "default [] (array)"
+  },
+  {
+   "i": 57,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_227-101-0:project_api.ProjectApi.get_children_projects_by_classifier",
+   "param": "uuid",
+   "missed": true,
+   "note": "format uuid"
+  },
+  {
+   "i": 58,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:live_multiple_8-4-0:HNA_WQA.search",
+   "param": "max_results",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "corpus": "bfcl",
+   "stratum": "S2",
+   "tool": "bfcl:parallel_multiple_136:court_case.search",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_simple_184-109-0:getDataForProfessional",
+   "param": "service_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_175:electromagnetic_force",
+   "param": "charge1",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_simple_67-31-0:obtener_cotizacion_de_creditos",
+   "param": "plazo_del_credito_mensual",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_93-41-0:add_postgres_server",
+   "param": "host",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_188:find_instrument",
+   "param": "type",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_251-115-0:badge_api.BadgeApi.get_project_policy_violations_badge1",
+   "param": "project_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_170:soccer_stat.get_player_stats",
+   "param": "season",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_382:book_hotel",
+   "param": "start_date",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_993-224-0:apdex_settings_api.ApdexSettingsApi.get_all_apdex_configurations",
+   "param": "active_only",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_370:safeway.order",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_28:criminal_record.get_status",
+   "param": "criminal_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_1010-239-0:CustomDashboardsApi.get_custom_dashboard",
+   "param": "customDashboardId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_440-144-0:Services_4_FindProvider",
+   "param": "type",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_968-210-0:uber.eat.order",
+   "param": "quantities",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 74,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_40:scienceFacts.getDiameter",
+   "param": "particle",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 75,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_simple_132-85-0:requests.get",
+   "param": "params",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 76,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_976-215-0:get_service_providers",
+   "param": "has_late_check_in",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 77,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_462-145-13:Flights_4_SearchRoundtripFlights",
+   "param": "airlines",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 78,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_90-40-0:default_function",
+   "param": "verbose",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 79,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_250-114-0:project_api.ProjectApi.update_project",
+   "param": "project_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 80,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_985-216-0:usergroups_users_list",
+   "param": "include_disabled",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 81,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_312:player_statistic",
+   "param": "year",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 82,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_108:calc_heat_capacity",
+   "param": "volume",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 83,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_119:league_stats.get_top_scorer",
+   "param": "league_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 84,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_434-142-0:Flights_4_SearchRoundtripFlights",
+   "param": "seating_class",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 85,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_189-83-0:sendHttpRequest",
+   "param": "headers.Content-Type",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 86,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_319:sports_ranking",
+   "param": "league",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 87,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_360-134-5:Movies_3_FindMovies",
+   "param": "cast",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 88,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_195:multiplayer_game_finder",
+   "param": "platform",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 89,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_411-141-0:Movies_1_GetTimesForMovie",
+   "param": "movie_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 90,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_976-215-0:get_service_providers",
+   "param": "province_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 91,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_simple_82-43-0:sitefinity_create_contentitem",
+   "param": "ContentItem",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 92,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_248-112-0:project_api.ProjectApi.get_project_by_name_and_version",
+   "param": "version",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 93,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_74:library.search_book",
+   "param": "platform",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 94,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_377:get_current_time",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 95,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_82:audio.generate",
+   "param": "frequency",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 96,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_729-167-0:Messaging_1_ShareLocation",
+   "param": "contact_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 97,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_607-159-0:Hotels_4_SearchHotel",
+   "param": "star_rating",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 98,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_327:sports_team.get_schedule",
+   "param": "team_name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 99,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_404-140-0:Music_3_LookupMusic",
+   "param": "genre",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 100,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_50-20-0:get_show_times",
+   "param": "city",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 101,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_69-30-0:add_postgres_server",
+   "param": "host",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 102,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_317:get_team_rank",
+   "param": "season",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 103,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_189:hotel_booking",
+   "param": "start_date",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 104,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:multiple_26:game_scores.get",
+   "param": "game",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 105,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_22:court_info.get_case_status",
+   "param": "case_number",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 106,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_32:weather_forecast_humidity",
+   "param": "days",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 107,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_47:lowest_price",
+   "param": "product",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 108,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_738-168-0:Trains_1_FindTrains",
+   "param": "_class",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 109,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_852-180-0:Buses_3_BuyBusTicket",
+   "param": "additional_luggage",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 110,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_79-36-0:add_mtnards_server",
+   "param": "api_key",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 111,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_380:hotel_booking",
+   "param": "duration",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 112,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_910-189-0:ProjectApi.update_project",
+   "param": "project_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 113,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_183-78-0:get_translation_baidu",
+   "param": "source_language",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 114,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_simple_134-87-0:requests.get",
+   "param": "params.query",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 115,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_1023-252-0:create_website_alert_config",
+   "param": "rule",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 116,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_440-144-0:Services_4_FindProvider",
+   "param": "accepts_insurance",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 117,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:parallel_multiple_141:find_exhibition",
+   "param": "location",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 118,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:simple_python_144:market_performance.get_data",
+   "param": "days",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 119,
+   "corpus": "bfcl",
+   "stratum": "S3",
+   "tool": "bfcl:live_multiple_81-36-2:add_mtnards_server",
+   "param": "api_key",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 120,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:kosyak-evm-mcp-server:simulate_transaction",
+   "param": "network",
+   "missed": true,
+   "note": "default ethereum (unquoted)"
+  },
+  {
+   "i": 121,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:robloxstudio-mcp:get_project_structure",
+   "param": "path",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 122,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:pinecone-official:search-records",
+   "param": "rerank.query",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 123,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mssql-mcp-server:list_triggers",
+   "param": "connectionString",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 124,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:desktop-touch-mcp:workspace_snapshot",
+   "param": "include",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 125,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-tmux:tmux_tail_pane",
+   "param": "intervalMs",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 126,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:list_tasks",
+   "param": "workspaceId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 127,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:buy",
+   "param": "amount",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 128,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:copypass_run",
+   "param": "profile",
+   "missed": true,
+   "note": "default smoke (unquoted)"
+  },
+  {
+   "i": 129,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:create-onenote-section-page",
+   "param": "body.parentNotebook.isDefault",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 130,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server-atlassian-confluence:conf_get",
+   "param": "queryParams",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 131,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:skew_get_margin_breakdown",
+   "param": "legs",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 132,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:tailwindcss-mcp-server:generate_color_palette",
+   "param": "baseColor",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 133,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:local-mcp:stocks_get_chart",
+   "param": "range",
+   "missed": true,
+   "note": "enum 1d..5y + default 1mo (unquoted list)"
+  },
+  {
+   "i": 134,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:search_model",
+   "param": "topN",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 135,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:collaborator_create_review",
+   "param": "creator",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 136,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:sverklo:sverklo_search",
+   "param": "type",
+   "missed": true,
+   "note": "default any (unquoted)"
+  },
+  {
+   "i": 137,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:update-mail-folder",
+   "param": "body.messages[].lastModifiedDateTime",
+   "missed": true,
+   "note": "format date-time (anyOf string|null)"
+  },
+  {
+   "i": 138,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:okx-trade-mcp:spot_place_order",
+   "param": "tpOrdKind",
+   "missed": true,
+   "note": "default condition ('condition(default)=')"
+  },
+  {
+   "i": 139,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:robloxstudio-mcp:import_scene",
+   "param": "sceneData.place",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 140,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:kosyak-evm-mcp-server:nft_recent_activity",
+   "param": "network",
+   "missed": true,
+   "note": "default ethereum (unquoted)"
+  },
+  {
+   "i": 141,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:observability-mcp:list_alert_policies",
+   "param": "name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 142,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:spartanode-mcp:spartanode_read_document",
+   "param": "format",
+   "missed": true,
+   "note": "default text (unquoted)"
+  },
+  {
+   "i": 143,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:fdic-mcp-server:fdic_analyze_funding_profile",
+   "param": "repdte",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 144,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:update-specific-calendar-event",
+   "param": "body.location.coordinates.altitudeAccuracy",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 145,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:connect_workspace",
+   "param": "device_label",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 146,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:update-todo-task-list",
+   "param": "body.tasks[].createdDateTime",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 147,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:okx-trade-mcp:grid_get_orders",
+   "param": "status",
+   "missed": true,
+   "note": "default active ('active=running (default)')"
+  },
+  {
+   "i": 148,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:octocode-mcp:githubViewRepoStructure",
+   "param": "responseCharLength",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 149,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:write.asset_manager.rebalancer",
+   "param": "min_rebalance_time",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 150,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:directions_tool",
+   "param": "arrive_by",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 151,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:dataforseo-mcp-server:dataforseo_labs_bulk_traffic_estimation",
+   "param": "targets",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 152,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:send-mail",
+   "param": "body.Message.attachments[].lastModifiedDateTime",
+   "missed": true,
+   "note": "format date-time (anyOf)"
+  },
+  {
+   "i": 153,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:ephemeris_electional",
+   "param": "format",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 154,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:elevenlabs-mcp-server:Speech_To_Speech",
+   "param": "optimize_streaming_latency",
+   "missed": true,
+   "note": "enum '0'..'4' + default '0' (unquoted list)"
+  },
+  {
+   "i": 155,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:update-specific-calendar-event",
+   "param": "body.lastModifiedDateTime",
+   "missed": true,
+   "note": "format date-time (anyOf)"
+  },
+  {
+   "i": 156,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:dearuser-mcp:feedback",
+   "param": "format",
+   "missed": true,
+   "note": "default text ('\"text\" (default)')"
+  },
+  {
+   "i": 157,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:figma-console-mcp:figma_export_tokens",
+   "param": "sizeUnit",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 158,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:kosyak-evm-mcp-server:nft_check_transferability",
+   "param": "network",
+   "missed": true,
+   "note": "default ethereum (unquoted)"
+  },
+  {
+   "i": 159,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:gitlab-mcp-server:list_my_events",
+   "param": "userCredentials",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 160,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:alibabacloud-devops-mcp-server:generate_pipeline_yaml",
+   "param": "deployTarget",
+   "missed": true,
+   "note": "default none (unquoted)"
+  },
+  {
+   "i": 161,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:intlayer-fill",
+   "param": "aiOptions",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 162,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:solanaGetAssetsByOwner",
+   "param": "network",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 163,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-image:generate_image",
+   "param": "fileName",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 164,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:octocode-mcp:githubViewRepoStructure",
+   "param": "queries[].branch",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 165,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:dataforseo-mcp-server:kw_data_dfs_trends_explore",
+   "param": "keywords",
+   "missed": true,
+   "note": "maxItems 5"
+  },
+  {
+   "i": 166,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ruflo:performance_report",
+   "param": "timeRange",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 167,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:fdic-mcp-server:fdic_compare_bank_snapshots",
+   "param": "end_repdte",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 168,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:claude-flow:performance_report",
+   "param": "timeRange",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 169,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:notebooklm-mcp:generate_audio",
+   "param": "notebook_url",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 170,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:okx-trade-mcp:swap_place_algo_order",
+   "param": "posSide",
+   "missed": true,
+   "note": "default net"
+  },
+  {
+   "i": 171,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:nookplot_store_knowledge_item",
+   "param": "knowledgeType",
+   "missed": true,
+   "note": "default fact (unquoted)"
+  },
+  {
+   "i": 172,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:ms-365-mcp-server:create-specific-calendar-event",
+   "param": "body.start.timeZone",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 173,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp:get_campaign_navigation_state",
+   "param": "includeTableCheck",
+   "missed": true,
+   "note": "default true ('When true (default)')"
+  },
+  {
+   "i": 174,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:guardvibe:fix_code",
+   "param": "format",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 175,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:langsmith-mcp-server:list_experiments",
+   "param": "limit",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 176,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:invalidateNFTContractCache",
+   "param": "network",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 177,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-tmux:tmux_run_batch",
+   "param": "target",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 178,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mssql-mcp-server:list_default_constraints",
+   "param": "schema",
+   "missed": true,
+   "note": "default dbo (unquoted)"
+  },
+  {
+   "i": 179,
+   "corpus": "automatelab",
+   "stratum": "S2",
+   "tool": "al:mcp-server:getNFTsForOwner",
+   "param": "owner",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 180,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server-madeonsol:madeonsol_kol_leaderboard",
+   "param": "limit",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 181,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server:team_learn",
+   "param": "tags",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 182,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:run402-mcp:get_usage",
+   "param": "project_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 183,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:google-maps:maps_elevation",
+   "param": "locations",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 184,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:okx-trade-mcp:swap_place_algo_order",
+   "param": "chaseVal",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 185,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server:private_registry_manage",
+   "param": "action",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 186,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:citation-intelligence-mcp:citations_evidence",
+   "param": "query",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 187,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:graphlit-mcp-server:queryCollections",
+   "param": "name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 188,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mobile-mcp:mobile_start_screen_recording",
+   "param": "device",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 189,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server:save_identity",
+   "param": "category",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 190,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:better-godot-mcp:navigation",
+   "param": "name",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 191,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:wordpress:respira_list_snapshots",
+   "param": "kind",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 192,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-wayback-machine:save_url",
+   "param": "forceGet",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 193,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:robloxstudio-mcp:mass_duplicate",
+   "param": "duplications[].count",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 194,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-ssh-manager:ssh_db_dump",
+   "param": "database",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 195,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:wordpress:respira_bricks_health_check",
+   "param": "site_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 196,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:heor-agent-mcp:evidence.population_adjusted",
+   "param": "index_trial.n",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 197,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:list-excel-tables",
+   "param": "top",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 198,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:elevenlabs-mcp-server:Get_Pronunciation_Dictionaries",
+   "param": "xi-api-key",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 199,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:currents-get-runs",
+   "param": "pr_id",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 200,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:update-contact-folder",
+   "param": "body.displayName",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 201,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:cli:browser_session_end",
+   "param": "tags",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 202,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server:remember_context",
+   "param": "content",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 203,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:contract-testing_review_pact_tests",
+   "param": "openapi.matcher.path",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 204,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-screenshot-website-fast:take_screenshot",
+   "param": "waitForMS",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 205,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:update-calendar-event",
+   "param": "body.location.address.postalCode",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 206,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ue-mcp:statetree",
+   "param": "propertyName",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 207,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:fdic-mcp-server:fdic_compare_peer_health",
+   "param": "sort_by",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 208,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:bugsnag_update_error",
+   "param": "errorId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 209,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:swagger_standardize_api",
+   "param": "owner",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 210,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:browser-devtools-mcp:stub_mock-http-response",
+   "param": "times",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 211,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:shopify-dev:validate_theme",
+   "param": "absoluteThemePath",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 212,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:create-focused-inbox-override",
+   "param": "excludeResponse",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 213,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-tmux:tmux_set_audit_logging",
+   "param": "enabled",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 214,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:wigolo:agent",
+   "param": "max_tokens_out",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 215,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:clarity-mcp-server:list-session-recordings",
+   "param": "filters.deviceType",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 216,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:claude-flow:hooks_worker-list",
+   "param": "includeActive",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 217,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:cloudbase-mcp:manageFunctions",
+   "param": "codeSecret",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 218,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:claude-flow:workflow_cancel",
+   "param": "workflowId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 219,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:upsert_rubric",
+   "param": "campaignOfferId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 220,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ai-seo:audit_schema",
+   "param": "respect_robots",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 221,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:jira:jira_add_worklog",
+   "param": "reduceBy",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 222,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:send-mail",
+   "param": "body.Message.categories",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 223,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:ms-365-mcp-server:move-rename-onedrive-item",
+   "param": "body.createdByUser.assignedPlans[].servicePlanId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 224,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mimi-seed-mcp:iam_create_service_account",
+   "param": "displayName",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 225,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:cls-mcp-server:GetRegionCodeByName",
+   "param": "language",
+   "missed": true,
+   "note": "enum zh-CN/en-US"
+  },
+  {
+   "i": 226,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:resend-email-api:create-template",
+   "param": "from",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 227,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:nexus-agents:research_add_source",
+   "param": "topics",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 228,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:wordpress:respira_update_menu_item",
+   "param": "attr_title",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 229,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp-server:list_runs",
+   "param": "environment",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 230,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:qmetry_fetch_builds",
+   "param": "baseUrl",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 231,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:growth-mcp:growth_linkedin_search_posts",
+   "param": "extra_filters",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 232,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:prism-mcp-server:session_save_image",
+   "param": "file_path",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 233,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:clarity-mcp-server:list-session-recordings",
+   "param": "filters.state",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 234,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:elevenlabs-mcp-server:Text_Search_Conversation_Messages",
+   "param": "main_languages",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 235,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:mcp:currents-get-affected-test-executions-by-action",
+   "param": "search",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 236,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:doit-mcp-server:update_report",
+   "param": "config.metrics",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 237,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:acw-tools:download_rule",
+   "param": "ruleIdentifier",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 238,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:alibabacloud-devops-mcp-server:get_branch",
+   "param": "repositoryId",
+   "missed": false,
+   "note": ""
+  },
+  {
+   "i": 239,
+   "corpus": "automatelab",
+   "stratum": "S3",
+   "tool": "al:pinecone-official:rerank-documents",
+   "param": "options.rankFields",
+   "missed": false,
+   "note": ""
+  }
+ ]
+}

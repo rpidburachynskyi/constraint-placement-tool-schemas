@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "entityProperties": {
+    "type": "array",
+    "items": {
+     "type": "string",
+     "pattern": "^[a-zA-Z0-9_]+$"
+    },
+    "description": "Properties of the OData entity set to display. Only has an effect when 'oDataV4Url' and'oDataEntitySet' are set. This parameter is optional, but useful to display initial data, when the names of existing properties are known. If not provided and the service is active and reachable at tool execution time, some random properties will be displayed."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00062275
+}

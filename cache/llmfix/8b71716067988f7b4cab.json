@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "religion": {
+    "type": "string",
+    "description": "The name of the religion for which historical details are needed."
+   },
+   "till_century": {
+    "type": "integer",
+    "description": "The century till which historical details are needed."
+   },
+   "include_people": {
+    "type": "boolean",
+    "description": "To include influential people related to the religion during that time period, default is False",
+    "default": false
+   }
+  },
+  "required": [
+   "religion",
+   "till_century"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00053675
+}

@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "keywords": {
+    "type": "array",
+    "items": {
+     "type": "string",
+     "maxLength": 80,
+     "pattern": "^(?:\\S+(?:\\s+|$)){1,10}$"
+    },
+    "description": "keywords\nrequired field\nThe maximum number of keywords you can specify: 700\nThe maximum number of characters for each keyword: 80\nThe maximum number of words for each keyword phrase: 10\nthe specified keywords will be converted to lowercase format, data will be provided in a separate array\nnote that if some of the keywords specified in this array are omitted in the results you receive, then our database doesn't contain such keywords and cannot return data on them\nyou will not be charged for the keywords omitted in the results",
+    "maxItems": 700
+   }
+  },
+  "required": [
+   "keywords"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00094525
+}

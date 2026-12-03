@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "date": {
+    "type": "string",
+    "default": null,
+    "description": "The date for which the stock price is requested, in the format 'YYYY-MM-DD'. If not provided, the latest available price is returned.",
+    "format": "date",
+    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.000955
+}

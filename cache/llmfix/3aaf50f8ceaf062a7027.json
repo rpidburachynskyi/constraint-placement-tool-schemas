@@ -1,0 +1,30 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "topic": {
+    "type": "string",
+    "description": "The main topic of interest."
+   },
+   "sub_topics": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Sub-topics related to main topic, Optional. Default is an empty list.",
+    "default": []
+   },
+   "region": {
+    "type": "string",
+    "description": "Region of interest for twitter search, Optional. Default is 'global'.",
+    "default": "global"
+   }
+  },
+  "required": [
+   "topic"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000633
+}

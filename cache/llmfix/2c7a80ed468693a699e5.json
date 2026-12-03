@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "company_name": {
+    "type": "string",
+    "description": "Name of the company."
+   },
+   "date": {
+    "type": "string",
+    "description": "Date of when to get the stock price. Format: yyyy-mm-dd.",
+    "format": "date"
+   },
+   "exchange": {
+    "type": "string",
+    "description": "Name of the stock exchange market where the company's stock is listed. Default is 'NASDAQ'",
+    "default": "NASDAQ"
+   }
+  },
+  "required": [
+   "company_name",
+   "date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000607
+}

@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "probability": {
+    "type": "number",
+    "description": "The probability of maintaining genetic diversity."
+   }
+  },
+  "required": [
+   "probability"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00054875
+}

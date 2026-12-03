@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "location": {
+    "type": "string",
+    "description": "The location to retrieve the UV index for."
+   },
+   "date": {
+    "type": "string",
+    "description": "The date for the UV index, in the format mm-dd-yyyy.",
+    "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])-\\d{4}$"
+   }
+  },
+  "required": [
+   "location",
+   "date"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.000736
+}

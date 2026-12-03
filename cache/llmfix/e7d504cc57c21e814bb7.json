@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "charge1": {
+    "type": "number",
+    "description": "The quantity of charge on the first body."
+   },
+   "charge2": {
+    "type": "number",
+    "description": "The quantity of charge on the second body."
+   },
+   "distance": {
+    "type": "number",
+    "description": "The distance between the two bodies."
+   },
+   "constant": {
+    "type": "number",
+    "description": "The value of the electrostatic constant. Default is 8.99e9.",
+    "default": 8990000000.0
+   }
+  },
+  "required": [
+   "charge1",
+   "charge2",
+   "distance"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00085025
+}

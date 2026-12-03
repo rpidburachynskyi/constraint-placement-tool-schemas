@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "networkIds": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "default": [],
+    "description": "Filters the returned data by network IDs."
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00048125
+}

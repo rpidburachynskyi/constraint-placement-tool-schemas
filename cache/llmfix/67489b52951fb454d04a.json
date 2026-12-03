@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "initial_speed": {
+    "type": "integer",
+    "description": "The initial speed of the object in m/s. Default is 0 for an object at rest.",
+    "default": 0
+   },
+   "time": {
+    "type": "integer",
+    "description": "The time in seconds for which the object is in free fall."
+   },
+   "gravity": {
+    "type": "number",
+    "description": "The acceleration due to gravity. Default is -9.81 m/s^2.",
+    "default": -9.81
+   }
+  },
+  "required": [
+   "time"
+  ]
+ },
+ "status": "ok",
+ "cost": 0.00068875
+}

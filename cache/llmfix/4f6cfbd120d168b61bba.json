@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-5-mini",
+ "params": {
+  "type": "object",
+  "properties": {
+   "due_date": {
+    "type": "string",
+    "description": "New due date in YYYY-MM-DD format (optional)",
+    "format": "date",
+    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+   }
+  }
+ },
+ "status": "ok",
+ "cost": 0.00058925
+}
