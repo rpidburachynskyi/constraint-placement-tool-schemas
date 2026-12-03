@@ -1,0 +1,42 @@
+{
+ "bfcl_version": "2026.3.23",
+ "items": 8059,
+ "tasks": 2317,
+ "by_ctype_source": {
+  "default/prose": 241,
+  "default/schema": 1451,
+  "enum/prose": 25,
+  "enum/schema": 1240,
+  "format/prose": 294,
+  "format/schema": 3,
+  "range/prose": 101,
+  "range/schema": 1,
+  "required/schema": 4703
+ },
+ "by_category": {
+  "simple_python": 1103,
+  "multiple": 549,
+  "parallel": 495,
+  "parallel_multiple": 1183,
+  "live_simple": 707,
+  "live_multiple": 3826,
+  "live_parallel": 57,
+  "live_parallel_multiple": 139
+ },
+ "exclusions": {
+  "required: function not called in ground truth": 7351,
+  "default: function not called in ground truth": 5523,
+  "enum: function not called in ground truth": 2746,
+  "format: function not called in ground truth": 1896,
+  "default: ground truth does not accept omission and the default": 1446,
+  "default: default is null": 549,
+  "range: function not called in ground truth": 257,
+  "enum: no ground-truth value satisfies the constraint": 106,
+  "format: no ground-truth value satisfies the constraint": 57,
+  "enum: parameter not used in ground truth": 22,
+  "format: constraint still extractable from the base description": 13,
+  "format: parameter not used in ground truth": 4,
+  "range: parameter not used in ground truth": 4,
+  "required: parameter not used in ground truth": 2
+ }
+}

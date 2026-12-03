@@ -1,0 +1,572 @@
+{
+ "bfcl_eval_version": "2026.3.23",
+ "categories": [
+  "simple_python",
+  "multiple",
+  "parallel",
+  "parallel_multiple",
+  "live_simple",
+  "live_multiple",
+  "live_parallel",
+  "live_parallel_multiple"
+ ],
+ "entries": 2351,
+ "unique_functions": 2405,
+ "unique_function_totals": {
+  "unique_params": 7473,
+  "enum_schema": 902,
+  "enum_prose_only": 43,
+  "enum_both": 36,
+  "format_schema": 2,
+  "format_prose_only": 1021,
+  "format_both": 2,
+  "range_schema": 1,
+  "range_prose_only": 263,
+  "range_both": 0,
+  "default_schema": 2214,
+  "default_prose_only": 644,
+  "default_both": 300,
+  "required_schema": 4574,
+  "required_prose_cue": 370
+ },
+ "per_category": {
+  "simple_python": {
+   "params": 1172,
+   "required": 869,
+   "enum_schema": 45,
+   "enum_prose": 11,
+   "enum_prose_only": 10,
+   "enum_both": 1,
+   "format_schema": 0,
+   "format_prose": 56,
+   "format_prose_only": 56,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 18,
+   "range_prose_only": 18,
+   "range_both": 0,
+   "default_schema": 57,
+   "default_prose": 269,
+   "default_prose_only": 258,
+   "default_both": 11,
+   "required_prose": 62
+  },
+  "multiple": {
+   "params": 1549,
+   "required": 1173,
+   "enum_schema": 45,
+   "enum_prose": 16,
+   "enum_prose_only": 15,
+   "enum_both": 1,
+   "format_schema": 2,
+   "format_prose": 38,
+   "format_prose_only": 36,
+   "format_both": 2,
+   "range_schema": 1,
+   "range_prose": 27,
+   "range_prose_only": 27,
+   "range_both": 0,
+   "default_schema": 91,
+   "default_prose": 314,
+   "default_prose_only": 295,
+   "default_both": 19,
+   "required_prose": 102
+  },
+  "parallel": {
+   "params": 558,
+   "required": 426,
+   "enum_schema": 15,
+   "enum_prose": 6,
+   "enum_prose_only": 6,
+   "enum_both": 0,
+   "format_schema": 0,
+   "format_prose": 15,
+   "format_prose_only": 15,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 4,
+   "range_prose_only": 4,
+   "range_both": 0,
+   "default_schema": 41,
+   "default_prose": 96,
+   "default_prose_only": 94,
+   "default_both": 2,
+   "required_prose": 33
+  },
+  "parallel_multiple": {
+   "params": 1365,
+   "required": 1066,
+   "enum_schema": 33,
+   "enum_prose": 16,
+   "enum_prose_only": 16,
+   "enum_both": 0,
+   "format_schema": 2,
+   "format_prose": 28,
+   "format_prose_only": 26,
+   "format_both": 2,
+   "range_schema": 1,
+   "range_prose": 25,
+   "range_prose_only": 25,
+   "range_both": 0,
+   "default_schema": 97,
+   "default_prose": 225,
+   "default_prose_only": 207,
+   "default_both": 18,
+   "required_prose": 72
+  },
+  "live_simple": {
+   "params": 805,
+   "required": 379,
+   "enum_schema": 173,
+   "enum_prose": 12,
+   "enum_prose_only": 11,
+   "enum_both": 1,
+   "format_schema": 0,
+   "format_prose": 121,
+   "format_prose_only": 121,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 46,
+   "range_prose_only": 46,
+   "range_both": 0,
+   "default_schema": 406,
+   "default_prose": 75,
+   "default_prose_only": 5,
+   "default_both": 70,
+   "required_prose": 31
+  },
+  "live_multiple": {
+   "params": 15864,
+   "required": 7951,
+   "enum_schema": 3658,
+   "enum_prose": 162,
+   "enum_prose_only": 11,
+   "enum_both": 151,
+   "format_schema": 0,
+   "format_prose": 4433,
+   "format_prose_only": 4433,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 759,
+   "range_prose_only": 759,
+   "range_both": 0,
+   "default_schema": 7823,
+   "default_prose": 1001,
+   "default_prose_only": 78,
+   "default_both": 923,
+   "required_prose": 456
+  },
+  "live_parallel": {
+   "params": 48,
+   "required": 29,
+   "enum_schema": 18,
+   "enum_prose": 2,
+   "enum_prose_only": 1,
+   "enum_both": 1,
+   "format_schema": 0,
+   "format_prose": 17,
+   "format_prose_only": 17,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 0,
+   "range_prose_only": 0,
+   "range_both": 0,
+   "default_schema": 19,
+   "default_prose": 1,
+   "default_prose_only": 0,
+   "default_both": 1,
+   "required_prose": 2
+  },
+  "live_parallel_multiple": {
+   "params": 313,
+   "required": 169,
+   "enum_schema": 82,
+   "enum_prose": 4,
+   "enum_prose_only": 1,
+   "enum_both": 3,
+   "format_schema": 0,
+   "format_prose": 79,
+   "format_prose_only": 79,
+   "format_both": 0,
+   "range_schema": 0,
+   "range_prose": 24,
+   "range_prose_only": 24,
+   "range_both": 0,
+   "default_schema": 144,
+   "default_prose": 13,
+   "default_prose_only": 0,
+   "default_both": 13,
+   "required_prose": 15
+  }
+ },
+ "prose_only_examples": {
+  "default": [
+   {
+    "id": "simple_python_0",
+    "func": "calculate_triangle_area",
+    "param": "unit",
+    "desc": "The unit of measure (defaults to 'units' if not specified)"
+   },
+   {
+    "id": "simple_python_2",
+    "func": "math.hypot",
+    "param": "z",
+    "desc": "Optional. The z-coordinate value. Default is 0."
+   },
+   {
+    "id": "simple_python_5",
+    "func": "solve_quadratic",
+    "param": "root_type",
+    "desc": "The type of roots to return: 'real' for real roots, 'all' for both real and complex roots. Default value is 'real'."
+   },
+   {
+    "id": "simple_python_7",
+    "func": "calculate_circumference",
+    "param": "unit",
+    "desc": "The unit of measurement for the radius. Default is 'cm'."
+   },
+   {
+    "id": "simple_python_8",
+    "func": "geometry.area_circle",
+    "param": "units",
+    "desc": "The units in which the radius is measured (defaults to 'meters')."
+   },
+   {
+    "id": "simple_python_9",
+    "func": "geometry.calculate_area_circle",
+    "param": "unit",
+    "desc": "The measurement unit of the radius (optional parameter, default is 'units')."
+   },
+   {
+    "id": "simple_python_10",
+    "func": "calculate_area",
+    "param": "unit",
+    "desc": "The unit of measure used. Defaults to 'cm'."
+   },
+   {
+    "id": "simple_python_12",
+    "func": "geometry.circumference",
+    "param": "units",
+    "desc": "Units for the output circumference measurement. Default is 'cm'."
+   },
+   {
+    "id": "simple_python_13",
+    "func": "calculate_area_under_curve",
+    "param": "method",
+    "desc": "The numerical method to approximate the area under the curve. The default value is 'trapezoidal'."
+   },
+   {
+    "id": "simple_python_14",
+    "func": "calculate_derivative",
+    "param": "x_value",
+    "desc": "The x-value at which the derivative is calculated. Optional, default to 0.00."
+   },
+   {
+    "id": "simple_python_15",
+    "func": "integrate",
+    "param": "method",
+    "desc": "The method of numerical integration to use. Choices are 'trapezoid' or 'simpson'. Default is 'trapezoid'."
+   },
+   {
+    "id": "simple_python_16",
+    "func": "calculus.derivative",
+    "param": "function_variable",
+    "desc": "The variable present in the function, for instance x or y, etc. Default is 'x'."
+   },
+   {
+    "id": "simple_python_17",
+    "func": "get_prime_factors",
+    "param": "formatted",
+    "desc": "Return formatted string if true, array if false. Default is true."
+   },
+   {
+    "id": "simple_python_23",
+    "func": "prime_factorize",
+    "param": "return_type",
+    "desc": "Determines the format of the returned prime factorization. Can be 'list' for a list of all prime factors or 'dictionary' for a count of each prime factor. Default is 'list'."
+   },
+   {
+    "id": "simple_python_25",
+    "func": "calculate_final_velocity",
+    "param": "initial_velocity",
+    "desc": "The initial velocity of the object in m/s. Default is zero."
+   }
+  ],
+  "format": [
+   {
+    "id": "simple_python_17",
+    "func": "get_prime_factors",
+    "param": "formatted",
+    "desc": "Return formatted string if true, array if false. Default is true."
+   },
+   {
+    "id": "simple_python_23",
+    "func": "prime_factorize",
+    "param": "return_type",
+    "desc": "Determines the format of the returned prime factorization. Can be 'list' for a list of all prime factors or 'dictionary' for a count of each prime factor. Default is 'list'."
+   },
+   {
+    "id": "simple_python_33",
+    "func": "get_directions",
+    "param": "route_type",
+    "desc": "Type of route to use (e.g., 'fastest', 'scenic'). Default is 'fastest'."
+   },
+   {
+    "id": "simple_python_35",
+    "func": "vegan_restaurant.find_nearby",
+    "param": "location",
+    "desc": "The city and state, e.g. New York, NY, you should format it as City, State."
+   },
+   {
+    "id": "simple_python_35",
+    "func": "vegan_restaurant.find_nearby",
+    "param": "operating_hours",
+    "desc": "Preferred latest closing time of the restaurant. E.g. if 11 is given, then restaurants that close at or after 11 PM will be considered. This is in 24 hour format. Default is 24."
+   },
+   {
+    "id": "simple_python_36",
+    "func": "get_shortest_driving_distance",
+    "param": "origin",
+    "desc": "Starting point of the journey. You should format it as city name like Boston."
+   },
+   {
+    "id": "simple_python_36",
+    "func": "get_shortest_driving_distance",
+    "param": "destination",
+    "desc": "End point of the journey. You should format it as city name like Boston."
+   },
+   {
+    "id": "simple_python_37",
+    "func": "route.estimate_time",
+    "param": "start_location",
+    "desc": "The starting point for the journey. It should be format as city name such as Boston."
+   },
+   {
+    "id": "simple_python_37",
+    "func": "route.estimate_time",
+    "param": "end_location",
+    "desc": "The destination for the journey. It should be format as city name such as Boston."
+   },
+   {
+    "id": "simple_python_53",
+    "func": "fetch_DNA_sequence",
+    "param": "format",
+    "desc": "Optional parameter to get sequence in specific format (default to 'fasta')."
+   },
+   {
+    "id": "simple_python_63",
+    "func": "genetics.calculate_similarity",
+    "param": "format",
+    "desc": "The format of the result (percentage or fraction). Default is percentage."
+   },
+   {
+    "id": "simple_python_66",
+    "func": "ecology_data.precipitation_stats",
+    "param": "location",
+    "desc": "The name of the location, e.g., 'Amazon rainforest'."
+   },
+   {
+    "id": "simple_python_78",
+    "func": "average_temperature",
+    "param": "location",
+    "desc": "The city to get the average temperature for. It should format as city name such as Boston."
+   },
+   {
+    "id": "simple_python_80",
+    "func": "find_restaurants",
+    "param": "location",
+    "desc": "The specific location or area. The location should be in the format of District, City."
+   },
+   {
+    "id": "simple_python_85",
+    "func": "geo_distance.calculate",
+    "param": "start_location",
+    "desc": "The starting location for the distance calculation. Specify the location in the format of City, State."
+   }
+  ],
+  "enum": [
+   {
+    "id": "simple_python_23",
+    "func": "prime_factorize",
+    "param": "return_type",
+    "desc": "Determines the format of the returned prime factorization. Can be 'list' for a list of all prime factors or 'dictionary' for a count of each prime factor. Default is 'list'."
+   },
+   {
+    "id": "simple_python_45",
+    "func": "thermo.calculate_energy",
+    "param": "phase_transition",
+    "desc": "Phase transition. Can be 'melting', 'freezing', 'vaporization', 'condensation'."
+   },
+   {
+    "id": "simple_python_180",
+    "func": "lawsuits_search",
+    "param": "case_type",
+    "desc": "The type of the case. Options include: 'civil', 'criminal', 'small_claims', etc. Default is 'all'."
+   },
+   {
+    "id": "simple_python_212",
+    "func": "get_stock_info",
+    "param": "detail_level",
+    "desc": "Level of detail for stock information. Can be 'summary' or 'detailed'."
+   },
+   {
+    "id": "simple_python_253",
+    "func": "retrieve_religion_info",
+    "param": "detail_level",
+    "desc": "Level of detail for the returned information, either 'summary' or 'full'."
+   },
+   {
+    "id": "simple_python_316",
+    "func": "get_sport_ranking",
+    "param": "gender",
+    "desc": "Gender of the player. This is optional. The possible values are male or female."
+   },
+   {
+    "id": "simple_python_318",
+    "func": "get_team_ranking",
+    "param": "gender",
+    "desc": "The gender of the team. It can be either 'men' or 'women'. Default is 'men'."
+   },
+   {
+    "id": "simple_python_341",
+    "func": "deck_of_cards.odds",
+    "param": "suit",
+    "desc": "The card suit. Valid values include: 'spades', 'clubs', 'hearts', 'diamonds'."
+   },
+   {
+    "id": "simple_python_346",
+    "func": "get_collectables_in_season",
+    "param": "item_type",
+    "desc": "The type of item to search for. Default is 'all'. Possible values: 'all', 'bug', 'fish', 'sea creatures', etc."
+   },
+   {
+    "id": "simple_python_384",
+    "func": "hotel_booking.book",
+    "param": "room_type",
+    "desc": "The type of the room, default is 'Standard'. Options are 'Standard', 'Deluxe', 'Suite'."
+   },
+   {
+    "id": "multiple_10",
+    "func": "database.modify_columns",
+    "param": "operation",
+    "desc": "The operation to carry out on the table. Can be 'delete' or 'add'."
+   },
+   {
+    "id": "multiple_23",
+    "func": "basketball.game_stats.get",
+    "param": "team1",
+    "desc": "One of the competing teams in the game."
+   },
+   {
+    "id": "multiple_23",
+    "func": "basketball.game_stats.get",
+    "param": "team2",
+    "desc": "One of the competing teams in the game."
+   },
+   {
+    "id": "multiple_35",
+    "func": "calculate_lcm",
+    "param": "method",
+    "desc": "The specific method to use in the calculation. Supported values: 'standard', 'reduced'. Default 'standard'"
+   },
+   {
+    "id": "multiple_46",
+    "func": "sort_list",
+    "param": "order",
+    "desc": "The order in which to sort the elements. This can be 'asc' for ascending order, or 'desc' for descending order."
+   }
+  ],
+  "range": [
+   {
+    "id": "simple_python_34",
+    "func": "travel_itinerary_generator",
+    "param": "daily_budget",
+    "desc": "The maximum daily budget for the trip."
+   },
+   {
+    "id": "simple_python_72",
+    "func": "calculate_fitness",
+    "param": "trait_values",
+    "desc": "List of trait values, which are decimal numbers between 0 and 1, where 1 represents the trait maximally contributing to fitness."
+   },
+   {
+    "id": "simple_python_106",
+    "func": "train_random_forest_classifier",
+    "param": "max_depth",
+    "desc": "The maximum depth of the trees in the forest."
+   },
+   {
+    "id": "simple_python_109",
+    "func": "random_forest.train",
+    "param": "max_depth",
+    "desc": "The maximum depth of the tree."
+   },
+   {
+    "id": "simple_python_170",
+    "func": "law_case_search.find_historical",
+    "param": "from_year",
+    "desc": "The start year for the range of the case. The case should happen after this year."
+   },
+   {
+    "id": "simple_python_170",
+    "func": "law_case_search.find_historical",
+    "param": "to_year",
+    "desc": "The end year for the range of the case. The case should happen before this year."
+   },
+   {
+    "id": "simple_python_188",
+    "func": "weather.humidity_forecast",
+    "param": "min_humidity",
+    "desc": "Minimum level of humidity (in percentage) to filter the result. Default is 0."
+   },
+   {
+    "id": "simple_python_204",
+    "func": "restaurant.find_nearby",
+    "param": "max_distance",
+    "desc": "Maximum distance (in miles) within which to search for restaurants. Default is 5."
+   },
+   {
+    "id": "simple_python_285",
+    "func": "find_concert",
+    "param": "price",
+    "desc": "Maximum ticket price."
+   },
+   {
+    "id": "simple_python_287",
+    "func": "concert.search",
+    "param": "price_range",
+    "desc": "Expected price range of the concert tickets. Default is 'free'."
+   },
+   {
+    "id": "simple_python_331",
+    "func": "board_game.chess.get_top_players",
+    "param": "minimum_rating",
+    "desc": "Minimum rating to filter the players."
+   },
+   {
+    "id": "simple_python_351",
+    "func": "multiplayer_game_finder",
+    "param": "rating",
+    "desc": "Desired minimum game rating on a 5.0 scale."
+   },
+   {
+    "id": "simple_python_354",
+    "func": "get_vegan_recipe",
+    "param": "cooking_time",
+    "desc": "The maximum cooking time for the recipe in minutes."
+   },
+   {
+    "id": "simple_python_356",
+    "func": "recipe_finder.find",
+    "param": "prep_time",
+    "desc": "The maximum amount of time (in minutes) the preparation should take. Default is 60 minutes."
+   },
+   {
+    "id": "simple_python_358",
+    "func": "recipe_search",
+    "param": "time_limit",
+    "desc": "The maximum time to prepare the recipe in minutes. Default is 60 minutes."
+   }
+  ]
+ }
+}

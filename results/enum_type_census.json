@@ -1,0 +1,114 @@
+{
+ "unique_functions": 2404,
+ "functions_with_enum_type_conflict": 11,
+ "tasks_affected": 49,
+ "examples": [
+  {
+   "function": "extract_parameters_v1",
+   "param": "metrics",
+   "type": "array",
+   "bad": [
+    "favorability",
+    "admired employer",
+    "buzz",
+    "community impact"
+   ]
+  },
+  {
+   "function": "get_sensor_readings_latest",
+   "param": "metrics",
+   "type": "array",
+   "bad": [
+    "temperature",
+    "humidity",
+    "co2",
+    "battery"
+   ]
+  },
+  {
+   "function": "get_sensor_readings_history_by_interval",
+   "param": "models",
+   "type": "array",
+   "bad": [
+    "MT10",
+    "MT11",
+    "MT12",
+    "MT14"
+   ]
+  },
+  {
+   "function": "Travel_1_FindAttractions",
+   "param": "free_entry",
+   "type": "boolean",
+   "bad": [
+    "True",
+    "False",
+    "dontcare"
+   ]
+  },
+  {
+   "function": "Travel_1_FindAttractions",
+   "param": "free_entry",
+   "type": "boolean",
+   "bad": [
+    "True",
+    "False",
+    "dontcare"
+   ]
+  },
+  {
+   "function": "Hotels_2_SearchHouse",
+   "param": "number_of_adults",
+   "type": "integer",
+   "bad": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "function": "Hotels_2_BookHouse",
+   "param": "number_of_adults",
+   "type": "integer",
+   "bad": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "function": "Hotels_2_SearchHouse",
+   "param": "number_of_adults",
+   "type": "integer",
+   "bad": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "function": "get_service_providers",
+   "param": "professional_group_id",
+   "type": "integer",
+   "bad": [
+    "Group A",
+    "Group B",
+    "Group C"
+   ]
+  },
+  {
+   "function": "Hotels_2_SearchHouse",
+   "param": "number_of_adults",
+   "type": "integer",
+   "bad": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ]
+}
