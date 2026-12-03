@@ -46,17 +46,17 @@ Everything in the manuscript is computed from `results/`:
     main_gemini-2.5-flash-lite main_mistral-small-3.2 main_gpt-oss-20b main_gemma-3-27b
 .venv/bin/python -m src.analyze_extra
 .venv/bin/python -m src.analyze_more
-gunzip -k cache/runs/diag_finish_error.jsonl.gz
+gunzip -k cache/runs/*.jsonl.gz          # analyze_sens reads the raw responses
 .venv/bin/python -m src.analyze_sens
 .venv/bin/python -m src.final_ci
 .venv/bin/python -m src.tables          # -> draft/tables.json
 .venv/bin/python -m src.figures en      # -> figures/fig*_en.png
 ```
 
-Bootstrap analyses use 10,000 resamples with fixed seeds, so the outputs match the committed files.
+Bootstrap analyses use 10,000 resamples with fixed seeds. Run from a clean environment on 08.11.2026, these commands
+reproduced every committed file in `results/` and `figures/` byte for byte.
 
-To re-score from the raw responses, decompress them first (`gunzip -k cache/runs/*.jsonl.gz`) and run
-`python -m src.score <run> …`.
+To re-score from the raw responses (decompressed as above), run `python -m src.score <run> …`.
 
 ## Re-running the models
 
