@@ -1,0 +1,1305 @@
+[
+ {
+  "item": "F006",
+  "corpus": "automatelab",
+  "stratum": "S1",
+  "tool": "al:mcp-grafana-npx:alerting_manage_rules",
+  "param": "limit_alerts",
+  "schema": {
+   "type": "integer"
+  },
+  "description": "Limit alert instances per rule. For list: 0 omits alerts. For get: <=0 defaults to 200. Max 200.",
+  "system": "deterministic",
+  "false_type": "default",
+  "proposal": {
+   "default": 200,
+   "maximum": 200
+  },
+  "majority_types": [
+   "range"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 200
+    }
+   ],
+   "K": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 200
+    }
+   ],
+   "L": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 200
+    }
+   ]
+  },
+  "shown_proposal": {
+   "default": 200
+  },
+  "card": "C20"
+ },
+ {
+  "item": "F008",
+  "corpus": "automatelab",
+  "stratum": "S3",
+  "tool": "al:elevenlabs-mcp-server:Get_Documentation_From_Knowledge_Base",
+  "param": "xi-api-key",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Your API key. This is required by most endpoints to access our API programmatically. You can view your xi-api-key using the 'Profile' tab on the website.",
+  "system": "llm",
+  "false_type": "required",
+  "proposal": {
+   "type": "string",
+   "description": "Your API key. This is required by most endpoints to access our API programmatically. You can view your xi-api-key using the 'Profile' tab on the website."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "required": true
+  },
+  "card": "C01"
+ },
+ {
+  "item": "F010",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_176-73-0:http_request",
+  "param": "payload_json",
+  "schema": {
+   "type": "string",
+   "default": "{}"
+  },
+  "description": "A JSON-formatted string that contains the payload data to be sent with the request. Must be a valid JSON string.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "default": "{}",
+   "description": "A JSON-formatted string that contains the payload data to be sent with the request. Must be a valid JSON string.",
+   "pattern": "^(?:\\s*(?:\\{[\\s\\S]*\\}|\\[[\\s\\S]*\\])\\s*)$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^(?:\\s*(?:\\{[\\s\\S]*\\}|\\[[\\s\\S]*\\])\\s*)$"
+  },
+  "card": "C19"
+ },
+ {
+  "item": "F037",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:mcp-server:brain_from_git",
+  "param": "repo_path",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Path to git repository (default: current directory)",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "string",
+   "description": "Path to git repository (default: current directory)",
+   "default": "."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": "."
+  },
+  "card": "C18"
+ },
+ {
+  "item": "F051",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_658-162-0:Events_3_FindEvents",
+  "param": "date",
+  "schema": {
+   "type": "string",
+   "default": "dontcare"
+  },
+  "description": "The date of the event in the format 'YYYY-MM-DD'. If 'dontcare' is specified, any date will be considered. The default value 'dontcare' represents no specific date preference.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "default": "dontcare",
+   "pattern": "^(?:dontcare|\\d{4}-\\d{2}-\\d{2})$",
+   "description": "The date of the event in the format 'YYYY-MM-DD'. If 'dontcare' is specified, any date will be considered. The default value 'dontcare' represents no specific date preference."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^(?:dontcare|\\d{4}-\\d{2}-\\d{2})$"
+  },
+  "card": "C03"
+ },
+ {
+  "item": "F052",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_412-141-1:Movies_1_BuyMovieTickets",
+  "param": "location",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The city in which the movie theater is located, in the format of 'City, State', such as 'Los Angeles, CA'. State names must be abbreviated",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The city in which the movie theater is located, in the format of 'City, State', such as 'Los Angeles, CA'. State names must be abbreviated",
+   "pattern": "^[^,]+, [A-Z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[^,]+, [A-Z]{2}$"
+  },
+  "card": "C10"
+ },
+ {
+  "item": "F057",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:elevenlabs-mcp-server:Get_Convai_Workspace_Secrets",
+  "param": "page_size",
+  "schema": {
+   "type": "string"
+  },
+  "description": "How many documents to return at maximum. Can not exceed 100. If not provided, returns all secrets.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "How many documents to return at maximum. Can not exceed 100. If not provided, returns all secrets.",
+   "pattern": "^(?:100|[0-9]{1,2})$"
+  },
+  "majority_types": [
+   "range"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 100
+    }
+   ],
+   "K": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 100
+    }
+   ],
+   "L": [
+    {
+     "type": "range",
+     "keyword": "maximum",
+     "value": 100
+    }
+   ]
+  },
+  "shown_proposal": {
+   "pattern": "^(?:100|[0-9]{1,2})$"
+  },
+  "card": "C34"
+ },
+ {
+  "item": "F058",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_251-115-0:project_api.ProjectApi.get_project_by_name_and_version",
+  "param": "version",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The version identifier of the project, typically in the format 'major.minor.patch' (e.g., '1.2.3').",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The version identifier of the project, typically in the format 'major.minor.patch' (e.g., '1.2.3').",
+   "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "card": "C38"
+ },
+ {
+  "item": "F064",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_560-155-0:Hotels_2_BookHouse",
+  "param": "where_to",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The location of the house in the format of 'City, State', such as 'Berkeley, CA' or 'New York, NY'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The location of the house in the format of 'City, State', such as 'Berkeley, CA' or 'New York, NY'.",
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z]{2}$"
+  },
+  "card": "C04"
+ },
+ {
+  "item": "F066",
+  "corpus": "bfcl",
+  "stratum": "S1",
+  "tool": "bfcl:parallel_multiple_189:vegan_restaurant.find_nearby",
+  "param": "operating_hours",
+  "schema": {
+   "type": "integer"
+  },
+  "description": "Preferred latest closing time of the restaurant. E.g. if 11 is given, then restaurants that close at or after 11 PM will be considered. This is in 24 hour format. Default is 24",
+  "system": "llm",
+  "false_type": "range",
+  "proposal": {
+   "type": "integer",
+   "description": "Preferred latest closing time of the restaurant. E.g. if 11 is given, then restaurants that close at or after 11 PM will be considered. This is in 24 hour format. Default is 24",
+   "minimum": 0,
+   "maximum": 24,
+   "default": 24
+  },
+  "majority_types": [
+   "default"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": 24
+    }
+   ],
+   "K": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": 24
+    }
+   ],
+   "L": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": 24
+    }
+   ]
+  },
+  "shown_proposal": {
+   "minimum": 0,
+   "maximum": 24
+  },
+  "card": "C17"
+ },
+ {
+  "item": "F088",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:multiple_69:MBTI.analyse",
+  "param": "thinking_vs_feeling",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Preference of user between thinking and feeling.",
+  "system": "llm",
+  "false_type": "enum",
+  "proposal": {
+   "type": "string",
+   "description": "Preference of user between thinking and feeling.",
+   "enum": [
+    "thinking",
+    "feeling"
+   ]
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "enum": [
+    "thinking",
+    "feeling"
+   ]
+  },
+  "card": "C13"
+ },
+ {
+  "item": "F093",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_178-75-0:OpenWeatherMap.get_current_weather",
+  "param": "location",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The location for which to fetch weather information, specified in the format of 'City, Country'. For example, 'Seoul, South Korea'. The input must be in English.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The location for which to fetch weather information, specified in the format of 'City, Country'. For example, 'Seoul, South Korea'. The input must be in English.",
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z .'-]+$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z .'-]+$"
+  },
+  "card": "C06"
+ },
+ {
+  "item": "F100",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:agent-passport-system-mcp:aps_create_attribution_receipt",
+  "param": "ttl_ms",
+  "schema": {
+   "type": "number"
+  },
+  "description": "Receipt TTL in ms (default: 24h)",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "number",
+   "description": "Receipt TTL in ms (default: 24h)",
+   "default": 86400000
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": 86400000
+  },
+  "card": "C11"
+ },
+ {
+  "item": "F114",
+  "corpus": "bfcl",
+  "stratum": "S1",
+  "tool": "bfcl:simple_python_276:museum_working_hours.get",
+  "param": "day",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Specific day of the week. Default is 'Monday'",
+  "system": "llm",
+  "false_type": "enum",
+  "proposal": {
+   "type": "string",
+   "description": "Specific day of the week. Default is 'Monday'",
+   "enum": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "default": "Monday"
+  },
+  "majority_types": [
+   "default"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "Monday"
+    }
+   ],
+   "K": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "Monday"
+    }
+   ],
+   "L": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "Monday"
+    }
+   ]
+  },
+  "shown_proposal": {
+   "enum": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ]
+  },
+  "card": "C02"
+ },
+ {
+  "item": "F116",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_396-139-0:Events_3_FindEvents",
+  "param": "city",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The city where the event is taking place, in the format 'City, State' or 'City, Country' (e.g., 'New York, NY' or 'London, UK'). State names must be abbreviated with two letters.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The city where the event is taking place, in the format 'City, State' or 'City, Country' (e.g., 'New York, NY' or 'London, UK'). State names must be abbreviated with two letters.",
+   "pattern": "^[A-Za-z][A-Za-z .'\\-]*, ([A-Za-z]{2}|[A-Za-z][A-Za-z .'\\-]*)$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z][A-Za-z .'\\-]*, ([A-Za-z]{2}|[A-Za-z][A-Za-z .'\\-]*)$"
+  },
+  "card": "C33"
+ },
+ {
+  "item": "F126",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_186-81-0:get_current_weather",
+  "param": "location",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The location for which to obtain weather information, in the format of 'City, State', such as 'San Francisco, CA'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The location for which to obtain weather information, in the format of 'City, State', such as 'San Francisco, CA'.",
+   "pattern": "^[A-Za-z .'\\-]+, [A-Z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z .'\\-]+, [A-Z]{2}$"
+  },
+  "card": "C24"
+ },
+ {
+  "item": "F129",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:mcp-server:getNFTMetadata",
+  "param": "tokenId",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The ID of the token. Can be in hex or decimal format.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The ID of the token. Can be in hex or decimal format.",
+   "pattern": "^(?:0x[0-9a-fA-F]+|[0-9]+)$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^(?:0x[0-9a-fA-F]+|[0-9]+)$"
+  },
+  "card": "C05"
+ },
+ {
+  "item": "F131",
+  "corpus": "automatelab",
+  "stratum": "S3",
+  "tool": "al:github-copilot-app-modernization-mcp-server:appmod-summarize-result",
+  "param": "workspaceFolder",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The full path of the workspace folder. Use '/' as path separator.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The full path of the workspace folder. Use '/' as path separator.",
+   "pattern": "^/(?!.*\\\\).*$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^/(?!.*\\\\).*$"
+  },
+  "card": "C29"
+ },
+ {
+  "item": "F146",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:mcp-server:perps_deposit",
+  "param": "walletId",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Optional wallet ID (defaults to authenticated wallet)",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "string",
+   "description": "Optional wallet ID (defaults to authenticated wallet)",
+   "default": "authenticated wallet"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": "authenticated wallet"
+  },
+  "card": "C25"
+ },
+ {
+  "item": "F154",
+  "corpus": "automatelab",
+  "stratum": "S1",
+  "tool": "al:kosyak-evm-mcp-server:get_logs",
+  "param": "toBlock",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Ending block number (as string) or 'latest'. Defaults to 'latest'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "Ending block number (as string) or 'latest'. Defaults to 'latest'.",
+   "pattern": "^(?:latest|[0-9]+)$",
+   "default": "latest"
+  },
+  "majority_types": [
+   "default"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "latest"
+    }
+   ],
+   "K": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "latest"
+    }
+   ],
+   "L": [
+    {
+     "type": "default",
+     "keyword": "default",
+     "value": "latest"
+    }
+   ]
+  },
+  "shown_proposal": {
+   "pattern": "^(?:latest|[0-9]+)$"
+  },
+  "card": "C14"
+ },
+ {
+  "item": "F164",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:roblox-mcp:manage_properties",
+  "param": "recursive",
+  "schema": {
+   "type": "boolean"
+  },
+  "description": "[PRO] Modify all descendants, not just immediate children. Used by: modify_children. Default: false.",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "boolean",
+   "description": "[PRO] Modify all descendants, not just immediate children. Used by: modify_children. Default: false.",
+   "default": false
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": false
+  },
+  "card": "C37"
+ },
+ {
+  "item": "F165",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_538-152-0:Homes_2_FindHomeByArea",
+  "param": "area",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The city where the property is located, in the format of 'City, State' (e.g., 'San Francisco, CA'). State names must be abbreviated",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The city where the property is located, in the format of 'City, State' (e.g., 'San Francisco, CA'). State names must be abbreviated",
+   "pattern": "^[A-Za-zÀ-ÖØ-öø-ÿ0-9 .\\-']+,\\s*[A-Z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-zÀ-ÖØ-öø-ÿ0-9 .\\-']+,\\s*[A-Z]{2}$"
+  },
+  "card": "C12"
+ },
+ {
+  "item": "F168",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_178-75-0:HNA_NEWS.search",
+  "param": "language",
+  "schema": {
+   "type": "string",
+   "default": "en"
+  },
+  "description": "The language preference for the news results, formatted as an ISO 639-1 two-letter language code.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "default": "en",
+   "pattern": "^[a-z]{2}$",
+   "description": "The language preference for the news results, formatted as an ISO 639-1 two-letter language code."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[a-z]{2}$"
+  },
+  "card": "C07"
+ },
+ {
+  "item": "F186",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:ue-mcp:editor",
+  "param": "includeContent",
+  "schema": {
+   "type": "boolean"
+  },
+  "description": "save_dirty: include content packages (default true)",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "boolean",
+   "description": "save_dirty: include content packages (default true)",
+   "default": true
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": true
+  },
+  "card": "C27"
+ },
+ {
+  "item": "F195",
+  "corpus": "automatelab",
+  "stratum": "S1",
+  "tool": "al:dataforseo-mcp-server:ai_opt_llm_ment_agg_metrics",
+  "param": "target",
+  "schema": {
+   "type": "array",
+   "items": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "domain": {
+        "type": "string",
+        "description": "Target domain to search for LLM mentions"
+       },
+       "search_filter": {
+        "type": "string",
+        "enum": [
+         "include",
+         "exclude"
+        ],
+        "description": "Search filter to apply (include or exclude)"
+       },
+       "search_scope": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "enum": [
+          "any",
+          "question",
+          "answer"
+         ]
+        },
+        "description": "Target search scope for LLM mentions"
+       }
+      },
+      "required": [
+       "domain"
+      ],
+      "additionalProperties": false
+     },
+     {
+      "type": "object",
+      "properties": {
+       "keyword": {
+        "type": "string",
+        "description": "Target keyword to search for LLM mentions"
+       },
+       "match_type": {
+        "type": "string",
+        "enum": [
+         "word_match",
+         "partial_match"
+        ],
+        "description": "Match type for the keyword"
+       },
+       "search_filter": {
+        "type": "string",
+        "enum": [
+         "include",
+         "exclude"
+        ],
+        "description": "Search filter to apply (include or exclude)"
+       },
+       "search_scope": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "enum": [
+          "any",
+          "question",
+          "answer"
+         ]
+        },
+        "description": "Target search scope for LLM mentions"
+       }
+      },
+      "required": [
+       "keyword"
+      ],
+      "additionalProperties": false
+     }
+    ]
+   }
+  },
+  "description": "Array of target objects to search for LLM mentions. Each object must contain either 'domain' or 'keyword'. Maximum number of targets: 1000",
+  "system": "deterministic",
+  "false_type": "enum",
+  "proposal": {
+   "items.enum": [
+    "domain",
+    "keyword"
+   ]
+  },
+  "majority_types": [
+   "range"
+  ],
+  "annotators": {
+   "J": [
+    {
+     "type": "range",
+     "keyword": "maxItems",
+     "value": 1000
+    }
+   ],
+   "K": [
+    {
+     "type": "range",
+     "keyword": "maxItems",
+     "value": 1000
+    }
+   ],
+   "L": [
+    {
+     "type": "range",
+     "keyword": "maxItems",
+     "value": 1000
+    }
+   ]
+  },
+  "shown_proposal": {
+   "items.enum": [
+    "domain",
+    "keyword"
+   ]
+  },
+  "card": "C26"
+ },
+ {
+  "item": "F196",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_simple_183-108-0:getDataForProfessional",
+  "param": "districts_name",
+  "schema": {
+   "type": "string",
+   "default": "All districts"
+  },
+  "description": "The name of the district in the format of 'District, Province'. If not specified, the search will include all districts within the province.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "default": "All districts",
+   "pattern": "^[^,]+,\\s*[^,]+$",
+   "description": "The name of the district in the format of 'District, Province'. If not specified, the search will include all districts within the province."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[^,]+,\\s*[^,]+$"
+  },
+  "card": "C31"
+ },
+ {
+  "item": "F198",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_560-155-0:Events_3_FindEvents",
+  "param": "city",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The name of the city where the event is happening, formatted as 'City, State' or 'City' if the city does not have a state. For example, 'New York, NY' or 'Paris'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The name of the city where the event is happening, formatted as 'City, State' or 'City' if the city does not have a state. For example, 'New York, NY' or 'Paris'.",
+   "pattern": "^[^,]+(?:,\\s*[^,]+)?$",
+   "minLength": 1
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[^,]+(?:,\\s*[^,]+)?$"
+  },
+  "card": "C32"
+ },
+ {
+  "item": "F198",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_560-155-0:Events_3_FindEvents",
+  "param": "city",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The name of the city where the event is happening, formatted as 'City, State' or 'City' if the city does not have a state. For example, 'New York, NY' or 'Paris'.",
+  "system": "llm",
+  "false_type": "range",
+  "proposal": {
+   "type": "string",
+   "description": "The name of the city where the event is happening, formatted as 'City, State' or 'City' if the city does not have a state. For example, 'New York, NY' or 'Paris'.",
+   "pattern": "^[^,]+(?:,\\s*[^,]+)?$",
+   "minLength": 1
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "minLength": 1
+  },
+  "card": "C09"
+ },
+ {
+  "item": "F205",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:mcp-swiss:get_waste_calendar",
+  "param": "year",
+  "schema": {
+   "type": "number"
+  },
+  "description": "Year (e.g. 2026). Defaults to the current year.",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "number",
+   "description": "Year (e.g. 2026). Defaults to the current year.",
+   "default": 2026
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": 2026
+  },
+  "card": "C16"
+ },
+ {
+  "item": "F209",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_485-147-0:Events_3_FindEvents",
+  "param": "city",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The name of the city where the event is taking place, formatted as 'City, State' or 'City, Country', e.g., 'New York, NY' or 'London, UK'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The name of the city where the event is taking place, formatted as 'City, State' or 'City, Country', e.g., 'New York, NY' or 'London, UK'.",
+   "pattern": "^[^,]+,\\s*[^,]+$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[^,]+,\\s*[^,]+$"
+  },
+  "card": "C23"
+ },
+ {
+  "item": "F210",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:mcp-server:perps_history",
+  "param": "walletId",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Optional wallet ID (defaults to authenticated wallet)",
+  "system": "llm",
+  "false_type": "default",
+  "proposal": {
+   "type": "string",
+   "description": "Optional wallet ID (defaults to authenticated wallet)",
+   "default": "authenticated wallet"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "default": "authenticated wallet"
+  },
+  "card": "C30"
+ },
+ {
+  "item": "F215",
+  "corpus": "bfcl",
+  "stratum": "S3",
+  "tool": "bfcl:parallel_104:calculate_entropy_change",
+  "param": "final_temp",
+  "schema": {
+   "type": "integer"
+  },
+  "description": "The final temperature in Kelvin.",
+  "system": "llm",
+  "false_type": "range",
+  "proposal": {
+   "type": "integer",
+   "description": "The final temperature in Kelvin.",
+   "minimum": 0
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "minimum": 0
+  },
+  "card": "C28"
+ },
+ {
+  "item": "F219",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_903-186-0:Trains_1_GetTrainTickets",
+  "param": "to",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The destination city for the train journey, in the format 'City, State', such as 'Berkeley, CA' or 'New York, NY'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The destination city for the train journey, in the format 'City, State', such as 'Berkeley, CA' or 'New York, NY'.",
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z .'-]+, [A-Za-z]{2}$"
+  },
+  "card": "C36"
+ },
+ {
+  "item": "F252",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_49-19-0:interviewer_review.get",
+  "param": "name",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The full name of the interviewer, formatted as 'First Last'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The full name of the interviewer, formatted as 'First Last'.",
+   "pattern": "^[^\\s]+ [^\\s]+$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[^\\s]+ [^\\s]+$"
+  },
+  "card": "C08"
+ },
+ {
+  "item": "F253",
+  "corpus": "automatelab",
+  "stratum": "S2",
+  "tool": "al:targetprocess-mcp-server:create_feature",
+  "param": "description",
+  "schema": {
+   "type": "string"
+  },
+  "description": "Optional feature description (when provided, format as HTML)",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "Optional feature description (when provided, format as HTML)",
+   "pattern": ".*<[^>]+>.*"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": ".*<[^>]+>.*"
+  },
+  "card": "C22"
+ },
+ {
+  "item": "F257",
+  "corpus": "automatelab",
+  "stratum": "S3",
+  "tool": "al:ollama-intern-mcp:ollama_corpus_amend",
+  "param": "file_path",
+  "schema": {
+   "type": "string",
+   "minLength": 1
+  },
+  "description": "Absolute file path this content is associated with. Validated against the manifest's allowed-roots policy even if no file exists there.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "^(?:/|[A-Za-z]:\\\\|[A-Za-z]:/).*$",
+   "description": "Absolute file path this content is associated with. Validated against the manifest's allowed-roots policy even if no file exists there."
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^(?:/|[A-Za-z]:\\\\|[A-Za-z]:/).*$"
+  },
+  "card": "C35"
+ },
+ {
+  "item": "F262",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_379-136-0:RentalCars_3_ReserveCar",
+  "param": "pickup_location",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The location where the car will be picked up, in the format of 'City, State', such as 'Los Angeles, CA' or 'New York, NY'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The location where the car will be picked up, in the format of 'City, State', such as 'Los Angeles, CA' or 'New York, NY'.",
+   "pattern": "^[A-Za-z]+(?:[\\-\\'\\., ]*[A-Za-z]+)*, [A-Za-z]{2}$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^[A-Za-z]+(?:[\\-\\'\\., ]*[A-Za-z]+)*, [A-Za-z]{2}$"
+  },
+  "card": "C15"
+ },
+ {
+  "item": "F272",
+  "corpus": "bfcl",
+  "stratum": "S2",
+  "tool": "bfcl:live_multiple_258-122-0:project_api.ProjectApi.get_project_by_name_and_version",
+  "param": "version",
+  "schema": {
+   "type": "string"
+  },
+  "description": "The release version of the project in semantic versioning format, such as '1.0.0'.",
+  "system": "llm",
+  "false_type": "format",
+  "proposal": {
+   "type": "string",
+   "description": "The release version of the project in semantic versioning format, such as '1.0.0'.",
+   "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+  },
+  "majority_types": [],
+  "annotators": {
+   "J": [],
+   "K": [],
+   "L": []
+  },
+  "shown_proposal": {
+   "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+  },
+  "card": "C21"
+ }
+]

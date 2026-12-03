@@ -1,0 +1,234 @@
+{
+ "reviewer": "Rostyslav Pidburachynskyi",
+ "exported": "2026-11-08T17:56:09.657Z",
+ "answers": [
+  {
+   "card": "C01",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:51:24.526Z"
+  },
+  {
+   "card": "C02",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:51:43.176Z"
+  },
+  {
+   "card": "C03",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:05.401Z"
+  },
+  {
+   "card": "C04",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:12.626Z"
+  },
+  {
+   "card": "C05",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:17.426Z"
+  },
+  {
+   "card": "C06",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:25.284Z"
+  },
+  {
+   "card": "C07",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:31.668Z"
+  },
+  {
+   "card": "C08",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:40.134Z"
+  },
+  {
+   "card": "C09",
+   "answer": "no",
+   "comment": "",
+   "answered_at": "2026-11-08T17:52:54.284Z"
+  },
+  {
+   "card": "C10",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:00.775Z"
+  },
+  {
+   "card": "C11",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:10.017Z"
+  },
+  {
+   "card": "C12",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:16.475Z"
+  },
+  {
+   "card": "C13",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:31.834Z"
+  },
+  {
+   "card": "C14",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:39.334Z"
+  },
+  {
+   "card": "C15",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:53:42.551Z"
+  },
+  {
+   "card": "C16",
+   "answer": "no",
+   "comment": "а якщо блять поточний рік буде блять 2027? і сервер не перебілдився?\n",
+   "answered_at": "2026-11-08T17:53:49.316Z"
+  },
+  {
+   "card": "C17",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:18.059Z"
+  },
+  {
+   "card": "C18",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:24.009Z"
+  },
+  {
+   "card": "C19",
+   "answer": "no",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:34.533Z"
+  },
+  {
+   "card": "C20",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:40.300Z"
+  },
+  {
+   "card": "C21",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:51.441Z"
+  },
+  {
+   "card": "C22",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:54.474Z"
+  },
+  {
+   "card": "C23",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:54:59.083Z"
+  },
+  {
+   "card": "C24",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:01.966Z"
+  },
+  {
+   "card": "C25",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:41.183Z"
+  },
+  {
+   "card": "C26",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:11.549Z"
+  },
+  {
+   "card": "C27",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:14.591Z"
+  },
+  {
+   "card": "C28",
+   "answer": "no",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:22.274Z"
+  },
+  {
+   "card": "C29",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:30.507Z"
+  },
+  {
+   "card": "C30",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:38.357Z"
+  },
+  {
+   "card": "C31",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:37.558Z"
+  },
+  {
+   "card": "C32",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:56:06.199Z"
+  },
+  {
+   "card": "C33",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:56:04.466Z"
+  },
+  {
+   "card": "C34",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:56.824Z"
+  },
+  {
+   "card": "C35",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:54.891Z"
+  },
+  {
+   "card": "C36",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:52.757Z"
+  },
+  {
+   "card": "C37",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:49.191Z"
+  },
+  {
+   "card": "C38",
+   "answer": "yes",
+   "comment": "",
+   "answered_at": "2026-11-08T17:55:46.207Z"
+  }
+ ]
+}

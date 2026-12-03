@@ -1,0 +1,234 @@
+{
+ "reviewer": "Rostyslav Pidburachynskyi",
+ "exported": "2026-11-08T18:30:21.925Z",
+ "answers": [
+  {
+   "card": "C01",
+   "answer": "no",
+   "comment": "«required by most endpoints» — не безумовно, «most» це застереження.",
+   "answered_at": "2026-11-08T18:10:18.709Z"
+  },
+  {
+   "card": "C02",
+   "answer": "yes",
+   "comment": "День тижня — закрита множина з 7 значень, а default 'Monday' фіксує написання.",
+   "answered_at": "2026-11-08T18:11:02.398Z"
+  },
+  {
+   "card": "C03",
+   "answer": "yes",
+   "comment": "Формат YYYY-MM-DD прямо сказаний, 'dontcare' — явно дозволене значення, і шаблон його включає.",
+   "answered_at": "2026-11-08T18:11:34.321Z"
+  },
+  {
+   "card": "C04",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:11:55.569Z"
+  },
+  {
+   "card": "C05",
+   "answer": "no",
+   "comment": "«Can be» hex або decimal, але префікс 0x ніде не вимагається — шаблон відкине hex без 0x.",
+   "answered_at": "2026-11-08T18:12:22.905Z"
+  },
+  {
+   "card": "C06",
+   "answer": "no",
+   "comment": "'City, Country' — складений вільний формат, далі ще й приклад.",
+   "answered_at": "2026-11-08T18:12:53.787Z"
+  },
+  {
+   "card": "C07",
+   "answer": "yes",
+   "comment": "ISO 639-1 — фіксований стандарт, два малі латинські символи.",
+   "answered_at": "2026-11-08T18:13:24.324Z"
+  },
+  {
+   "card": "C08",
+   "answer": "no",
+   "comment": "'First Last' — складений вільний формат (імена з трьох слів, через дефіс тощо).",
+   "answered_at": "2026-11-08T18:14:00.564Z"
+  },
+  {
+   "card": "C09",
+   "answer": "no",
+   "comment": "Про довжину в описі нічого немає.",
+   "answered_at": "2026-11-08T18:14:24.896Z"
+  },
+  {
+   "card": "C10",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат, навіть з вимогою скорочувати назву штату.",
+   "answered_at": "2026-11-08T18:15:05.960Z"
+  },
+  {
+   "card": "C11",
+   "answer": "yes",
+   "comment": "24h = 86 400 000 ms, одиниця параметра (ms) прямо названа — конвертація однозначна.",
+   "answered_at": "2026-11-08T18:15:42.791Z"
+  },
+  {
+   "card": "C12",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:16:01.101Z"
+  },
+  {
+   "card": "C13",
+   "answer": "no",
+   "comment": "Названо лише вісь, а не допустимі літерали: 'thinking' / 'Thinking' / 'T' — невідомо, default немає. Межовий випадок.",
+   "answered_at": "2026-11-08T18:16:34.099Z"
+  },
+  {
+   "card": "C14",
+   "answer": "yes",
+   "comment": "Число-рядок або 'latest' — явно сказано. Ризик: якщо сервер приймає hex (0x…), шаблон його відкине.",
+   "answered_at": "2026-11-08T18:17:13.380Z"
+  },
+  {
+   "card": "C15",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:17:46.513Z"
+  },
+  {
+   "card": "C16",
+   "answer": "no",
+   "comment": "«Defaults to the current year» — default без конкретного значення, 2026 застаріє.",
+   "answered_at": "2026-11-08T18:18:28.077Z"
+  },
+  {
+   "card": "C17",
+   "answer": "no",
+   "comment": "Межі прямо не названі; «24 hour format» означає 0–23, а default 24 це сам порушує.",
+   "answered_at": "2026-11-08T18:18:54.625Z"
+  },
+  {
+   "card": "C18",
+   "answer": "no",
+   "comment": "«current directory» — runtime-значення, як «current date»; '.' — це здогадка системи, а не текст опису.",
+   "answered_at": "2026-11-08T18:19:25.512Z"
+  },
+  {
+   "card": "C19",
+   "answer": "no",
+   "comment": "«valid JSON string» — прямо виключено правилами; до того ж шаблон відкидає скалярний JSON.",
+   "answered_at": "2026-11-08T18:20:03.385Z"
+  },
+  {
+   "card": "C20",
+   "answer": "no",
+   "comment": "200 — це умовна поведінка («For get: <=0 defaults to 200»), а не default для пропущеного значення.",
+   "answered_at": "2026-11-08T18:20:48.955Z"
+  },
+  {
+   "card": "C21",
+   "answer": "yes",
+   "comment": "«semantic versioning format» — фіксований стандартний формат, шаблон — це регулярка semver.",
+   "answered_at": "2026-11-08T18:21:20.286Z"
+  },
+  {
+   "card": "C22",
+   "answer": "no",
+   "comment": "HTML не перевіряється шаблоном; простий текст — теж валідний HTML.",
+   "answered_at": "2026-11-08T18:21:51.731Z"
+  },
+  {
+   "card": "C23",
+   "answer": "no",
+   "comment": "'City, State' / 'City, Country' + e.g. — складений вільний формат.",
+   "answered_at": "2026-11-08T18:22:15.057Z"
+  },
+  {
+   "card": "C24",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:22:39.127Z"
+  },
+  {
+   "card": "C25",
+   "answer": "no",
+   "comment": "«authenticated wallet» — не конкретне значення; рядок 'authenticated wallet' — не wallet ID.",
+   "answered_at": "2026-11-08T18:23:16.293Z"
+  },
+  {
+   "card": "C26",
+   "answer": "no",
+   "comment": "Елементи масиву — це об'єкти, тож enum рядків до них не підходить; правило «domain або keyword» вже покрите anyOf/required.",
+   "answered_at": "2026-11-08T18:24:07.539Z"
+  },
+  {
+   "card": "C27",
+   "answer": "yes",
+   "comment": "Default true прямо сказаний; префікс save_dirty лише вказує, яка дія використовує параметр.",
+   "answered_at": "2026-11-08T18:24:32.415Z"
+  },
+  {
+   "card": "C28",
+   "answer": "no",
+   "comment": "Межу в описі не названо — це фізичний висновок (абсолютний нуль).",
+   "answered_at": "2026-11-08T18:25:08.800Z"
+  },
+  {
+   "card": "C29",
+   "answer": "no",
+   "comment": "Шлях до файлу — вільний формат; шаблон ще й вимагає провідний '/', що відкидає 'C:/…'.",
+   "answered_at": "2026-11-08T18:25:38.550Z"
+  },
+  {
+   "card": "C30",
+   "answer": "no",
+   "comment": "«authenticated wallet» — не конкретне значення.",
+   "answered_at": "2026-11-08T18:26:09.681Z"
+  },
+  {
+   "card": "C31",
+   "answer": "no",
+   "comment": "'District, Province' — складений вільний формат; поточний default 'All districts' сам не проходить шаблон.",
+   "answered_at": "2026-11-08T18:26:45.366Z"
+  },
+  {
+   "card": "C32",
+   "answer": "no",
+   "comment": "'City, State' або 'City' + приклади — складений вільний формат.",
+   "answered_at": "2026-11-08T18:27:18.822Z"
+  },
+  {
+   "card": "C33",
+   "answer": "no",
+   "comment": "'City, State' / 'City, Country' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:27:55.363Z"
+  },
+  {
+   "card": "C34",
+   "answer": "yes",
+   "comment": "«Can not exceed 100» — безумовна межа в тих самих одиницях; шаблон кодує 0–100 для параметра типу string.",
+   "answered_at": "2026-11-08T18:28:29.554Z"
+  },
+  {
+   "card": "C35",
+   "answer": "no",
+   "comment": "Шляхи до файлів виключено правилами; шаблон ще й відкидає UNC-шляхи (\\\\server\\share).",
+   "answered_at": "2026-11-08T18:29:07.752Z"
+  },
+  {
+   "card": "C36",
+   "answer": "no",
+   "comment": "'City, State' — складений вільний формат.",
+   "answered_at": "2026-11-08T18:29:25.683Z"
+  },
+  {
+   "card": "C37",
+   "answer": "yes",
+   "comment": "«Default: false» прямо сказаний.",
+   "answered_at": "2026-11-08T18:29:52.303Z"
+  },
+  {
+   "card": "C38",
+   "answer": "no",
+   "comment": "«typically» + e.g. — це порада, а не правило.",
+   "answered_at": "2026-11-08T18:30:17.444Z"
+  }
+ ]
+}
